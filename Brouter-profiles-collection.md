@@ -4,4 +4,5 @@
 
 **Trekking MTBs** are not really intended to MTB, but rather making trekking routes more MTB-like. They involve **MTB_factor** parameter, progressively promoting - penalizing from unpaved surfaces to mainroads ( penalties -0.2..0.2 for light, -0.5..0.5 for medium, -1.0..1.0 for Strong. Additionally it partially cancels roughness penalty. 
 
-[** Hiking Beta **](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
+
+**Hiking Beta** [Hiking.brf](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
