@@ -7,8 +7,9 @@
 
 * **Trekking MTBs** are not really intended to MTB, but rather making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads ( penalties -0.2..0.2 for light, -0.5..0.5 for medium, -1.0..1.0 for Strong. 
   * For tweaking, I suggest recommended interval -0.5 - +1.0
-  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore -cancelling all smoothness/MTB scale penalties). 
-  * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  Additionally it partially cancels roughness penalty. 
+  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
+  * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
+  * Additionally it progressively cancels Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
   * [Trekking MTB light](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf)
   * [Trekking MTB medium](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)
   * [Trekking MTB strong](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
