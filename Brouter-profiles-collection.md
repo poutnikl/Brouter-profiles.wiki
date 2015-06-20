@@ -6,7 +6,8 @@
 * [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is penalizing muddy / slicky surfaces and promoting paved roads and mainroads. Compared to Trekking-Fast profile below, Positive/negative penalties are fixed, not easily tunable, but more distinguished for different surface qualities.
 
 * **Trekking MTBs** are not really intended to MTB, but rather making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads ( penalties -0.2..0.2 for light, -0.5..0.5 for medium, -1.0..1.0 for Strong. 
-  * For tweaking, I suggest recommended interval -0.5 - +1.0, as extreme -2.0(very fastbike-like) - +3.0(MTB hardcore ). 
+  * For tweaking, I suggest recommended interval -0.5 - +1.0
+  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore -cancelling all smoothness/MTB scale penalties). 
   * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  Additionally it partially cancels roughness penalty. 
   * [Trekking MTB light](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf)
   * [Trekking MTB medium](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)
