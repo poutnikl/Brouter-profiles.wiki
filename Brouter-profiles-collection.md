@@ -1,5 +1,6 @@
 ##### Trekking profiles
 * All of them are based on the single [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). There is used also tag [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating.
+* there are involved also up/downhillcostfactors, addressing climbing/down-riding specifics.
 
 * [**Trekking-Dry**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Dry.brf) is my default trekking profile, being identical to default configuration of the template. It has multiple enhancement, compared to Brouter reference profile Trekking.brf.
 
@@ -7,6 +8,7 @@
 
 * **Trekking MTBs** are not really intended to MTB, but rather making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
   * For tweaking, I suggest recommended interval -0.5 - +1.0
+  * Costfactors are always finally clipped to 1.0 as minimum.
   * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
   * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
   * Additionally it progressively cancels Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
