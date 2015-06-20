@@ -14,6 +14,14 @@
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Standard Fastbike profile is more oriented to speed road bikes, beeing close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
 ##### Hiking profiles
-* [**Hiking Beta**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking-beta.brf) , is first of my Hiking profiles, based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
-* It is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
-* More variants can be easily derived, e.g. different SAC profiling ( alpine hiking dificulty rating )
+* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). It is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable. * More variants can be easily derived, e.g. different [SAC profiling ( alpine hiking dificulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) )
+
+* [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is intended for easy paths, avoiding stoney terrains, as well as for general walks.(max T1)
+
+* [**Hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking.brf) is intended for easy hiking, with some stones under feet.(T1-T2)
+
+* [**Mountain-hiking-easy.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-Hiking-easy.brf) is intended for easy hiking in mountains, with occasional hand help (T2-T4).
+
+* [**Mountain-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-Hiking.brf) is intended for demanding hiking in mountains, with regular hand work in exposed places.(T3-T5)
+
+* [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(T4-T4)
