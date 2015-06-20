@@ -7,4 +7,4 @@
 * **Trekking-Fast** uses negative value of _MTB_factor_ -0.5, what leads to a kind of fast
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Fastbike profile is more speed road bikes.
 
-* **Hiking Beta** [Hiking.brf](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
+* **Hiking Beta** , based on Hiking profile template[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
