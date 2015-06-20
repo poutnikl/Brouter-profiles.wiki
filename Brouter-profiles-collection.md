@@ -11,4 +11,6 @@
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Fastbike profile is more speed road bikes.
 
 ##### Trekking profiles
-* **Hiking Beta** , based on Hiking profile template[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf) is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
+* **Hiking Beta** , is first of my Hiking profiles, based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
+* It is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable.
+* More variants can be easily derived, e.g. different SAC profiling ( alpine hiking dificulty rating )
