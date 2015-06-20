@@ -8,7 +8,7 @@
 * **Trekking MTBs** are not really intended to MTB, but rather making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads ( penalties -0.2..0.2 for light, -0.5..0.5 for medium, -1.0..1.0 for Strong. Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  Additionally it partially cancels roughness penalty. 
 
 * **Trekking-Fast** uses negative value of _MTB_factor_ -0.5, what leads to a kind of fast
-Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Fastbike profile is more speed road bikes.
+Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Standard Fastbike profile is more oriented to speed road bikes, beeing close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
 ##### Trekking profiles
 * **Hiking Beta** , is first of my Hiking profiles, based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
