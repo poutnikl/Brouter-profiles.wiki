@@ -22,6 +22,6 @@ Trekking profile, promoting paved roads, especially main roads, penalizing unpav
 
 * [**Mountain-hiking-easy.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-hiking-easy.brf) is intended for easy hiking in mountains, with occasional hand help (T2-T4).
 
-* [**Mountain-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-Hiking.brf) is intended for demanding hiking in mountains, with regular hand work in exposed places.(T3-T5)
+* [**Mountain-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-hiking.brf) is intended for demanding hiking in mountains, with regular hand work in exposed places.(T3-T5)
 
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(T4-T4)
