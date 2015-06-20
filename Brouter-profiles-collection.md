@@ -14,9 +14,9 @@
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Standard Fastbike profile is more oriented to speed road bikes, beeing close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
 ##### Hiking profiles
-* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). It is still under development, involving wet mode and MTB + SAC difficulty scales. I got a feedback it seems quite useable. 
+* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). It is still under development. They include [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ), together with  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating, if SAC rating is missing. I got a feedback it seems quite useable. 
 
-* More variants can be easily derived, e.g. different SAC profiling [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ), together with  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating, if SAC rating is missing.
+* More variants can be easily derived, e.g. different SAC profiling.
 
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is intended for easy paths, avoiding stoney terrains, as well as for general walks.(max T1)
 
