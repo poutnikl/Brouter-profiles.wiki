@@ -19,11 +19,13 @@
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Standard Fastbike profile is more oriented to speed road bikes, beeing close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
 ##### Hiking profiles
-* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). It is still under development. They include [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ), falling back to [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating, if SAC rating is missing. I got a feedback it seems quite useable. 
+* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). More end user profiles can be easily derived, e.g. different SAC profiling.
 
-* More variants can be easily derived, e.g. different SAC profiling.
+* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ), Evaluation falls back to evaluate[MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6), if SAC rating is missing. I got a feedback it seems quite useable. 
 
-* [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is intended for easy paths, avoiding stoney terrains, as well as for general walks.(max T1)
+* See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
+
+* [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max T1)
 
 * [**Hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking.brf) is intended for easy hiking, with some stones under feet.(T1-T2)
 
@@ -35,4 +37,3 @@ Trekking profile, promoting paved roads, especially main roads, penalizing unpav
 
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(T4-T6)
 
-See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
