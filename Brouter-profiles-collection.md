@@ -21,7 +21,7 @@ Trekking profile, promoting paved roads, especially main roads, penalizing unpav
 ##### Hiking profiles
 * All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). More end user profiles can be easily derived, e.g. different SAC profiling.
 
-* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ), Evaluation falls back to evaluate[MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6), if SAC rating is missing. I got a feedback it seems quite useable. 
+* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation, if SAC rating is missing. I got a feedback it seems quite useable. 
 
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
