@@ -34,3 +34,5 @@ Trekking profile, promoting paved roads, especially main roads, penalizing unpav
 * [**Mountain-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-hiking.brf) is intended for demanding hiking in mountains, with regular hand work in exposed places.(T3-T5)
 
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(T4-T6)
+
+See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
