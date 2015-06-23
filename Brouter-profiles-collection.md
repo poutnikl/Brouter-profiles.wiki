@@ -18,11 +18,11 @@ Note that the below "End user" profiles may be behind development version of the
   * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
   * Additionally it progressively cancels eventual Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
   * For illustration, If MTB_factor is e.g. 0.6, then costfactors are shifted by this way: 
-  * Main road                            1.2 -> 1.8 ( by 0.6 )
-  * Paved surface                        1.1 -> 1.3 ( by 0.2 )
-  * Not unpaved                          1.5 -> 1.3 ( by -0.2 )
-  * Unpaved                              2.0 -> 1.4 ( by -0.6 )
-  * Unpaved with roughness penalty 1.0:  2.5 -> 1.7 ( by -0.6 + -0.2)
+    * Main road                            1.2 -> 1.8 ( by 0.6 )
+    * Paved surface                        1.1 -> 1.3 ( by 0.2 )
+    * Not unpaved                          1.5 -> 1.3 ( by -0.2 )
+    * Unpaved                              2.0 -> 1.4 ( by -0.6 )
+    * Unpaved with roughness penalty 1.0:  2.5 -> 1.7 ( by -0.6 + -0.2)
 
 
 * [**Trekking-Fast**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf) uses negative value of _MTB_factor_ -0.5, what leads to a kind of fast
