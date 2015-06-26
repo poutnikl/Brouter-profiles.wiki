@@ -12,10 +12,12 @@ Note that the below "End user" profiles may be behind development version of the
   * [Trekking MTB light](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf) ( MTB_factor 0.2, penalties -0.2..0.2 )
   * [Trekking MTB medium](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)( MTB_factor 0.5, penalties -0.5..0.5 ) 
   * [Trekking MTB strong](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)( MTB_factor 1.0, penalties -1.0..1.0 ) 
-  * For tweaking, I recommend values for MTB_factor from interval -0.5 - +1.0
-  * Costfactors are always finally clipped to 1.0 as minimum.
   * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
-  * Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
+  * For tweaking for Trekking bikes, I recommend values for MTB_factor from interval -0.5 - +1.0.
+  * For Mountain bikes, you may try to experiment with MTB_factor +1.0 - +2.5.
+  * For Fast Trekking profiles, I recommnend to try -0.2 - -1.5.
+  * Costfactors are always finally clipped to 1.0 as minimum, as Brouter requires.
+  * MTB_factor Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
   * Additionally it progressively cancels eventual Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
   * For illustration, If MTB_factor is e.g. 0.6, then costfactors are shifted by this way: 
     * Main road                            1.2 -> 1.8 ( by 0.6 )
