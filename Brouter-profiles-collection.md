@@ -1,5 +1,5 @@
 Note that the below "End user" profiles may be behind development version of the Trekking/Hiking-profile templates.
-* **W A R N I N G**  For potentially challenging routes, always make visual consultation with maps and, if possible, with written guides. There is always possibility the automatic routing will not reveal a terrain trap.
+* **W A R N I N G**  For potentially challenging routes, always make visual consultation with maps and, if possible, with written guides. There is always possibility the automatic routing will not reveal a terrain trap. In case of alpine route, it could be health/life threating.
 
 ##### Trekking profiles
 * All of them are based on the single [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating for combined **Roughness** track penalties. It also involves uphill/downhillcostfactors, addressing climbing/down-riding specifics and some other enhancements.
