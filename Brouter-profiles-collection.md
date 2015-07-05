@@ -1,4 +1,5 @@
 Note that the below "End user" profiles may be behind development version of the Trekking/Hiking-profile templates.
+* **W A R N I N G**  For potentially challenging routes, always make visual consultation with maps and, if possible, with written guides. There is always possibility the automatic routing will not reveal a terrain trap.
 
 ##### Trekking profiles
 * All of them are based on the single [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) rating for combined **Roughness** track penalties. It also involves uphill/downhillcostfactors, addressing climbing/down-riding specifics and some other enhancements.
@@ -31,6 +32,7 @@ Note that the below "End user" profiles may be behind development version of the
 Trekking profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking kind of profile. Standard Fastbike profile is more oriented to speed road bikes, beeing close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
 ##### Hiking profiles
+
 * All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). More end user profiles can be easily derived, e.g. different SAC profiling.
 
 * The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation, if SAC rating is missing. I got a feedback it seems quite useable. * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
