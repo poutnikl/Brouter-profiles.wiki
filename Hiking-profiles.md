@@ -18,5 +18,5 @@
 
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(T4-T6)
 
-* [**Hiking profile development versions**](https://github.com/poutnikl/Hiking-Poutnik)
+* [**Hiking profile template development versions**](https://github.com/poutnikl/Hiking-Poutnik)
 
