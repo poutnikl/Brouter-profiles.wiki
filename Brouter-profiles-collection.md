@@ -7,5 +7,3 @@
 [Bicycle Trekking profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
 
 [Hiking profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Hiking-profiles)
-
-[Development versions of Hiking/Bike-Trekking profiles] (https://github.com/poutnikl)
