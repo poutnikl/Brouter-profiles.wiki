@@ -1,5 +1,7 @@
 ##### Hiking profiles
 
+* Some people make consider navigation for the hiking/mountain hiking /alpine hiking as IT excess, and they are partially right, for ideal conditions. But unexpected events, injuries, bad weather or invisible trails make easily do from pleasant trip a run for the life. If one has to transport the friend with broken leg, in fog or snowing, following in wind the trail you can barely see..  Having navigation along safe trails is the jackpot.
+
 * All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). More end user profiles can be easily derived, e.g. different SAC profiling.
 
 * The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation, if SAC rating is missing. I got a feedback it seems quite useable. * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
