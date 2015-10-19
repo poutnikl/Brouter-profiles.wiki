@@ -8,7 +8,7 @@
 
 * [**Hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking.brf) is intended for easy hiking, with some stones under feet.(T1-T2)
 
-* [Walking-wet](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking-wet.brf) and [Hiking-wet](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking-wet.brf) variants are intended to be used in rainy or wet weather, avoiding sliding and muddy boots.
+* [**Walking-wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking-wet.brf) and [**Hiking-wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking-wet.brf) variants are intended to be used in rainy or wet weather, avoiding sliding and muddy boots.
 
 * [**Mountain-hiking-easy.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-hiking-easy.brf) is intended for easy hiking in mountains, with occasional hand help (T2-T4).
 
