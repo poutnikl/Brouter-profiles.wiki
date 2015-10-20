@@ -6,8 +6,6 @@
 * [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is penalizing muddy / slicky surfaces and promoting paved roads and mainroads. 
 In contrary to Trekking-Fast profile below, weather related preference shifts are not (easily) tunable for end users. OTOH, the profile distinguishes weather effect on different surface qualities.
 
-* Note that any of Trekking MTB profile can have its wet variant by setting the global flag iswet=1. Both MTB_factor and iswet flag can be combined.
-
 * **Trekking MTBs** for making bicycle trekking more MTB-like. Not really yet MTB profiles.
 
   * [**Trekking MTB light**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf) ( MTB_factor 0.2, penalties -0.2..0.2 )
