@@ -6,6 +6,6 @@
 
 * High MTB/SAC scale grades could be easily _**health/life threating**_.
 
-[Bicycle Trekking profiles  commented list] ](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
+[Bicycle profiles commented list](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
 
 [Hiking profiles commented list](https://github.com/poutnikl/Brouter-profiles/wiki/Hiking-profiles)
