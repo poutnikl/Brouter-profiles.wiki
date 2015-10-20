@@ -2,7 +2,7 @@
 
 * The templates are under occasional development, so some features are not yet implemented in final profiles.
 
-* **W A R N I N G**  For potentially challenging routes, always make visual checks with available maps, written guides or local a/o experienced people. There is always possibility the routing will not avoid a terrain trap. High MTB/SAC scale grades could be easily _**health/life threating**_.
+* **W A R N I N G**  For potentially challenging routes, always make visual checks with available maps, written guides or local a/o experienced people. The routing is in some sense as an airplane autopilot. It can  be both saving or kicking your ass. There is always possibility the routing can lead to a trap. High MTB/SAC scale grades could be easily _**health/life threating**_.
 
 [Bicycle Trekking profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
 
