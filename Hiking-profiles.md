@@ -10,11 +10,11 @@ but not in the Brouter application.
 
 * More end user profiles can be easily derived, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
-* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation witrh some MTB2SAC mapping, if SAC rating is missing, but MTB rating is available. I got a feedback it seems quite useable. 
+* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation with some MTB2SAC mapping, if SAC rating is missing, but MTB rating is available. I got a feedback it seems quite usable. 
 
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
-* Hiking profiles below differ each other (aside of wet variants) in 2 SAC scale parameters. First value you may consider as "end of comfort zone", the second one as "hard limit of the challenging zone". IF this hard limit is crossed, the routing will by default route forbidden path only if it is the only option left. But changing the hard limit penalty to 10000 totally forbids such routing, so the routing will fails. It may happen -aside of the only path option- if the start, desatination or viapoints lay on such vorbidden path.
+* Hiking profiles below differ each other (aside of wet variants) in 2 SAC scale parameters. First value you may consider as "end of comfort zone", the second one as "hard limit of the challenging zone". IF this hard limit is crossed, the routing will by default route forbidden path only if it is the only option left. But changing the hard limit penalty to 10000 totally forbids such routing, so the routing will fail. It may happen -aside of the only path option- if the start, destination or via-points lay on such forbidden path.
 
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
