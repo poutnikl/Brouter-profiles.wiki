@@ -3,7 +3,10 @@
 
 * [**Trekking-Dry**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Dry.brf) is my default trekking profile, being identical to default configuration of the template.
 
-* [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is penalizing muddy / slicky surfaces and promoting paved roads and mainroads. Compared to Trekking-Fast profile below, Positive/negative penalties are fixed, not easily tunable, but more distinguished for different surface qualities.
+* [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is penalizing muddy / slicky surfaces and promoting paved roads and mainroads. 
+In contrary to Trekking-Fast profile below, weather related preference shifts are not (easily) tunable for end users. OTOH, the profile distinguishes weather effect on different surface qualities.
+
+* Note that any of Trekking MTB profile can have its wet variant by setting the global flag iswet=1. Both MTB_factor and iswet flag can be combined.
 
 * **Trekking MTBs** are not primarily intended to MTB, but rather to making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
 
