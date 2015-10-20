@@ -2,7 +2,8 @@
 
 * Some people make consider navigation for the hiking/mountain hiking /alpine hiking as IT excess, and they are partially right, for ideal conditions. But unexpected events, injuries, bad weather or invisible trails can easily turn the pleasant trip into a run for the life. If one has to transport the friend with a broken leg, in fog or snowing, following the trail you can barely see in icy wind....   Having navigation along safe trails is the jackpot in such a case.
 
-* All my Hiking profiles are based on [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
+* All my Hiking profiles are based on the older release version of 
+[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
 * The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/)
 
