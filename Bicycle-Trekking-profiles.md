@@ -10,7 +10,7 @@
   * [Trekking MTB light](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf) ( MTB_factor 0.2, penalties -0.2..0.2 )
   * [Trekking MTB medium](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)( MTB_factor 0.5, penalties -0.5..0.5 ) 
   * [Trekking MTB strong](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)( MTB_factor 1.0, penalties -1.0..1.0 ) 
-  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
+  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). **Warning** MTB_factor 3.0 takes all MTB scales as equal, so it can kill you.... MTB scale hard limits are not yeat implemented.
   * For tweaking for Trekking bikes, I recommend values for MTB_factor from interval -0.5 - +1.0.
   * For Mountain bikes, you may try to experiment with MTB_factor +1.0 - +2.5.
   * For Fast Trekking profiles, I recommnend to try -0.2 - -1.5.
