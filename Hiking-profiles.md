@@ -5,7 +5,8 @@
 * All my Hiking profiles are based on the older release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
-* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/)
+* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
+but not in the Brouter application.
 
 * More end user profiles can be easily derived, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
