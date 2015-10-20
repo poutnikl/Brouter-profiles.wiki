@@ -31,3 +31,4 @@ it gives costfactor promotion 0.6 to paved roads/tracks that are marked neither 
     * Unpaved                              2.0 -> 1.4 ( by -0.6 )
     * Unpaved with roughness penalty 1.0:  2.5 -> 1.7 ( by -0.6 + -0.2)
 
+* Note that any of Trekking MTB profile can have its wet variant by setting the global flag iswet=1. Both MTB_factor and iswet flag can be combined.
