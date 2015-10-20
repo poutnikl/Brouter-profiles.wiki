@@ -10,7 +10,9 @@ but not in the Brouter application.
 
 * More end user profiles can be easily derived, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
-* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation, if SAC rating is missing. I got a feedback it seems quite useable. * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
+* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation witrh some MTB2SAC mapping, if SAC rating is missing, but MTB rating is available. I got a feedback it seems quite useable. 
+
+* See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
