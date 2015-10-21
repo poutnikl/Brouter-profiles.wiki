@@ -14,4 +14,4 @@
         * IF this hard limit is crossed, the default behavior is the forbidden path will be routed through ONLY if it is the only option left to ever reach the destination. 
         * This behavior can be changed by setting hard limit penalty to 10000 that totally forbids such routing, so the routing will fail. It may happen in the only path case, or if the start, destination or via-points lay on such forbidden path.
 
-* [[Back to Hiking profiles|Hiking-profiles]]
+* Some people make consider navigation for the hiking as IT excess, and they may be partially right, for ideal conditions. But unexpected events like getting lost, injuries, bad weather or invisible trails can  turn the trip into a run for the life. Imagine transportation of the friend with a broken leg or appendicitis, in fog or snowing, following the trail you can barely see in icy wind....   You can just select the destination and listen the voice guidance, carrying a body in the need.
