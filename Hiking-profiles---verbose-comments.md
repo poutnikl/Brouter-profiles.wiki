@@ -13,3 +13,5 @@
     * The second one as "hard limit of the challenging zone". 
         * IF this hard limit is crossed, the default behavior is the forbidden path will be routed through ONLY if it is the only option left to ever reach the destination. 
         * This behavior can be changed by setting hard limit penalty to 10000 that totally forbids such routing, so the routing will fail. It may happen in the only path case, or if the start, destination or via-points lay on such forbidden path.
+
+* [[Back to Hiking profiles|Hiking-profiles]]
