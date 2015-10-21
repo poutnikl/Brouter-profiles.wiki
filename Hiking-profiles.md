@@ -3,6 +3,8 @@
 * My Hiking profiles are based on the release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
+[[Hiking profiles verbose comments|Hiking profiles verbose comments]]
+
 * If the profiles are used with Locus Map application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as Locus Map GUI does not use foot-short :-( .  A workaround for one-time use of whatever profile you want is to: 
     * define Locus points named **to**, **from**, optionally **viaN**  ( best by quick points)
     * launch Brouter that will ask you for the explicit profile selection
