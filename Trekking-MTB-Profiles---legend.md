@@ -1,16 +1,22 @@
 ##### Trekking MTB Profiles - legend
 
-* **Trekking MTBs** are not primarily intended to MTB, but rather to making trekking routes more MTB-like. They involve _MTB_factor_ parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
+* **Trekking MTBs** are not primarily intended to MTB, but rather to making trekking routes more MTB-like. 
+For serious and true MTB profiles, ask specialists in Brouter dedicated Google group osm-android-   bikerouting@googlegroups.com ( email interface for group subscribers available )
+
+The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
 
 * MTB_factor can be both positive, looking for more MTB-like tracks, or negatives, looking more for mainroads.
 
 * MTB_factor Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
 
-* if MTB_factor=0.6, 
-it gives costfactor penalty 0.6 to mainroads ( telling to routing engine 1 km is by 600 m extra longer  )
-it gives costfactor penalty 0.2 to other paved roads/tracks
-it gives costfactor promotion 0.2 to paved roads/tracks that are marked neither paved nor unpaved
-it gives costfactor promotion 0.6 to paved roads/tracks that are marked neither paved nor unpaved
+* if MTB_factor=0.6, then it adds to the current road costfactor
+  * a penalty 0.6 to mainroads ( telling to routing engine 1 km of the road is by 600 m extra longer  )
+  * a penalty 0.2 to other paved roads/tracks
+  * a promotion 0.2 to roads/tracks/paths that are marked neither paved nor unpaved
+  * a promotion 0.6 to roads/tracks/paths that are marked unpaved
+
+* The costfactor is a multiplier, that is applied to the physical road length to provide effective length. E.g. a 10 km primary road with costfactor 1.8 is taken as if it was 18 km long. 15 km long cycleway with costfactor 1.0 is then take as shorter= preferred to only 10 km primary road.
+  E.g. 
 
   * For tweaking Trekking bikes, I recommend values for MTB_factor from interval -0.5 - +1.0.
   * For simulation of true MTB profiles, you may try to experiment with MTB_factor +1.0 - +2.5.
