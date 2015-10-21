@@ -8,7 +8,7 @@
 * The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
 but not in the Brouter application.
 
-* The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation with some MTB2SAC mapping, if SAC rating is missing, but MTB rating is available. I got a feedback it seems quite usable. 
+* The profiles evaluate road/track/path classes, quality of surface and and also [**SAC scale**](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) - alpine path difficulty rating.  If SAC scale rating is missing, then - if available - evaluation falls back to evaluation of [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6). There is done MTB2SAC mapping in such a case. 
 
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
