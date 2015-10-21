@@ -15,6 +15,10 @@ The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, pro
   * a promotion 0.2 to roads/tracks/paths that are marked neither paved nor unpaved
   * a promotion 0.6 to roads/tracks/paths that are marked unpaved
 
+* Trekking profiles with negative MTB_factor could be also called **Trekking antiMTB profile**. They are a kind of fast bicycle profiles, promoting paved roads, especially main roads, penalizing other, expecially unpaved roads. They still remains rather Trekking profile. 
+
+* Standard Fastbike profile is more oriented to speed road bikes, being close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
+
 * The costfactor is a multiplier, that is applied to the physical road length to provide effective length. E.g. a 10 km primary road with costfactor 1.8 is taken as if it was 18 km long. 15 km long cycleway with costfactor 1.0 is then take as shorter= preferred to only 10 km primary road.
   E.g. 
 
