@@ -2,13 +2,11 @@
 
 * Some people make consider navigation for the hiking/mountain hiking /alpine hiking as IT excess, and they are partially right, for ideal conditions. But unexpected events, injuries, bad weather or invisible trails can easily turn the pleasant trip into a run for the life. If one has to transport the friend with a broken leg, in fog or snowing, following the trail you can barely see in icy wind....   Having navigation along safe trails is the jackpot in such a case.
 
-* All my Hiking profiles are based on the older release version of 
+* My Hiking profiles are based on the release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
 * The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
 but not in the Brouter application.
-
-* More end user profiles can be easily derived, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
 * The template includes evaluation of [SAC - alpine hiking difficulty rating](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) ). It falls back to [MTB scale rating](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) evaluation with some MTB2SAC mapping, if SAC rating is missing, but MTB rating is available. I got a feedback it seems quite usable. 
 
@@ -27,6 +25,8 @@ but not in the Brouter application.
 * [**Mountain-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Mountain-hiking.brf) is intended for demanding hiking in mountains, with regular hand work in exposed places.(SAC opt-max T3-T5)
 
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(SAC opt-max T4-T6)
+
+* More end user profiles can be easily derived by tuning tunable parameters of the template, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
 * [**Hiking profile template development versions**](https://github.com/poutnikl/Hiking-Poutnik)
 
