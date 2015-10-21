@@ -3,21 +3,22 @@
 * My Hiking profiles are based on the release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
-* If the profiles are used with LocusMap application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as LocusMap GUI does not use foot-short :-( . 
-* A workaround for one-time use of whatever profile you wnat is to: 
-    * define Locus points named to, from, optionally viaN  ( best by quick points)
+* If the profiles are used with Locus Map application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as Locus Map GUI does not use foot-short :-( .  A workaround for one-time use of whatever profile you want is to: 
+    * define Locus points named **to**, **from**, optionally **viaN**  ( best by quick points)
     * launch Brouter that will ask you for the explicit profile selection
-    * import the generated route from MAPITEMS
-    * navigate a/o guide along the route
+    * import in Locus the route Brouter generated from MAPITEMS
+    * set navigation a/o guideance along the route
 
-* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
-but not in the Brouter application.
+
 
 * The profiles evaluate road/track/path classes, quality of surface and and also [**SAC scale**](http://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) - alpine path difficulty rating.  If SAC scale rating is missing, then - if available - evaluation falls back to evaluation of [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6). There is done MTB2SAC mapping in such a case. 
 
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
 * Hiking profiles below differ each other (aside of wet variants) in 2 SAC scale parameters. First value you may consider as "end of comfort zone", the second one as "hard limit of the challenging zone". IF this hard limit is crossed, the routing will by default route forbidden path only if it is the only option left. But changing the hard limit penalty to 10000 totally forbids such routing, so the routing will fail. It may happen -aside of the only path option- if the start, destination or via-points lay on such forbidden path.
+
+* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
+but not in the Brouter application.
 
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
