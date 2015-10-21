@@ -16,7 +16,6 @@
       * MTB_factor 0.5, penalties -0.5(unpaved)..+0.5(mainroads)
   * [**Trekking MTB strong**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
       * MTB_factor 1.0, penalties -1.0(unpaved)..+1.0(mainroads)
-
   * [**Trekking-Fast**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf)
       * MTB_factor -0.5, penalties -1.0..1.0 ) )
       * It could be also called **Trekking antiMTB profile**
