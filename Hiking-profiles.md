@@ -24,4 +24,3 @@ but not in the Brouter application.
 
 * [**Hiking profile template development versions**](https://github.com/poutnikl/Hiking-Poutnik)
 
-* Some people make consider navigation for the hiking as IT excess, and they may be partially right, for ideal conditions. But unexpected events like getting lost, injuries, bad weather or invisible trails can  turn the trip into a run for the life. Imagine transportation of the friend with a broken leg or appendicitis, in fog or snowing, following the trail you can barely see in icy wind....   You can just select the destination and listen the voice guidance, carrying a body in the need.
