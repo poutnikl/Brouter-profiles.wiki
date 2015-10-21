@@ -5,6 +5,13 @@
 * My Hiking profiles are based on the release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
 
+* If the profiles are used with LocusMap application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as LocusMap GUI does not use foot-short :-( . 
+* A workaround is 
+    * define Locus points named to / from /viaN  ( best by quick points)
+    * launch Brouter with direct profile selection
+    * import the generated route from MAPITEMS
+    * navigate a/o guide along the route
+
 * The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
 but not in the Brouter application.
 
