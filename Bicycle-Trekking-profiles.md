@@ -19,9 +19,6 @@
 
   * [**Trekking-Fast**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf)
       * MTB_factor -0.5, penalties -1.0..1.0 ) )
-      * It could be also called **Trekking antiMTB profile**, using negative value of _MTB_factor. This leads to a kind of fast bicycle profile, promoting paved roads, especially main roads, penalizing unpaved roads. It still remains rather Trekking profile. Standard Fastbike profile is more oriented to speed road bikes, being close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
-
-
-
+      * It could be also called **Trekking antiMTB profile**
 
 * [**Trekking-Poutnik profile template development**](https://github.com/poutnikl/Trekking-Poutnik). The above profiles are derived from older "release"version of this template.
