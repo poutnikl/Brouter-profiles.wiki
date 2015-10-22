@@ -1,4 +1,6 @@
-* My profiles are aimed to be used mainly for bike trekking, city walking and flat to alpine hiking along tracks/pathes/trails. The profiles are based on my profile templates for hiking or biking respectively. They are derived by setting respective logical flags and numerical values to tweak the profile behavior, with given Profile self-explaining names. Advanced users can easily derive their own profile variants.
+* My profiles are aimed to be used mainly for bike trekking, walking and easy to alpine hiking along tracks/pathes/trails. 
+
+* The profiles are based on my profile templates for hiking or biking respectively. They are derived by setting respective logical flags and numerical values to tweak the profile behavior, with given Profile self-explaining names. Advanced users can easily derive their own profile variants.
 
 * The Hiking/Biking templates are under occasional development, so some features in development templates variants may not be implemented in final end user profiles yet.
 
