@@ -2,7 +2,7 @@
 
 * The Hiking/Biking templates are under occasional development, so some features in development templates variants may not be implemented in final end user profiles yet.
 
-* **WARNING**  For potentially challenging MTB or mountain/alpine routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
+* **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
 
 [Commented list of Bicycle profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
 
