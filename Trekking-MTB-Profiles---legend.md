@@ -1,20 +1,18 @@
 ##### Trekking MTB Profiles - legend
 
-* **Trekking MTBs** are not primarily intended to MTB, but rather to making trekking routes more MTB-like. 
-For serious and true MTB profiles, ask specialists in Brouter dedicated Google group <https://groups.google.com/forum/#!forum/osm-android-bikerouting>,
-or if you subscribe to it, you can use email interface <mailto:osm-android-bikerouting@googlegroups.com>
+ * Trekking MTB profiles are not primarily intended to MTB, but rather to making trekking routes more MTB-like. For serious and true MTB profiles, ask specialists in Brouter dedicated Google group  
+<https://groups.google.com/forum/#!forum/osm-android-bikerouting>, or if you subscribe to it,  
+you can use email interface <mailto:osm-android-bikerouting@googlegroups.com>
 
-The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
+* The idea behind Trekking MTB profiles is involving **MTB_factor** parameter,  
+      * promoting unpaved ways, less so not neither paved/unpaved roads  
+      * penalizing mainroads,   less so other paved roads.
 
-* MTB_factor can be both positive, looking for more MTB-like tracks, or negatives, looking more for mainroads.
+* MTB_factor is usually positive, but can be even negative, aiming toward stardard Fastbike profile.
 
-* MTB_factor Penalty/promotion does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
+* MTB_factor does not distinguish surfaces aside of mainroad/paved/not unpaved/unpaved.  
 
-* if MTB_factor=0.6, then it adds to the current road costfactor
-  * a penalty 0.6 to mainroads ( telling to routing engine 1 km of the road is by 600 m extra longer  )
-  * a penalty 0.2 to other paved roads/tracks
-  * a promotion 0.2 to roads/tracks/paths that are marked neither paved nor unpaved
-  * a promotion 0.6 to roads/tracks/paths that are marked unpaved
+
 
 * Trekking profiles with negative MTB_factor could be also called **Trekking antiMTB profile**. They are a kind of fast bicycle profiles, promoting paved roads, especially main roads, penalizing other, expecially unpaved roads. They still remains rather Trekking profile. 
 
@@ -27,15 +25,21 @@ The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, pro
   * For simulation of true MTB profiles, you may try to experiment with MTB_factor +1.0 - +2.5.
   * For Fast Trekking profiles, I recommnend to try -0.2 - -1.5.
 
-  * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
-  * **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to SAC hardlimits of Hiking profiles, MTB scale hard limits are not yet implemented.
+* As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
+* **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to SAC hardlimits of Hiking profiles, MTB scale hard limits are not yet implemented.
 
-  * Costfactors are always finally clipped to 1.0 as minimum, as Brouter requires.
+* Costfactors are always finally clipped to 1.0 as minimum, as Brouter requires.
 
-  * Additionally, MTB_factor progressively cancels eventual Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
-  * Additionally, MTB_factor progressively cancels uphill downhill costs and cutoffs
+* Additionally, MTB_factor progressively cancels eventual Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
+* Additionally, MTB_factor progressively cancels uphill downhill costs and cutoffs
 
-  * For illustration, If MTB_factor is e.g. 0.6, then costfactors are shifted by this way: 
+* For illustration, if MTB_factor=0.6, then it adds to the current road costfactor
+  * a penalty 0.6 to mainroads ( telling to routing engine 1 km of the road is by 600 m extra longer  )
+  * a penalty 0.2 to other paved roads/tracks
+  * a promotion 0.2 to roads/tracks/paths that are marked neither paved nor unpaved
+  * a promotion 0.6 to roads/tracks/paths that are marked unpaved
+
+* Particular examples for the costfactor shifting
     * Main road                            1.2 -> 1.8 ( by 0.6 )
     * Paved surface                        1.1 -> 1.3 ( by 0.2 )
     * Not unpaved                          1.5 -> 1.3 ( by -0.2 )
