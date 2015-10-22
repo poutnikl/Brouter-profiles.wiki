@@ -2,15 +2,15 @@ Welcome to the Poutnik's Brouter*) profiles wiki!  ( Poutnik is a Czech word for
 
 My profiles are focused on routing for trekking bikes and hiking. 
 
-* [[Brouter profiles collection|Brouter-profiles-collection]] give general comment about the profiles.
+* [[Brouter profiles collection|Brouter-profiles-collection]] gives general comment about the profiles.
 
-* [[Bicycle Trekking profiles|Bicycle-Trekking-profiles]] enumerate end user bicycle profiles.
-* [[Hiking profiles|Hiking-profiles]] enumerate end user hiking profiles.
+* [[Here you can find the list of Bicycle Trekking profiles|Bicycle-Trekking-profiles]] 
+* [[Here you can find the list of Hiking profiles|Hiking-profiles]]
 
-* [[Trekking MTB-Profiles legend|Trekking-MTB-Profiles---legend]] provides commentary to Trekking MTB profiles.
-* [[Hiking profiles comments|Hiking-profiles---verbose-comments]] provides commentary to Hiking profiles, mainly wrt used SAC_scale evaluation.
+* [[The commentary to Trekking MTB profiles|Trekking-MTB-Profiles---legend]] 
+* [[The commentary to Hiking profiles, mainly wrt used SAC_scale evaluation|Hiking-profiles---verbose-comments]]
 
-* [[Profile version naming|Profile-version-naming]] describes the version naming schema I am using ( by an amateur way ).
+* [[Here I describe the  template version naming schema I am using ( by an amateur way)|Profile-version-naming]]
 
 ***
 * *) Brouter is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
