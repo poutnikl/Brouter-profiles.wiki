@@ -1,7 +1,8 @@
 ##### Trekking MTB Profiles - legend
 
 * **Trekking MTBs** are not primarily intended to MTB, but rather to making trekking routes more MTB-like. 
-For serious and true MTB profiles, ask specialists in Brouter dedicated Google group osm-android-   bikerouting@googlegroups.com ( email interface for group subscribers available )
+For serious and true MTB profiles, ask specialists in Brouter dedicated Google group <https://groups.google.com/forum/#!forum/osm-android-bikerouting>,
+or if you subscribe to it, you can use email interface <mailto:osm-android-bikerouting@googlegroups.com>
 
 The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, progressively promoting - penalizing from unpaved surfaces to mainroads.
 
