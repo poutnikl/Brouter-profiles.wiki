@@ -2,6 +2,10 @@
 
 * The Hiking/Biking templates are under occasional development, so some features in development templates variants may not be implemented in final end user profiles yet.
 
+* Trekking profiles are road smoothness and MTB_scale aware.
+* Hiking profiles are MTB and SAC_scale aware.
+* All Brouter profiles are inherently elevation aware, each by explicitly defined way.
+
 * **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
 
 [[List of Bicycle profiles|Bicycle-Trekking-profiles]]
