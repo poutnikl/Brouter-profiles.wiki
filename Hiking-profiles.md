@@ -5,12 +5,12 @@
 
 * [[See more verbose info|Hiking-profiles---verbose-comments]]
 
-* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
-but not in the Brouter application.
-
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
 * [**Hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking.brf) is intended for easy hiking, with some stones under feet.(SAC opt-max T1-T2)
+
+* The older version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
+but not in the Brouter application.
 
 * [**Walking-wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking-wet.brf) and [**Hiking-wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking-wet.brf) variants are intended to be used in rainy or wet weather, avoiding sliding and muddy boots.
 
