@@ -31,7 +31,7 @@ or if subscribed,  you can email <mailto:osm-android-bikerouting@googlegroups.co
     * Paved surface                        1.1 -> 1.3 ( by 0.2 )
     * Not unpaved                          1.5 -> 1.3 ( by -0.2 )
     * Unpaved                              2.0 -> 1.4 ( by -0.6 )
-    * Unpaved with roughness penalty 1.0:  2.5 -> 1.7 ( by -0.6 + -0.2) |   0.2 = 1.0 . 0.6/3.0
+    * Unpaved with roughness penalty 1.0:  2.5 -> 1.7 ( by -0.6 + -0.2) |   0.2 = 1.0 . 0.6/3.0 
 
 ***
 * The costfactor is a multiplier, that is applied to the physical road length to provide effective length. E.g. a 10 km primary road with costfactor 1.8 is taken as if it was 18 km long. 15 km long cycleway with costfactor 1.0 is then take as shorter= preferred to only 10 km primary road.
