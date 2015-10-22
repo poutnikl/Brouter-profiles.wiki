@@ -1,4 +1,4 @@
-Welcome to the Poutnik's Brouter profiles wiki!  ( Poutnik is a Czech word for a wanderer )
+Welcome to the Poutnik's Brouter*) profiles wiki!  ( Poutnik is a Czech word for a wanderer )
 
 My profiles are focused on routing for trekking bikes and hiking. 
 
@@ -11,3 +11,10 @@ My profiles are focused on routing for trekking bikes and hiking.
 * [[Hiking profiles comments|Hiking-profiles---verbose-comments]] provides commentary to Hiking profiles, mainly wrt used SAC_scale evaluation.
 
 * [[Profile version naming|Profile-version-naming]] describes the version naming schema I am using ( by an amateur way ).
+
+***
+* *) Brouter is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
+[Setting up the Android App](http://brouter.de/brouter/readme.txt)  
+[Brouter KitKat survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
+[Brouter-web service](http://brouter.de/brouter-web/) is an online brother of Brouter app, used for online route planning and Brouter profile testing
+
