@@ -12,9 +12,12 @@ or if subscribed,  you can email <mailto:osm-android-bikerouting@googlegroups.co
 
 * MTB_factor does not distinguish surfaces only by mainroad/paved/not unpaved/unpaved status and MTB scale rating.  It can be combined with iswet=true/false flag.
 
-* For tweaking Trekking bikes, I recommend values for MTB_factor from interval -0.5 - +1.0.
-* For simulation of true MTB profiles, you may try to experiment with MTB_factor +1.0 - +2.5.
-* For Fast Trekking profiles, I recommnend to try -0.2 - -1.5.
+* **Recommendations for custom MTB_factors**
+
+    * Trekking profiles    -0.5 - +1.0.
+    * MTBlike profiles     +1.0 - +2.5.
+    * Fast profiles        -0.2 - -1.5
+
 * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
 * **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to SAC hard limits of Hiking profiles, MTB scale hard limits are not yet implemented.
 
