@@ -4,6 +4,6 @@
 
 * **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
 
-[List of Bicycle profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Bicycle-Trekking-profiles)
+[[List of Bicycle profiles|Bicycle-Trekking-profiles]]
 
-[List of Hiking profiles ](https://github.com/poutnikl/Brouter-profiles/wiki/Hiking-profiles)
+[[List of Hiking profiles|Hiking-profiles]]
