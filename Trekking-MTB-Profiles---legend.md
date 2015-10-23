@@ -20,6 +20,9 @@
     * MTBlike profiles     +1.0 - +2.5.
     * Fast profiles        -0.2 - -1.5
 
+* You may use a personal MTB_factor for easy trimming of a profile  
+to balance your own trekking preferences toward mainroads and MTB trails.
+
 * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
 * **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to SAC hard limits of Hiking profiles, MTB scale hard limits are not yet implemented.
 
