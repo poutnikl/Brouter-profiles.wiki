@@ -6,11 +6,14 @@
       * search for or ask MTB specialists in [Brouter support Google group](https://groups.google.com/forum/#!forum/osm-android-bikerouting),  
       * or subscribe to the group and post there by [sending email](mailto:osm-android-bikerouting@googlegroups.com)
 
-* The idea behind Trekking MTB profiles is involving **MTB_factor** parameter,
-      * promoting unpaved ways, less so not neither paved/unpaved roads  
-      * penalizing mainroads, less so other paved roads.
-      * progressively cancels eventual Smoothness/MTB-scale penalty, fully at MTB_factor = +3.0
-      * progressively cancels uphill downhill costs and cutoffs
+* The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, thatcauses...
+      * promoting of unpaved ways - defined by MTB_factor value.
+      * light promoting of ways with undefined paved status  
+            ( as defined by Brouter profile, not necessarily in physical sense )  
+      * light penalizing of other paved roads
+      * penalizing of main roads
+      * progressive cancelling eventual Smoothness/MTB-scale penalty, full cancelling at MTB_factor = +3.0
+      * progressive cancelling uphill downhill costs and cutoffs, caring less about hilly paths.
 
 * MTB_factor does not distinguish surfaces only by mainroad/paved/not unpaved/unpaved status and MTB scale rating.  It can be combined with iswet=true/false flag.
 
