@@ -3,7 +3,7 @@
 * Locus can interact with Brouter by one of these 3 ways.. 
     * It uses Brouter API, addressing Brouter navigation modes  
           * bicycle_fast, bicycle_short, foot_fast(*), ( car_fast, car_short )
-    * it calls Brouter interactively with the user one-time choice of Brouter profile
+    * it calls Brouter interactively with the user one-time choice of Brouter profile, with the manual import of the generated GPX route
           * Brouter automatically chooses predefined waypoints of name **from**, **to**, optionally **viaN**
           * Brouter interactively chooses from the Locus waypoint list
                 * The last way cannot be used if Locus waypoint count is higher than about 120-150. 
