@@ -7,7 +7,7 @@
 
 * The Hiking/Biking templates are under occasional development, so some features in development templates variants may not be implemented in final end user profiles.
 
-* The Brouter is inherently elevation aware, able to give penalties to slopes, and even avaluate all OSM ways differently, if on flat, uphill or downhill, what makes Brouter a quite unique bicycle router. E.g. it can promote main roads for downhill fast ride, while penalize it for uphill climbing. Or penalize rough surface difficult to climb up or ride down.
+* The Brouter is inherently elevation aware, able to give penalties to slopes. It can even avaluate all OSM ways differently, if on flat, uphill or downhill. E.g. it can promote main roads for downhill fast ride, while penalize it for uphill climbing. Or penalize rough surface difficult to climb up or ride down. This and its powerful scripting makes Brouter a quite unique bicycle router.
 
 * Trekking profiles evaluate road smoothness and MTB_scale.
 * Hiking profiles evaluate SAC_scale and MTB_acale.
