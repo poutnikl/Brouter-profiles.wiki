@@ -12,10 +12,16 @@
             ( as defined by Brouter profile, not necessarily in physical sense )  
       * light penalizing of other paved roads
       * penalizing of main roads
-      * progressive cancelling eventual Smoothness/MTB-scale penalty, full cancelling at MTB_factor = +3.0
+      * progressive cancelling eventual Smoothness/MTB-scale penalty,  
+              full cancelling at MTB_factor = +3.0
       * progressive cancelling uphill downhill costs and cutoffs, caring less about hilly paths.
 
-* MTB_factor does not distinguish surfaces only by mainroad/paved/not unpaved/unpaved status and MTB scale rating.  It can be combined with iswet=true/false flag.
+* MTB_factor distinguishes surface quality only
+    * by mainroad/paved/not unpaved/unpaved status
+    * by combined smoothness / MTB_scale rating.
+
+* MTB_factor can be combined with iswet=true/false flag,  
+creating wet Trekking MTB profile variants (not tested ).
 
 * **Recommendations for custom MTB_factors**
 
