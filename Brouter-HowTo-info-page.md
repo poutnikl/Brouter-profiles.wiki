@@ -1,0 +1,3 @@
+### How to assign a Hiking profile to Foot navigation in Locus, using Brouter routing service
+
+to be continued...
