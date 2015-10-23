@@ -1,4 +1,4 @@
-#### How to assign a Hiking profile to Foot navigation in Locus, using Brouter routing service
+#### How to assign profiles to Foot(or bike) navigation in Locus, using Brouter routing service
 
 * Launch Brouter application
 * Select Brouter App in Brouter welcome menu
