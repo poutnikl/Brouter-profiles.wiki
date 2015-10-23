@@ -34,7 +34,10 @@ to balance your own trekking preferences toward mainroads and MTB trails.
   * a promotion 0.2 to roads/tracks/paths that are marked neither paved nor unpaved
   * a promotion 0.6 to roads/tracks/paths that are marked unpaved
 
-* Particular examples for the costfactor shifting
+* What is paved or unpaved is defined by profile variables ispaved, isunpaved,  
+by evaluating OSM tag surface=* .
+
+* Particular examples for the costfactor shifting - values are made up for the example.
     * Main road                            1.2 -> 1.8 ( by 0.6 )
     * Paved surface                        1.1 -> 1.3 ( by 0.2 )
     * Not unpaved                          1.5 -> 1.3 ( by -0.2 )
