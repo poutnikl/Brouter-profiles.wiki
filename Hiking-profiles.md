@@ -2,9 +2,6 @@
 
 * To review intended use of Brouter for hiking, [[See more verbose info|Hiking-profiles---verbose-comments]]
 
-* My Hiking profiles are based on the release version of 
-[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
-
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
 * [**Hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Hiking.brf) is intended for easy hiking, with some stones under feet.(SAC opt-max T1-T2)
@@ -21,6 +18,9 @@ but not in the Brouter (1.2) application.
 * [**Alpine-hiking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Alpine-Hiking.brf) is intended for Alpine hiking including pass challenging places(SAC opt-max T4-T6)
 
 * More end user profiles can be easily derived by tuning tunable parameters of the template, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
+
+* My Hiking profiles are based on the release version of 
+[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf).
 
 * [**Hiking profile template development versions**](https://github.com/poutnikl/Hiking-Poutnik)
 
