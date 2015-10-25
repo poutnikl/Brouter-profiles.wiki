@@ -2,7 +2,9 @@
 
 * Profiles for hiking are the long term experiment, triggered by demand to make automatic SAC_scale restrictions for trip planning/routing. 
 
-* **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_. Also, its usage in areas with lack of proper way mapping is limited to the mapped ways.  **OTOH**, the usage of Brouter in mountains areas with rare way network can be advantage,
+* **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_, as the used in areas with incomplete is limited to the mapped ways.  
+
+* The usage of Brouter in mountains areas can be advantage,
 it the marked ways are the only legal a/o safe ways to follow ,especially in emergency.
 
 * If the profiles are used with Locus Map application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as Locus Map GUI does not use foot-short :-( .  A workaround for one-time use of whatever profile you want is to: 
