@@ -1,9 +1,9 @@
 ##### Hiking profiles
 
+* To review intended use of Brouter for hiking, [[See more verbose info|Hiking-profiles---verbose-comments]]
+
 * My Hiking profiles are based on the release version of 
 [Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf). 
-
-* To review intended use of Brouter for hiking, [[See more verbose info|Hiking-profiles---verbose-comments]]
 
 * [**Walking.brf**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Walking.brf) is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
 
