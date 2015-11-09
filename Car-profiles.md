@@ -15,10 +15,10 @@ We have 2 alternative routes from A to B ( numbers are just illustrative ).
 * i.e. 8*110/120=22/3=7.33 L / route
 
 * Route2 is 90 km long
-with cruising speed 90 km/h
-lasting 60 minutes
-consuming 6 L/100 km
-i.e. 6*90/100 = 5.4 L / route
+* with cruising speed 90 km/h
+* lasting 60 minutes
+* consuming 6 L/100 km
+* i.e. 6*90/100 = 5.4 L / route
 
 Route1 is slightly faster, but but consumes more fuel, by longer distance and higher specific consumption. Fast mode chooses Route1 as faster. But Eco mode chooses Route2 as cheaper. It still has a drawback with proper evaluation of strt/stop like events.
 
