@@ -20,11 +20,17 @@ We have 2 alternative routes from A to B ( numbers are just illustrative ).
 * consuming 6 L/100 km
 * i.e. 6*90/100 = 5.4 L / route
 
-Route1 is slightly faster, but but consumes more fuel, by longer distance and higher specific consumption. Fast mode chooses Route1 as faster. But Eco mode chooses Route2 as cheaper. It still has a drawback with proper evaluation of strt/stop like events.
+* Route1 is slightly faster, but consumes more fuel, by longer distance and higher specific consumption. 
 
-Stopping points are tried to be catch by the profile code and added to them a distance penalty for Fast profiles. They are penalized even more for Eco profiles, as acceleration is fuel hungry.
+* Fast mode chooses Route1 as faster. 
+* Eco mode chooses Route2 as cheaper. 
 
-EcoFast mode makes a weighted everage, giving 60% weight to Eco evaluation.
+* Stopping points has to be evaluated and added to them a distance penalty for Fast profile. 
+* They are penalized even more for Eco/EcoFast profiles, as acceleration is fuel hungry. 
+
+* Evaluation of events causing time/fuel consuming car accelerations from available Brouter data is in progress.
+
+* EcoFast mode makes a weighted average of Fast and Eco approach, giving 60% weight to Eco evaluation.
 
 ---
 As car routes are usually longer than bicycle routes, you may notice time outs in Locus for routes longer than 50-100 km, if navigation is configured to use Brouter. The reason is Brouter is computation intensive and Locus may not be patient enough.
