@@ -16,5 +16,8 @@ My profiles are focused on routing for trekking bikes and hiking.
 * *) Brouter is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
 [Setting up the Android App](http://brouter.de/brouter/readme.txt)  
 [Brouter KitKat survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
-[Brouter-web service](http://brouter.de/brouter-web/) is an online brother of Brouter app, used for online route planning and Brouter profile testing
+[Brouter-web service](http://brouter.de/brouter-web/) is an online brother of Brouter app, useful for
+    * Online interactive route planning with viapoints and nogo areas
+    * Brouter profile testing
+    * GPX track preparation for Locus GPX navigation/guidance
 
