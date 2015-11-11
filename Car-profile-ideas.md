@@ -1,8 +1,8 @@
 * Brouter uses parameter Costfactor(CF) >=1.0, calculated by its script-like profiles,  
 to determine considered an effective way length. This allows the road prioritizing.
 
-* A 10 km long road that takes 50% more time than the ideal road can be penalized with CF 1.5,  
-so it is taken as if its length was 15 km. 
+* A 10 km long road that takes 50% more time than the ideal road  
+can be penalized with CF 1.5, so it is taken as if its length was 15 km. 
 * Similarly a 10 km long road that is estimated to consume 20% more fuel than ideal road  
 can be penalized with CF 1.2, so it is taken as if its length was 12 km. 
 
