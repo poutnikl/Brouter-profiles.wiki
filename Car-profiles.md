@@ -1,5 +1,5 @@
 * Brouter uses Parameter Costfactor(CF) >=1.0 to calculate an effective way length.  
-A 10 km long road penalized with CF 1.5 is taken as it was not penalized 15 km long road with CF=1.0.  
+A 10 km long road penalized with CF 1.5 is taken as if its length was 15 km.  
 This allows the road prioritizing.
 
 * [**Fast**](https://raw.githubusercontent.com/poutnikl/Car-Profile/master/Car-test-Fast.brf) profile takes CF=1.0 for the fastest motorways with maxspeed=130 km/h.  For slower roads is CF derived either from explicit maxspeed parameter, either from supposed implicit speed for given road class.  
