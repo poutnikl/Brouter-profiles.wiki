@@ -4,4 +4,4 @@
 [**Eco**](https://raw.githubusercontent.com/poutnikl/Car-Profile/master/Car-test-Eco.brf) profile is based on the least estimated fuel consumption.   
 [**EcoFast**](https://raw.githubusercontent.com/poutnikl/Car-Profile/master/Car-test-EcoFast.brf) profile (recommended) is a weighted average of Fast and Eco ones, giving 60% weight to Eco evaluation.
 
-[[Mode ideas here|Car-profile-ideas]]
+[[More ideas here|Car-profile-ideas]]
