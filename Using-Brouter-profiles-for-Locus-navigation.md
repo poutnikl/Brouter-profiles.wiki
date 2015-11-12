@@ -1,4 +1,4 @@
-#### How to use Brouter profiles for Locus navigation 
+#### How to use Brouter profiles for Locus navigation ( unfinished )
 
 * Locus can interact with Brouter by one of these 3 ways.. 
     * It uses Brouter API, addressing Brouter navigation modes  
