@@ -4,12 +4,12 @@ My profiles are focused on routing for trekking bikes and hiking.
 
 * [[Brouter profiles collection|Brouter-profiles-collection]] gives general comment about the profiles.
 
-* [[List of Bicycle Trekking profiles|Bicycle-Trekking-profiles]] 
-* [[List of Hiking profiles|Hiking-profiles]]
+* [[Commented list of Bicycle Trekking profiles|Bicycle-Trekking-profiles]] 
+* [[Commented list of Hiking profiles|Hiking-profiles]]
 * [[Experimental Car profiles|Car-profiles]]
 
 * [[The commentary to Trekking MTB profiles|Trekking-MTB-Profiles---legend]] 
-* [[The commentary to Hiking profiles, mainly wrt used SAC_scale evaluation|Hiking-profiles---verbose-comments]]
+* [[The commentary to Hiking profiles|Hiking-profiles---verbose-comments]]
 
 * [[Here I describe the  template version naming schema I am using ( by an amateur way)|Profile-version-naming]]
 
