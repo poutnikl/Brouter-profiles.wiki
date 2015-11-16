@@ -16,4 +16,4 @@
   * MTB_factor 1.0 --->  [**Trekking MTB strong**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
   * MTB_factor -0.5 -->  [**Trekking-Fast**      ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf) ( "antiMTB" )
 
-* [**Trekking-Poutnik profile template development**](https://github.com/poutnikl/Trekking-Poutnik). The above profiles are derived from older "release"version of this template.
+* The above profiles are derived from release version of [**Trekking-Poutnik profile template**](https://github.com/poutnikl/Trekking-Poutnik)  .
