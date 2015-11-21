@@ -1,6 +1,4 @@
-##### Trekking MTB Profiles - legend
-
- * Trekking MTB profiles are not primarily intended to MTB, but rather to making trekking routes more MTB-like. 
+ * Trekking MTB profiles are rather making trekking routes more MTB-like, than being MTB profiles. 
 
 * For serious and true MTB profiles
       * search for or ask MTB specialists in [Brouter support Google group](https://groups.google.com/forum/#!forum/osm-android-bikerouting),  
