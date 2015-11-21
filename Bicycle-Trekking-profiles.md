@@ -7,13 +7,13 @@ It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/
 
 * [**Trekking-Dry**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Dry.brf) is my default trekking profile, being identical to default configuration of the template.
 
-* [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is penalizing muddy / slicky surfaces and promoting paved roads and mainroads. Weather related preference shifts are fixed, but the profile distinguishes weather effect on different surfaces.
+* [**Trekking Wet**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-wet.brf) is modification of the above. The parameter **assign iswet=1** penalizes potencially muddy / slicky surfaces and promotes paved/main roads. Weather related priority shifts are fixed, but distinguishing weather effect on different surfaces.
 
-* **Trekking MTBs** are experimental, making bicycle trekking more MTB-like.  
-    [More verbose comments](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend)
+* **Trekking MTBs** profiles are tuned toward more MTB-like user experience by MTB factor usage. 
 
   * MTB_factor 0.2 --->  [**Trekking MTB light** ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf)     
   * MTB_factor 0.5 --->  [**Trekking MTB medium**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)
   * MTB_factor 1.0 --->  [**Trekking MTB strong**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
   * MTB_factor -0.5 -->  [**Trekking-Fast**      ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf) ( "antiMTB" )
 
+* Here you can find [comments about MTB factor profile tuning.](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend) 
