@@ -1,5 +1,3 @@
-##### Bicycle Trekking profiles
-
 * My profiles are primarily intended for bike trekking, but can be tuned toward road usage or MTB usage. 
 
 * For road bikes, consider also usage of Fastbike/Velomobile/Pedelec/Recumbent profiles. Similarly, for serious MTB usage, consider true MTB profiles. See [Standard profiles](http://brouter.de/brouter/profiles2/), [Brouter discussion group](https://groups.google.com/forum/#!forum/osm-android-bikerouting) , where you can as well subscribe for [email interface](mailto:osm-android-bikerouting@googlegroups.com).
