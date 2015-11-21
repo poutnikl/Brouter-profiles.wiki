@@ -21,16 +21,16 @@
 * MTB_factor can be combined with iswet=true/false flag,  
 creating wet Trekking MTB profile variants (not tested ).
 
+* MTB_factor can be used for profile trimming to balance personal preferences toward mainroads and MTB trails.
+
 * **Recommendations for custom MTB_factors**
 
     * Trekking profiles    -0.5 - +1.0.
     * MTBlike profiles     +1.0 - +2.5.
     * Fast profiles        -0.2 - -1.5
 
-* You may use a personal MTB_factor for easy trimming of a profile  
-to balance your own trekking preferences toward mainroads and MTB trails.
-
 * As extreme can be used -2.0(very fastbike-like) up to +3.0(MTB hardcore). 
+
 * **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to SAC hard limits of Hiking profiles, MTB scale hard limits are not yet implemented.
 
 * Trekking profiles with negative MTB_factor could be also called **Trekking antiMTB profile**. They are a kind of fast bicycle profiles, promoting paved roads, especially main roads, penalizing other, expecially unpaved roads. They still remains rather Trekking profile. Standard Fastbike profile is more oriented to speed road bikes, being close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
