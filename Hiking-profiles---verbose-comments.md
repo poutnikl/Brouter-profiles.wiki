@@ -5,7 +5,7 @@
 * **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_, and the usage in areas with incomplete way mapping is very limited. Brouter is applicable to the OSM mapped ways/paths only.
 
 * The usage of Brouter in mountains areas can be advantage,
-it the marked ways are the only legal a/o safe ways to follow ,especially in emergency.
+it the marked ways are the only legal a/o safe ways to follow ,especially in emergency or bad trail visibility.
 
 * If the profiles are used with Locus Map application for direct navigation use, assign them within Brouter to the **foot-fast** navigation mode, as Locus Map GUI does not use foot-short :-( .  A workaround for one-time use of whatever profile you want is to: 
     * define Locus points named **to**, **from**, optionally **viaN**  ( best by quick points)
