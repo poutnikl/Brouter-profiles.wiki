@@ -2,7 +2,7 @@
 
 * Profiles for hiking are the long term experiment, triggered by demand to make automatic SAC_scale restrictions for trip planning/routing. 
 
-* **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_, as the used in areas with incomplete is limited to the mapped ways.  
+* **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_, and the usage in areas with incomplete way mapping is very limited. Brouter is applicable to the OSM mapped ways/paths only.
 
 * The usage of Brouter in mountains areas can be advantage,
 it the marked ways are the only legal a/o safe ways to follow ,especially in emergency.
