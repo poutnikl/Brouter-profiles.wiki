@@ -13,6 +13,14 @@ My profiles are focused on routing for trekking bikes and hiking.
 
 * [[Here I describe the  template version naming schema I am using ( by an amateur way)|Profile-version-naming]]
 
+#### Profile development
+
+For reviewing development of my profile templates, * and/or testing of not yet published versions,  see repositories 
+
+* [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik)
+* [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) 
+* [Car-Profile](https://github.com/poutnikl/Car-Profile)
+
 ***
 * *) Brouter is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
 [Setting up the Android App](http://brouter.de/brouter/readme.txt)  
