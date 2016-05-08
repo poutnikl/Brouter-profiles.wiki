@@ -2,7 +2,7 @@
 
 My profiles are focused on routing for trekking bikes and (mountain) hiking. 
 
-* Brouter profiles collection gives general comment about the profiles.
+* [Brouter profiles collection](https://github.com/poutnikl/Brouter-profiles/wiki/Brouter-profiles-collection) gives general comment about the profiles.
 
 * Bicycle-Trekking-profiles / Hiking-profiles / Car-profiles pages pages  
   are commented lists of "released" versions of the end user profiles
