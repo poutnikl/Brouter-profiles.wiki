@@ -1,21 +1,16 @@
 ### Welcome to the Poutnik's Brouter custom profiles wiki.
 
-My profiles are focused on routing for trekking bikes and (mountain) hiking. 
-
-* [Brouter profiles collection](https://github.com/poutnikl/Brouter-profiles/wiki/Brouter-profiles-collection) gives general comment about the profiles.
-
-* Bicycle-Trekking-profiles / Hiking-profiles / Car-profiles pages pages  
-  are commented lists of "released" versions of the end user profiles
-
-* Some more verbose commentaries for Trekking/Hiking profiles are on pages Trekking-MTB-Profiles---legend and Hiking-profiles---verbose-comments
+* My profiles are focused on routing for trekking bikes and (mountain) hiking.  
+  [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles. 
+* [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages  
+  contain commented lists of "released" versions of the end user profiles. 
+* Some more verbose commentaries for Trekking/Hiking profiles  
+  are on pages [[Trekking MTB Profiles legend|Trekking-MTB-Profiles---legend]] and [[Hiking profiles verbose comments|Hiking-profiles---verbose-comments]].
 
 ##### Profile development
 
-For reviewing development of my profile templates, * and/or testing of not yet published versions,  see repositories 
-
-* [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik)
-* [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) 
-* [Car-Profile](https://github.com/poutnikl/Car-Profile)
+For reviewing development of my profile templates, * and/or testing of not yet published versions,  
+ see repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik)  / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
 
 ***
 
