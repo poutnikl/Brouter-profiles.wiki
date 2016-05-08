@@ -12,9 +12,16 @@
 
 * **Trekking MTBs** profiles are tuned toward more MTB-like user experience by MTB factor usage. 
 
-  * MTB_factor 0.2 --->  [**Trekking MTB light** ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf)     
-  * MTB_factor 0.5 --->  [**Trekking MTB medium**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)
-  * MTB_factor 1.0 --->  [**Trekking MTB strong**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
-  * MTB_factor -0.5 -->  [**Trekking-Fast**      ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf) ( "antiMTB" )
+  * [**Trekking MTB light** ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-light.brf)     
+  * [**Trekking MTB medium**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-medium.brf)
+  * [**Trekking MTB strong**](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-MTB-strong.brf)
+  * [**Trekking-Fast**      ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/Trekking-Fast.brf) ( "antiMTB" )
+
+* **MTB AND MTB-light** profiles were developed with cooperation with MTBiker
+
+  * [**MTB** ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MTB.brf)     
+  * [**MTB-light** ](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MTB-light.brf)     
+
+. 
 
 * Here you can find [comments about MTB factor profile tuning.](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend) 
