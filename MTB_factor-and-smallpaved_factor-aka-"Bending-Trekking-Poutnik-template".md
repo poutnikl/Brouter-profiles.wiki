@@ -1,0 +1,64 @@
+* Parameters **MTB_factor** and **smallpaved_factor** can "bend" default behaviour of Brouter-Trekking template.
+
+* Imagine the template behaviour as a music equalizer.   
+  Zero values of MTB_factor and smallpaved_factor are like default level settings for
+   * low frequencies    - mainroads
+   * middle frequencies - small paved roads/tracks
+   * high frequencies   - unpaved tracks / paths
+
+* Positive values of MTB_factor suppresses the lows ( mainroads ) and boost the highs ( unpaved )  
+  Additionally, they decreases
+      the hillcosts so bikers are more stimulated to take up/down tracks
+      the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
+
+* Negative values of MTB_factor boost the lows ( mainroads ) and supresses the highs ( unpaved )  
+  Hillcosts nor are not affected.
+
+* Positive values of smallpaved_factor suppresses both lows ( mainroads ) and highs ( unpaved ),  
+  giving them higher costs and boosting small paved roads.
+
+* Negative values of smallpaved_factor suppresses small paved roads. Usually used with strong MTB_factor.
+
+* The road suppresing/boosting scale is unified now for the both factors,  
+  using the common scaling factor univ_factor_coef.
+
+* MTB_factor 1.0 adds 1.0 to truck cost, adds -1.0 to unpaved ground surface.
+* Smallpaved_factor 1.0 adds 1.0 to cost of both truck and unpaved ground surface.
+* Effect on intermediate road classes a/o surfaces is somewhere between both extremes.
+
+assign univ_factor_coef = (  # values from version 2.4.15 ALFA, can be subject of later tuning.
+    
+         if ( highway=motorway|motorway_link|trunk|trunk_link ) then 1.0
+    else if ( highway=primary|primary_link )                    then 0.9
+    else if ( highway=secondary|secondary_link )                then 0.7
+    else if ( highway=tertiary|tertiary_link )                  then 0.4
+    else if ( highway=unclassified )                            then 0.25
+    else if ( highway=residential|living_street|service|pedestrian|footway   )
+                                                                then switch ispaved 0.25 switch isunpaved -0.4 0.0
+    else if not highway=track|road|path                         then switch ispaved 0.25 switch isunpaved -0.4 0.0 # 
+    else if highway=track|road then (                           # not path
+              if surface=concrete                               then -0.2
+              else if and tracktype=grade1 ispaved              then 0.2
+              else if or tracktype=grade1 ispaved               then 0.1
+              else multiply ( add 1.0 ( multiply 0.33 roughness_penalty ) )
+                ( if surface=cobblestone                        then -0.4
+                  else if surface=fine_gravel                   then -0.4
+                  else if surface=                              then switch tracktype=grade2|grade3 -0.4 -0.7
+                  else if surface=compacted                     then -0.5
+                  else if surface=grass                         then -0.8
+                  else if surface=ground|gravel|pebblestone|mud then -1.0
+                                                                else -1.0
+                )                                                  
+         )   
+         # is path
+     else ( multiply ( add 1.0 ( multiply 0.33 roughness_penalty ) )
+                   ( if surface=concrete                   then -0.3
+                     else if ispaved                       then  0.1
+                     else if surface=compacted|fine_gravel then -0.4
+                     else                                       -1.0
+                     )
+          )           
+                   
+)
+
+
