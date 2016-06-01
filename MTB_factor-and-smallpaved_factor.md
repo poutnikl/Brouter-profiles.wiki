@@ -6,10 +6,10 @@
    * middle frequencies - small paved roads/tracks
    * high frequencies   - unpaved tracks / paths
 
-* Positive values of MTB_factor suppresses the lows ( mainroads ) and boost the highs ( unpaved )  
-  Additionally, they decreases
-      the hillcosts so bikers are more stimulated to take up/down tracks
-      the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
+* Positive values of MTB_factor suppress the lows ( penalize mainroads ) and boost the highs ( prefer unpaved roads)  
+  Additionally, they decreases  
+        * the hillcosts so bikers are more stimulated to take up/down tracks  
+        * the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
 
 * Negative values of MTB_factor boost the lows ( mainroads ) and supresses the highs ( unpaved )  
   Hillcosts nor are not affected.
