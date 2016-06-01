@@ -26,7 +26,11 @@
 * Smallpaved_factor 1.0 adds 1.0 to cost of both truck and unpaved ground surface.
 * Effect on intermediate road classes a/o surfaces is somewhere between both extremes.
 
-assign univ_factor_coef = (  # values from version 2.4.15 ALFA, can be subject of later tuning.
+* Values below are  from Trekking-Poutnik template version 2.4.15 ALFA, can be subject of later tuning.  
+  For current values, see [Trekking-Poutnik current template](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf)
+
+assign univ_factor_coef = (  
+
     
          if ( highway=motorway|motorway_link|trunk|trunk_link ) then 1.0
     else if ( highway=primary|primary_link )                    then 0.9
