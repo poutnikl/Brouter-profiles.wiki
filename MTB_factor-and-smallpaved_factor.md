@@ -1,4 +1,4 @@
-* Parameters **MTB_factor** and **smallpaved_factor** can "bend" default behaviour of Brouter-Trekking template.
+* Parameters **MTB_factor** and **smallpaved_factor** can "bend" default behaviour of Trekking-Poutnik template.
 
 * Imagine the template behaviour as a music equalizer.   
   Zero values of MTB_factor and smallpaved_factor are like default level settings for
