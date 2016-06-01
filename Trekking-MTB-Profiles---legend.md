@@ -23,8 +23,7 @@
 
 * As extreme can be used -2.0(fastbike-like) up to +3.0(MTB hardcore). 
 
-* **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to [SAC](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) hard limits of [Hiking profiles](https://github.com/poutnikl/Hiking-Poutnik/blob/master/README.md),  
-[MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) hard limits are not yet implemented.
+* **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to [SAC](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) hard limits of [Hiking profiles](https://github.com/poutnikl/Hiking-Poutnik/blob/master/README.md),  [MTB scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) hard limits are not yet implemented.
 
 * Trekking profiles with negative MTB_factor could be also called **Trekking antiMTB profile**. They are a kind of fast trekking profiles, the most promoting main roads, the most penalizing unpaved roads. They still remains rather Trekking profile. The standard [Fastbike](http://brouter.de/brouter/profiles2/fastbike.brf), resp. [fastbike-lowtraffic](http://brouter.de/brouter/profiles2/fastbike-lowtraffic.brf) profile are more oriented to speed road bikes, being close to dedicated pedelec and velomobile profiles within [Brouter-web profile list]( http://brouter.de/brouter/profiles2/ )
 
