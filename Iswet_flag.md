@@ -5,9 +5,11 @@ The wet condition of OSM ways may affect their attractiveness for the route plan
 * The main purpose of iswet in bike context is for trekking bikes on mixed surface OSM way network. 
 * Road bikers may find just a limited use for cobblestone/sett road cases. 
 * MTB bikers riding soil only trails may find no use for it.  Some waterproof hardcore bikers may not feel affected by weather nor surface wet conditions, so iswet flags is definitely useless for them. 
+* Iswet gets some use for urban area walking on mixed surface OSM network. For hiking on mainly grass/soil trail there is very limited use for iswet flag, like slippery grass or dolomite stones being better than muddy slides. 
+
 * Cobblestone, setts, stones generally and grass can be slippery.  
-* Sand, dust and fine gravel can get addhesive to equipment.   
-* Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
+Sand, dust and fine gravel can get addhesive to equipment.   
+Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
 
 Iswet flag attempts to address such temporary conditions of natural origin by different set of road preferences, compared to dry conditions.  
 
