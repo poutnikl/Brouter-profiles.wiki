@@ -1,18 +1,18 @@
 ### To avoid or suppress confusion about Iswet flag:
 
 * The wet surface condition of ways may affect their attractiveness for the route planning or on-the-road decisions. Depending on riding purpose, surface type and personal perception sensitivity, there is a point where a biker re-evaluates his/her priorities about choosing alternatives. 
-* Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But  if there is wet outside, I rather take this main road detour."_ What is already or still wet or muddy depends on the biker opinion.
+* Cobblestone, setts, stones generally and grass can be slippery.  Sand, dust and fine gravel can get adhesive to equipment. Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
+* Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But  if there is wet outside, I rather take this main road detour."_ What is already or still wet or muddy depends on the biker opinion. ( A commuting office girl on the Brompton folding bike differs to allweather hardcore MTBiker ).
 
 * If a biker never feels his "wet condition decision point" is ever reached, iswet flag is useless for him/her and he/she may stop reading. Others may find a use for it.
 
 * The main purpose of iswet in bike context is for trekking bikes on mixed surface OSM way network. 
 * Road bikers may find just a limited use for cobblestone/sett road cases. 
-* MTB bikers riding soil only trails may find no use for it.  Some waterproof hardcore bikers may not feel affected by weather nor surface wet conditions, so iswet flags is definitely useless for them. 
+* MTB bikers riding soil/grass only trails may find little use for it, except for hiking note below. Some waterproof hardcore bikers may not feel affected by weather nor surface wet conditions, so iswet flags is definitely useless for them. 
+
 * Iswet gets some use for urban area walking on mixed surface OSM network. For hiking on mainly grass/soil trail there is very limited use for iswet flag, like slippery grass or dolomite stones being better than muddy slides. 
 
-* Cobblestone, setts, stones generally and grass can be slippery.  
-Sand, dust and fine gravel can get addhesive to equipment.   
-Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
+
 
 Iswet flag attempts to address such temporary conditions of natural origin by different set of road preferences, compared to dry conditions.  
 
