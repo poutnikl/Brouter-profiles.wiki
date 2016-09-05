@@ -1,6 +1,9 @@
 ### To avoid or suppress confusion about Iswet flag:
 
-The wet condition of OSM ways may affect their attractiveness for the route planning or on-the-road decisions. Depending on riding purpose and personal perception sensitivity, there is a point where a biker re-evaluates his/her priorities about choosing alternatives. If a biker never feels his "wet condition decision point" is reached, iswet flag is not for him/her and may stop reading. Others may find a use for it.
+* The wet surface condition of ways may affect their attractiveness for the route planning or on-the-road decisions. Depending on riding purpose, surface type and personal perception sensitivity, there is a point where a biker re-evaluates his/her priorities about choosing alternatives. 
+* Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But  if there is wet outside, I rather take this main road detour."_ What is already or still wet or muddy depends on the biker opinion.
+
+* If a biker never feels his "wet condition decision point" is ever reached, iswet flag is useless for him/her and he/she may stop reading. Others may find a use for it.
 
 * The main purpose of iswet in bike context is for trekking bikes on mixed surface OSM way network. 
 * Road bikers may find just a limited use for cobblestone/sett road cases. 
@@ -15,7 +18,7 @@ Iswet flag attempts to address such temporary conditions of natural origin by di
 
 Persistent wet condition is out of iswet scope. There are ways of their proper OSM tagging, like surface=mud, or ford=yes.
  
-Iswet flag is intended for such situations, when a biker feels surface wetness in the area crossed his/her "wet decision point". Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But if the track is muddy, I rather take this main road detour."_ What is wet or muddy depends on the biker view.
+Iswet flag is intended for such situations, when a biker feels surface wetness in the area crossed his/her "wet decision point". 
 
 Iswet decreases preferences ( by various amount ) for such surfaces, that according to OSM tagging can be weather affected. Like those getting slippery ( cobblestones / setts / grass) , muddy ( ground, earth, dust) or unpleasant ( sand, fine gravel ). 
 
