@@ -1,4 +1,4 @@
-* Parameters **MTB_factor** and **smallpaved_factor** can "bend" default behaviour of Trekking-Poutnik template.
+* Parameters **MTB_factor** and **smallpaved_factor** can shift or "bend" the default behaviour of profiles derived from the Trekking-Poutnik template.
 
 * Imagine the template behaviour as a music equalizer.   
   Zero values of MTB_factor and smallpaved_factor are like default level settings for
@@ -19,12 +19,13 @@
 
 * Negative values of smallpaved_factor suppresses small paved roads. Usually used with strong MTB_factor.
 
-* The road suppresing/boosting scale is unified now for the both factors,  
-  using the common scaling factor univ_factor_coef.
+* The road suppressing/boosting scale is unified now for the both factors, using the common scaling factor univ_factor_coef.
 
-* MTB_factor 1.0 adds 1.0 to truck cost, adds -1.0 to unpaved ground surface.
-* Smallpaved_factor 1.0 adds 1.0 to cost of both truck and unpaved ground surface.
-* Effect on intermediate road classes a/o surfaces is somewhere between both extremes.
+* MTB_factor 1.0 adds 1.0 to the highway=trunk costfactor, making 1 km of such road effectively 1 km longs. As the opposite, it adds -1.0 to the costfactor of highways=track|path, trackgrade=grade5, surface=ground, making 1 km effectively 1 km shorter.( Notes that the base effective length of such 1 km track is significantly bigger than 1 km.) 
+
+* Smallpaved_factor 1.0 adds 1.0 to costfactor of both trunk and unpaved ground tracks.
+
+* Effect of both factors on intermediate road classes a/o surfaces is somewhere between both extremes.
 
 * Values below are  from Trekking-Poutnik template version 2.4.15 ALFA, can be subject of later tuning.  
   For current values, see [Trekking-Poutnik current template](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf)
@@ -64,5 +65,3 @@ assign univ_factor_coef = (
           )           
                    
 )
-
-
