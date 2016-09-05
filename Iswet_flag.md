@@ -18,7 +18,7 @@
 
 * Iswet decreases preferences ( by various amount ) for such surfaces, that according to OSM tagging can be weather affected. Like those getting slippery ( cobblestones / setts / grass) , muddy ( ground, earth, dust) or unpleasant ( sand, fine gravel ). 
 
-OTOH, it mildly increases preference of paved ways( not the case for cobblestones/setts ) to stay on the more convenient ( or safer in cobblestone/sett cases ) side.
+* OTOH, Iswet mildly increases preference of paved ways( but the case for cobblestones/setts ) to stay on the more convenient ( or safer in cobblestone/sett cases ( there is fix in 2.5.3 template version ) ) side. 
 
 ***
 
