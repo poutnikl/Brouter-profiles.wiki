@@ -15,7 +15,7 @@ Iswet flag attempts to address such temporary conditions of natural origin by di
 
 Persistent wet condition is out of iswet scope. There are ways of their proper OSM tagging, like surface=mud, or ford=yes.
  
-Iswet flag is intended for such situations, when a biker feels surface wetness in the area crossed his/her "wet decision point". Most bikers are familiar with typical scenario _"I usually take a shortcut along this soily but fine track, but if it is muddy*), I rather take a mainroad detour."_ What is wet or muddy depends on the biker view.
+Iswet flag is intended for such situations, when a biker feels surface wetness in the area crossed his/her "wet decision point". Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But if the track is muddy, I rather take this main road detour."_ What is wet or muddy depends on the biker view.
 
 Iswet decreases preferences ( by various amount ) for such surfaces, that according to OSM tagging can be weather affected. Like those getting slippery ( cobblestones / setts / grass) , muddy ( ground, earth, dust) or unpleasant ( sand, fine gravel ). 
 
