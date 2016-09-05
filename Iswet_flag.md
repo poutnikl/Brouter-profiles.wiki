@@ -21,7 +21,9 @@ Iswet decreases preferences ( by various amount ) for such surfaces, that accord
 
 OTOH, it mildly increases preference of paved ways( not the case for cobblestones/setts ) to stay on the more convenient ( or safer in cobblestone/sett cases ) side.
 
+***
 
+Loosely related to Iswet flag are [[MTB_factor and smallpaved_factor|MTB_factor-and-smallpaved_factor]], but they serve different purposes. They shift all-purpose behaviour of default trekking profile template. MTB_factor shifts it toward MTB or road-bike profile.  smallpaved_factor puts extra focus to being trekking profile.   Both can be combined.
 
 
 
