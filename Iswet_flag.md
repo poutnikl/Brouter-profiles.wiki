@@ -1,6 +1,6 @@
 ### To avoid or suppress confusion about Iswet flag:
 
-* iswet flat is not part of BRouter keywords nor features, but a user variable in my custom profiles.
+* iswet flag is not part of BRouter keywords nor features, but a user variable in my custom profiles.
 
 * The wet surface condition of ways may affect their attractiveness for the route planning or on-the-road decisions. Depending on riding purpose, surface type and personal perception sensitivity, there is a point where a biker re-evaluates his/her priorities about choosing alternatives. 
 * Iswet addresses temporary wet surface conditions of natural origin. Persistent wet condition is out of iswet scope. There is OSM tagging to address it, like surface=mud, or ford=yes.
