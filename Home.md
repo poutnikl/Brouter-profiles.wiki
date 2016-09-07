@@ -2,6 +2,7 @@
 
 * My profiles are focused on routing for trekking bikes and (mountain) hiking.  
   [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles. 
+* For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
 * [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages  
   contain more deeply commented various aspects of profile options and way how to activate them. 
 * As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
