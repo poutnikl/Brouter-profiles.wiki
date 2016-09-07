@@ -2,10 +2,27 @@
 
 * My profiles are focused on routing for trekking bikes and (mountain) hiking.  
   [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles. 
+
 * For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
+
 * [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages  
   contain more deeply commented various aspects of profile options and way how to activate them. 
+
+* To get respective profiles, 
+      * download relevant ZIP archive BR-Bike-ProfilesMain /BR-Car-ProfilesMain / BR-Foot-ProfilesMain
+      * unpack it
+      * review the added legend file and related wiki pages
+      * transfer chosen profiles to the Profiles2 subfolder of BRouter application data folder.
+ 
+* You can also test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting their text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
+
+* For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
+     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
+     * and their respective wiki pages [Trekking-Poutnik wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki) / [Hiking-Poutnik wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki) / [Car-Profile wiki](https://github.com/poutnikl/Car-Profile/wiki)
+
+
 * As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
+
 * Some more verbose commentaries for Trekking/Hiking profiles  
   are on pages [[Trekking MTB Profiles legend|Trekking-MTB-Profiles---legend]] and [[Hiking profiles verbose comments|Hiking-profiles---verbose-comments]].
 
