@@ -1,4 +1,4 @@
-First note, not all mentined profiles are present in Brouter-profiles collection to prevent profile flood.
+First note, not all available bicycle profiles are present in Brouter-profiles collection, to prevent profile flood.
 Most of them are stored in Bicycle template repository only.
 
 I suggest in first step to choose from this main serie of profiles, depending on the ride purpose.
