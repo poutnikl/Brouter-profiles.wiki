@@ -1,12 +1,14 @@
-### Welcome to the Poutnik's Brouter custom profiles wiki.
+### Welcome to the Poutnik's Brouter custom profiles wiki
 
-* My profiles are focused on routing for trekking bikes and (mountain) hiking.  
-  [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles. 
+* The profiles can be used to calculate routes for bicycles, pedestrians and experimentally cars along OpenStreetMap ways in OSMAnd, Locus and OruxMaps GPS navigation software. They can be used as well in [BRouter Web Frontend](http://brouter.de/brouter-web/) for testing and route planning
+
+* The bike profiles are focused on routing for trekking bikes, foot profiles on (mountain) hiking.  
+
+* [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
 
 * For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
 
-* [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages  
-  contain more deeply commented various aspects of profile options and way how to activate them. 
+* [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
 
 * To get respective profiles, 
       * download relevant ZIP archive BR-Bike-ProfilesMain /BR-Car-ProfilesMain / BR-Foot-ProfilesMain
@@ -19,7 +21,6 @@
 * For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
      * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
      * and their respective wiki pages [Trekking-Poutnik wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki) / [Hiking-Poutnik wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki) / [Car-Profile wiki](https://github.com/poutnikl/Car-Profile/wiki)
-
 
 * As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
 
