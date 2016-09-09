@@ -1,12 +1,16 @@
 ### Welcome to the Poutnik's Brouter custom profiles wiki
 
-* The profiles can be used to calculate routes for bicycles, pedestrians and experimentally cars along OpenStreetMap ways in OSMAnd, Locus and OruxMaps GPS navigation software. They can be used as well in [BRouter Web Frontend](http://brouter.de/brouter-web/) for testing and route planning
+* The profiles are used to calculate routes for bicycles, pedestrians and experimentally cars
+* The routing is based on a subset of the OpenStreetMap community based vector maps.
+* The routing / or just route generation can be done by one of the 3 ways:
+    * By the Android application BRouter itself ( just route generation )
+    * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally.
+    * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/)-useful profile for testing and route planning
 
-* The bike profiles are focused on routing for trekking bikes, foot profiles on (mountain) hiking.  
+* The bike profiles are mainly focused on trekking/travelling bikes, foot profiles on (mountain) hiking.  
+* For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
 
 * [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
-
-* For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
 
 * [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
 
