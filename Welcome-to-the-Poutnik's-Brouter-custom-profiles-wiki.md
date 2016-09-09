@@ -1,4 +1,3 @@
-### Welcome to the Poutnik's Brouter custom profiles wiki
 
 * The profiles can be used to calculate routes for bicycles, pedestrians and experimentally cars along OpenStreetMap ways in OSMAnd, Locus and OruxMaps GPS navigation software. They can be used as well in [BRouter Web Frontend](http://brouter.de/brouter-web/) for testing and route planning
 
