@@ -14,9 +14,7 @@
 
 * [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
 
-* The **BRouter profiles** repository contains just the selected set of the profiles to avoid the profile flood. All generated profiles are stored in relevant ca/bike/foot template repositories. 
-
-* To get the profile(s), download the respective zip/7z archive BR-xxxx-ProfilesMain-version, unpack it and transfer chosen profiles to the Profiles2 sub-folder of BRouter application data folder.
+* Here is the [[guide to get the profiles|Getting-profiles]] of interest.
  
 * You can also test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting their text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
 
