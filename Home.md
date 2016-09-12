@@ -14,7 +14,9 @@
 
 * [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
 
-* To get respective profiles, 
+* The **BRouter profiles** repository contains just the selected set of the profiles to avoid the profile flood. All generated profiles are stored in relevant ca/bike/foot template repositories. 
+
+* To get the profile(s), you need
       * download relevant ZIP archive BR-Bike-ProfilesMain /BR-Car-ProfilesMain / BR-Foot-ProfilesMain
       * unpack it
       * review the added legend file and related wiki pages
