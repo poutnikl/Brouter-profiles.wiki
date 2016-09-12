@@ -1,15 +1,12 @@
 ### To avoid or suppress confusion about Iswet flag:
 
-* iswet flag is not part of BRouter keywords nor features, but a user variable in my custom profiles.
+* iswet flag is not part of BRouter keywords nor features, but a user variable in my custom profiles. iswet flag has no relation to any OSM weather specific conditional tagging. Neither it forbides any road, in contrary to avoid_motorways or avoid_tolls flags in my car profiles. All the flag does is applying a different set of priorities for various combinations of OSM ways and surfaces. That leads to shifted decision point for routing algorithm what way to take.
 
-* The wet surface condition of ways may affect their attractiveness for the route planning or on-the-road decisions. Depending on riding purpose, surface type and personal perception sensitivity, there is a point where a biker re-evaluates his/her priorities about choosing alternatives. 
+* The surface wet condition of ways may affect their attractiveness for the route planning or on-the-road decisions. Iswet flag is intended for such situations, when a biker feels the overall surface wetness of OSM ways in the area crossed his/her "wet conditions decision point", depending on riding purpose, surface type and personal perception.  If a biker never feels such point is ever reached, iswet flag is useless for him/her and he/she may stop reading further. But others may find a use for it. Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But  if there is wet outside, I rather take this main road detour."_ What is already or still wet or muddy depends on the biker opinion. ( A commuting office girl on the Brompton folding bike differs to allweather hardcore MTBiker ).
+
 * Iswet addresses temporary wet surface conditions of natural origin. Persistent wet condition is out of iswet scope. There is OSM tagging to address it, like surface=mud, or ford=yes.
+
 * Cobblestone, setts, stones generally and grass can be slippery.  Sand, dust and fine gravel can get adhesive to equipment. Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
-* Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But  if there is wet outside, I rather take this main road detour."_ What is already or still wet or muddy depends on the biker opinion. ( A commuting office girl on the Brompton folding bike differs to allweather hardcore MTBiker ).
-
-* iswet flag has no relation to any OSM weather specific conditional tagging. Neither it forbides any road, in contrary to avoid_motorways or avoid_tolls flags in my car profiles. All the flag does is applying a different set of priorities for various combinations of OSM ways and surfaces. That leads to shifted decision point for routing algorithm what way to take.
-
-* Iswet flag is intended for such situations, when a biker feels the overall surface wetness of OSM ways in the area crossed his/her "is wet decision point".  If a biker never feels such point is ever reached, iswet flag is useless for him/her and he/she may stop reading further. But others may find a use for it.
 
 * The suggestions to name it maybemuddy or PotMud makes less sense on surfaces that do not get muddy when wet. Also not all effects of iswet are related to being muddy. E.g. it penalizes cobblestone or sett roads a lot, especially in downhill, as it is really dangerous surface at higher speed, if wet. Shortly, being wet is more general.     
 
