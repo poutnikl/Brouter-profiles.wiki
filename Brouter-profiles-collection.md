@@ -2,7 +2,7 @@
 
     * [[List of Bicycle profiles|Bicycle-Trekking-profiles]]  / [Trekking template wiki page](https://github.com/poutnikl/Trekking-Poutnik/wiki)
     * [[List of Hiking profiles|Hiking-profiles]] / [Hiking-profiles template wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki)
-    * [Experimental Car profiles](https://github.com/poutnikl/Car-Profile/tree/master) / [Car-Profile template wiki](https://github.com/poutnikl/Car-Profile/wiki) 
+    * [Experimental Car profiles](https://github.com/poutnikl/Car-Profile) / [Car-Profile template wiki](https://github.com/poutnikl/Car-Profile/wiki) 
 
 * The profiles are based on universal templates for hiking or biking respectively. They are derived by setting respective logical flags and numerical values to tweak the profile behavior, with given Profile self-explaining names. Advanced users can easily derive their own profile variants.
 
