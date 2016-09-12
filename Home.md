@@ -16,17 +16,9 @@
 
 * The **BRouter profiles** repository contains just the selected set of the profiles to avoid the profile flood. All generated profiles are stored in relevant ca/bike/foot template repositories. 
 
-* To get the profile(s), you need
-      * download relevant ZIP archive BR-Bike-ProfilesMain /BR-Car-ProfilesMain / BR-Foot-ProfilesMain
-      * unpack it
-      * review the added legend file and related wiki pages
-      * transfer chosen profiles to the Profiles2 subfolder of BRouter application data folder.
+* To get the profile(s), download the respective zip/7z archive BR-xxxx-ProfilesMain-version, unpack it and transfer chosen profiles to the Profiles2 sub-folder of BRouter application data folder.
  
 * You can also test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting their text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
-
-* For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
-     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
-     * and their respective wiki pages [Trekking-Poutnik wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki) / [Hiking-Poutnik wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki) / [Car-Profile wiki](https://github.com/poutnikl/Car-Profile/wiki)
 
 * As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
 
@@ -35,8 +27,9 @@
 
 ##### Profile development
 
-For reviewing development of my profile templates, * and/or testing of not yet published versions,  
- see repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik)  / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
+* For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
+     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
+     * and their respective wiki pages [Trekking-Poutnik wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki) / [Hiking-Poutnik wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki) / [Car-Profile wiki](https://github.com/poutnikl/Car-Profile/wiki)
 
 ***
 
