@@ -5,7 +5,7 @@
 * The routing / or just route generation can be done by one of the 3 ways:
     * By the Android application BRouter itself ( just route generation )
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally.
-    * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/)-useful profile for testing and route planning
+    * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
 
 * The bike profiles are mainly focused on trekking/travelling bikes, foot profiles on (mountain) hiking.  
 * For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
