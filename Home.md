@@ -7,12 +7,12 @@
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally.
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
 
-* The bike profiles are mainly focused on trekking/travelling bikes, foot profiles on (mountain) hiking.  
-* For bicycles, you may find help in [[Choosing bicycle profile page|Choosing-bicycle-profile]].
-
-* [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
+* The bike profiles are mainly focused on trekking/travelling bikes. See [[Choosing bicycle profile page|Choosing-bicycle-profile]].
+* The foot profiles are focused mainly on hiking / mountain hiking.  
 
 * [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
+
+* [[Brouter profiles collection|Brouter profiles collection]] gives general comment about the profiles.(need updates)  
 
 * To get respective profiles, 
       * download relevant ZIP archive BR-Bike-ProfilesMain /BR-Car-ProfilesMain / BR-Foot-ProfilesMain
