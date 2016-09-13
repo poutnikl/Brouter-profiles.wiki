@@ -4,7 +4,11 @@
 
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
+* **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side.
+
 * **OSM** = OpenStreetMap
+
+* **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
 
 
 
