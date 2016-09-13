@@ -26,6 +26,8 @@
 
 * **OSM** = OpenStreetMap
 
+* **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
+
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
 
 * **Template** is technically the BRouter profile as well, but is used instead as a base line for the profile generation. It is usually identical to the default profile. Other profiles are created by modifivcations its logical flags or numerical parameters.
