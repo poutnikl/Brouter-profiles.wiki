@@ -19,7 +19,6 @@ choose the profile with affix `-wet` , that shifts preferences toward more pleas
 * The marked cycle routes in context of OpenStreetMaps (OSM) are categorized to 4 classes.  For the purpose of my profiles, I divide them by default into 
     * Local group(LG)           Local routes(LCR) / Regional routes(RCR)
     * Long distance group(LD)   National route (NCR) / International routes ( ICR). 
-
     * By default, LG has lower priorities then LD, beingf somewhere between LD and not marked ways.
     * If you want LG to have the same priority as LD, choose profiles with `-CRSame`.
 
