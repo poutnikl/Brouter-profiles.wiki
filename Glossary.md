@@ -1,8 +1,9 @@
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated. 
 
-* **Costfactor(CF)** is proportionality constant for EL = CF . L,
+* **Costfactor(CF)** is proportionality constant for EL = CF . L, defining the **way** priority
     * where L is the physical length of the way segment.
     * EF is the equivalent length of perfect way the BRouter would take as equally good.
+    * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
 
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way scale before calculation.
     * Typical value is 60.
@@ -17,6 +18,7 @@
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
 
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
+    *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
 
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
