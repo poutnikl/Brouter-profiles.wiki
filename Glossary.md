@@ -10,5 +10,6 @@
 
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
 
+* **Template** is technically the BRouter profile as well, but is used instead as a base line for the profile generation. It is usually identical to the default profile. Other profiles are created by modifivcations its logical flags or numerical parameters.
 
 
