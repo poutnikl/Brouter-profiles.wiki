@@ -4,6 +4,18 @@
     * where L is the physical length of the way segment.
     * EF is the equivalent length of perfect way the BRouter would take as equally good.
 
+* **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way scale before calculation.
+    * Typical value is 60.
+    * Be aware that manual modifying of elevation management in BRouter standard profiles is OK. 
+    * But these parameters are in my bicycle/Hiking profiles calculated, so be aware of possible undesired sideeffects.
+
+* **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
+    * Typical value is 1.5.
+
+* **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
+    * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
+      max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
+
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
 
 * **Main road** is any way marked in OSM as highway=unclassified or better.
@@ -19,4 +31,6 @@
 * **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  
     *Note that Turncost(90) =Turncost is valid only for really rectangular scenario, like rectangular crossroads. Gradually bending curves are usually mapped in **OSM** as a sequence of several broken roads segments. BRouter evaluates such a curve like aserie of several curves.
 
+* **Uphillcost** - see Downhillcost
 
+* **Uphillcutoff** - see Downhillcost
