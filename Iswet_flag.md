@@ -1,5 +1,7 @@
 ### To avoid or suppress confusion about Iswet flag:
 
+* Suggested name of Locus GUI flag is **Wet conditions** 
+
 * **iswet flag is not about**  
     * BRouter keywords nor features, as it is a user variable in my custom profiles.
     * Addressing persistent wet conditions. There is OSM tagging for it, like surface=mud, or ford=yes.
