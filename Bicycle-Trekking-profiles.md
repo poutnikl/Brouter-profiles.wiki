@@ -1,10 +1,10 @@
-* These profiles are primarily intended for bike trekking, but can be - and some are -  tuned toward the road or MTB bikes. 
+* These profiles are primarily intended for bike trekking, but can be - and some are -  tuned toward the road or MTB usage. 
 
 * For road bikes, consider also usage of Fastbike/Velomobile/Pedelec/Recumbent profiles. Similarly, for serious MTB usage, consider true MTB profiles. See [Standard profiles](http://brouter.de/brouter/profiles2/), [Brouter discussion group](https://groups.google.com/forum/#!forum/osm-android-bikerouting) , where you can as well subscribe for [email interface](mailto:osm-android-bikerouting@googlegroups.com).
 
-* The basis for profiles is the [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) for combined **Roughness** track penalties.   It also implement priority shifts, addressings climbing/down-riding specifics and some other enhancements.
+* The basis for profiles is the [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). It has many modifications wrt standard Trekking profile. It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) for combined **Roughness** track penalties.   It also implement priority shifts, addresses climbing/down-riding specifics and some other enhancements.
 
-* The profiles are generated from the release version of template by a windows CMD script [sedbatch](https://github.com/poutnikl/Brouter-profiles/blob/master/sedbatch.bat) wit parameter "bike" and stored as [BR-Bike-Profiles.zip](https://github.com/poutnikl/Brouter-profiles/raw/master/BR-Bike-Profiles.zip).
+* The ways how to skip all talking, if familiar with the staff, is jumping to [[Getting profiles page|Getting-profiles]] 
 
 * This list is for now just a subset of all generated bike profiles. More can be seen in [Trekking Profile Template repository](https://github.com/poutnikl/Trekking-Poutnik) and within the above [sedbatch](https://github.com/poutnikl/Brouter-profiles/blob/master/sedbatch.bat) code. 
 
