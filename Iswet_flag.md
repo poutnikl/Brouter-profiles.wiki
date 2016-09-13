@@ -23,7 +23,7 @@
 * **Iswet applicability**
     * The main purpose of iswet in bike context is for _trekking bikes on mixed surface network_, switching road priorities, if there is "wet enough outside".
     * Paved-road-only bikers may find just a limited use for cobblestone/sett road cases. 
-    * MTB bikers riding soil/grass only trails may find little use for it, except for hiking note below, or eventually the fallback option if really very wet or if they are alrady tired. Some waterproof bikers may not feel affected by weather nor surface wet conditions, so iswet flags is definitely useless for them. 
+    * MTB bikers riding soil/grass only trails may find little use for it, except for hiking note below, or eventually the fallback option if really very wet or if they are already tired. 
     * Iswet gets some use for urban area walking on mixed surface OSM network. For hiking on mainly grass/soil trail there is very limited use for iswet flag, like slippery grass or dolomite stones being better than muddy slides. 
 
 * **Iswet implementation**
