@@ -7,10 +7,11 @@
     * Forbidding any road
 
 * **iswet flag is about**  
-    * Weather related, temporary surface wet conditions.(+)
+    * Weather related, temporary surface wet conditions.
     * Applying the different set of priorities for various combinations of OSM ways and surfaces.
     * Shifted decision point for routing algorithm what way from the alternatives to take.
-    * Situations, when a biker feels the overall surface wet conditions crossed his/her personal "wet conditions threshold", depending on riding purpose, surface type and personal perception. Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But during wet conditions, I rather take this main road detour."_ 
+    * Situations, when a biker feels the overall surface wet conditions crossed his/her personal "wet conditions threshold", depending on riding purpose, surface type and personal perception. 
+        * Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But during wet conditions, I rather take this main road detour."_ 
 
 *  There is several different **effects of the wet conditions**, affecting riding safety, difficulty or just convenience:
     * Slippery of Cobblestone, setts, stones generally and grass
