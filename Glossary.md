@@ -1,8 +1,9 @@
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated. 
 
-* **Costfactor(CF)** is proportionality constant for EL = CF . L, defining the **way** priority
-    * where L is the physical length of the way segment.
-    * EF is the equivalent length of perfect way the BRouter would take as equally good.
+* **Costfactor(CF)**  is the BRouter feature defining the **way** priority. The ideal way has CF=1. The lower priority a way has, the higher CF it has. CF is proportionality constant for **EL = CF . L**,
+    * where **L** is the physical length of the way segment.
+    * **EF** is the equivalent length of perfect way the BRouter would take as equally good.
+    * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
 
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
