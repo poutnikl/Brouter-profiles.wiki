@@ -9,10 +9,10 @@
 `assign   cycleroutes_pref       0.2 # costfactor penalty for not being cycleroute`  
 `assign   routelevel             2   # default =2, 1-icn only, 2 +ncn, 3 +rcn, 4 all`
 
-* Costfactor for non cycleroutes is then calculated as
+* Costfactor for non cycleroutes is then calculated as  
 ` Costfactor * ( 1 + cycleroute_pref ) - cycleroute_pref * ( 1- cycleroute_pref )  `
 
-* Similarly,  Costfactor for long distance cycleroutes is calculated as
+* Similarly,  Costfactor for long distance cycleroutes is calculated as  
 `max(1, Costfactor * ( 1 - cycleroute_pref ) + cycleroute_pref * ( 1- cycleroute_pref )  )`
 
 * Local cycleroutes have costfactor independent on cycleroute_pref parameter.
