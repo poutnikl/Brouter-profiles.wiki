@@ -3,12 +3,11 @@
 * The profiles are used to calculate routes for bicycles, pedestrians and experimentally cars
 * The routing is based on a subset of the OpenStreetMap community based vector maps.
 * The routing / or just route generation can be done by one of the 3 ways:
-    * By the Android application BRouter itself form [Google Play](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB) ( just route generation )
+    * By the Android application BRouter itself from [Google Play](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB) ( just route generation )
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally via routing service API.
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
 
-* The bike profiles are mainly focused on trekking/travelling bikes. See [[Choosing bicycle profile page|Choosing-bicycle-profile]].
-* The foot profiles are focused mainly on hiking / mountain hiking.  
+* The bike profiles are mainly focused on trekking/travelling bikes. See [[Choosing bicycle profile page|Choosing-bicycle-profile]]. The foot profiles are focused mainly on hiking / mountain hiking.  
 
 * [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
 
