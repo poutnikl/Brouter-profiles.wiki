@@ -7,8 +7,7 @@
 
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
-    * Be aware that manual modifying of elevation management in BRouter standard profiles is OK. 
-    * But these parameters are in my bicycle/Hiking profiles calculated, so be aware of possible undesired sideeffects.
+    * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired sideeffects.
 
 * **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
     * Typical value is 1.5.
@@ -16,6 +15,8 @@
 * **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
+
+* **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
 
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
