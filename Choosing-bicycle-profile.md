@@ -1,5 +1,3 @@
-* First note, only the major bicycle profiles variants are present in [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) repository to prevent profile flood/confusion. 
-
 * I suggest in first step to choose from this **main serie of profiles**, depending on the ride purpose.
 
      `FastBike*) - Trekking-Fast - Trekking-Dry or Trekking*)  - Trekking-MTB-Medium - MTB-light**) - MTB**) `
@@ -30,3 +28,8 @@ you may want to try profiles with `-SmallRoads` affix.
 * If you are not satisfied with available of profiles, review this GitHub wiki and inside profile comments,
 as various flags can be set manually in the profile, similarly as various numeric parameters.
 See especially the pages about [[MTB and smallpaved factors|MTB_factor-and-smallpaved_factor]]
+
+* Only the major bicycle profiles variants are present in [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) repository to prevent profile flood/confusion.   
+All profiles are in the [Bicycle trekking template repository](https://github.com/poutnikl/Trekking-Poutnik).
+
+* See [[Getting profiles|Getting-profiles]] Procedure .
