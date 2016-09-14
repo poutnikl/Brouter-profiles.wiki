@@ -1,5 +1,3 @@
-### Under development
-Use [Car-profile template info](https://github.com/poutnikl/Car-Profile)
 
 ***
 Under construction
@@ -15,3 +13,4 @@ Under construction
     * **road_restriction** with values 3-6 defines forbidden road to speed up long distance routing and to lower the resource consumption.
 
 [[More ideas here|Car-profile-ideas]]
+[See also Care profiles wiki](https://github.com/poutnikl/Car-Profile/wiki)
