@@ -13,6 +13,8 @@
 * **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
     * Typical value is 1.5.
 
+* **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used **SRTM** elevation data.
+
 * **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
@@ -33,6 +35,8 @@
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
+
+* **SRTM** ( Shuttle Radar Topography Mission ) was a space program of a radar survey of the Earth surface elevation by radar reflection. Originally it had resolution 90 m, later improved to 30m. 
 
 * **Template** is technically the BRouter profile as well, but is used instead as a base line for the profile generation. It is usually identical to the default profile. Other profiles are created by modifivcations its logical flags or numerical parameters.
 
