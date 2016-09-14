@@ -36,6 +36,8 @@
 
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
 
+* **[Smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness) is the OSM tag to evaluate physical usability for vehicles. combined with **MTB:scale**, it is used to evaluate driving conditions.
+
 * **SRTM** ( Shuttle Radar Topography Mission ) was a space program of a radar survey of the Earth surface elevation by radar reflection. Originally it had resolution 90 m, later improved to 30m. 
 
 * **Template** is technically the BRouter profile as well, but is used instead as a base line for the profile generation. It is usually identical to the default profile. Other profiles are created by modifivcations its logical flags or numerical parameters.
