@@ -5,8 +5,8 @@
     * EF is the equivalent length of perfect way the BRouter would take as equally good.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
 
-* **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way scale before calculation.
-    * Typical value is 60.
+* **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
+    * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
     * Be aware that manual modifying of elevation management in BRouter standard profiles is OK. 
     * But these parameters are in my bicycle/Hiking profiles calculated, so be aware of possible undesired sideeffects.
 
