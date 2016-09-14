@@ -6,11 +6,10 @@
 
 * More about the Eco idea is this: 
    * Let us have 2 alternative roads from A to B (Illustrative ).
-
-   * Route1 is 110 km long, with cruising speed 120 km/h, lasting 55 minutes, consuming 8 L/100 km, i.e. 7.33 L  
-Route2 is 90 km long, with cruising speed 90 km/h, lasting 60 minutes, consuming 6 L/100 km, i.e. 5.4 L  
-Route1 is slightly faster, but consumes more fuel, by longer distance and higher specific consumption.  
-Fast mode chooses Route1 as faster, Eco mode chooses Route2 as cheaper. 
+   * Route1 is 110 km long, with cruising speed 120 km/h, lasting 55 minutes, consuming 8 L/100 km, i.e. 7.33 L.
+   * Route2 is 90 km long, with cruising speed 90 km/h, lasting 60 minutes, consuming 6 L/100 km, i.e. 5.4 L.
+   * Route1 is slightly faster, but consumes more fuel, by longer distance and higher specific consumption.  
+   * Fast mode chooses Route1 as faster, Eco mode chooses Route2 as cheaper. 
 
 
 * Start/Stop points like crossroads and slowing down by curves affect traveling time in Fast profile and price in Eco profile. They are evaluated within abilities of Brouter scripts. 
