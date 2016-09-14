@@ -9,9 +9,15 @@
 `assign   cycleroutes_pref       0.2 # costfactor penalty for not being cycleroute`  
 `assign   routelevel             2   # default =2, 1-icn only, 2 +ncn, 3 +rcn, 4 all`
 
-    * Additionally, there are 2 internal computed parameters  
-`assign    network_coef           add 1.0 ( multiply -1.0 cycleroutes_pref )  # 1 - cycleroutes_pref`  
-`assign    no_network_coef        add 1.0 cycleroutes_pref                    # 1 + cycleroutes_pref`
+* Costfactor for non cycleroutes is then calculated as
+` Costfactor * ( 1 + cycleroute_pref ) - cycleroute_pref * ( 1- cycleroute_pref )  `
+
+* Similarly,  Costfactor for long distance cycleroutes is calculated as
+`max(1, Costfactor * ( 1 - cycleroute_pref ) + cycleroute_pref * ( 1- cycleroute_pref )  )`
+
+* Local cycleroutes have costfactor independent on cycleroute_pref parameter.
+
+* Below is the chart, how depends relative change of the way preference on cycleroute_pref parameter and original costfactor.
 
 [![Cycleroute_pref.png](https://s20.postimg.org/4z8onghbh/Cycleroute_pref.png)](https://postimg.org/image/qlnp4hfvt/)
 
