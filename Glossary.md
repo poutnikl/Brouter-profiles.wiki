@@ -51,6 +51,10 @@
 
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. Is used in both religious and outdoor contexts.
 
+* **Priorityclassifier** is a BRouter numerical parameter calculated for **ways** and used for generation of pictogram/voice navigation instructions. Higher values means the more significant(=noticeable) way, AFA it can be predicted from **OSM** data. To avoid navigation instruction flood, the BRouter author ( Arndt Brenschede ) decided the instructions are provided only if:
+    * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
+    * You are supposed to go straight ahead and some of other alternatives have the higher priority.
+    
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
