@@ -1,8 +1,6 @@
-* Brouter=bicycle router as Android application is primarily intended for bicycles, but its principles can be used for foot routes as well. It is off-line navigation engine and GPX route file generator for routes along [OpenStreetMaps](https://www.openstreetmap.org) ways. The companion [brouter-web](http://brouter.de/brouter-web/) can be used as well for the route planing along OSM ways, and profile testing. 
+* BRouter means Bicycle Router, but its principles can be used for foot routes as well. Profiles for hiking are the long term experiment, triggered by a user demand to make SAC_scale alpine restrictions for trip planning/routing for seniors. 
 
-* Profiles for hiking are the long term experiment, triggered by demand to make automatic SAC_scale restrictions for trip planning/routing. 
-
-* **BE AWARE** that _Brouter application and Brouter web **cannot be used for off-the-way free hiking**_, and the usage in areas with incomplete way mapping is very limited. Brouter is applicable to the OSM mapped ways/paths only.
+* **BE AWARE** that Brouter cannot be used for off-the-way free hiking. Its usage in areas with incomplete way mapping is very limited. Brouter is applicable to the OSM mapped **[[ways|glossary]]** only.
 
 * The usage of Brouter in mountains areas can be advantage,
 it the marked ways are the only legal a/o safe ways to follow ,especially in emergency or bad trail visibility.
