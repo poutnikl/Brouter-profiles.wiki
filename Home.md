@@ -1,4 +1,4 @@
-### Welcome to the Poutnik's Brouter custom profiles wiki
+### Welcome to the [[Poutnik's|Glossary]] Brouter custom profiles wiki
 
 * The profiles are used to calculate routes for bicycles, pedestrians and experimentally cars. [[Brouter profiles collection|Brouter profiles collection]] gives few general comments about the profiles.
 
@@ -17,22 +17,12 @@
 
 * You can test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting their text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
 
-
-
 ##### Profile development
 
 * For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
      * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
      * and their respective wiki pages [Trekking-Poutnik wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki) / [Hiking-Poutnik wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki) / [Car-Profile wiki](https://github.com/poutnikl/Car-Profile/wiki)
 
-***
 
-* Poutnik is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller)
 
-* Brouter is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
-[Setting up the Android App](http://brouter.de/brouter/readme.txt)  
-[Brouter KitKat survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
-[Brouter-web service](http://brouter.de/brouter-web/) is an online brother of Brouter app, useful for
-    * Online interactive route planning with viapoints and nogo areas
-    * Brouter profile testing
-    * GPX track preparation for Locus GPX navigation/guidance
+
