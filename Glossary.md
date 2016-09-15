@@ -1,6 +1,6 @@
 * **Brouter** is a 3rd party standalone [Android Application](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB). See [Setting up the Android App](http://brouter.de/brouter/readme.txt)  and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
-* **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, useful for
+* **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
     * Brouter profile testing
     * GPX track generation for GPX aware navigation/guidance applications.(Typically  OSMAnd, LocusMap or OruxMaps )
