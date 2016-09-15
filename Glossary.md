@@ -15,7 +15,7 @@
     * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
 
-* **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and in terrains. In **OSM** context, they come in 4 classes \:
+* **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
    * Local cycleroute network ( LCN )
    * Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN )
@@ -40,9 +40,9 @@
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
 
-* **Local cycleroutes** are in context of my profiles the routes determined as local by **routelevel** parameter, by default local and regional ones - see **cycleroutes**. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
+* **Local cycleroutes** are **cycleroutes** defined in context of my profiles as local by **routelevel** parameter, by default LCN and RCN. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
 
-* **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default national and international ones - see **cycleroutes**. See [[Marked routes|Marked-routes]]
+* **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
