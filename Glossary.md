@@ -1,11 +1,9 @@
-* **Brouter** is a 3rd party standalone Application see on [ Google Play Store](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB)  
-[Setting up the Android App](http://brouter.de/brouter/readme.txt)  
-[Brouter KitKat survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
-[Brouter-web service](http://brouter.de/brouter-web/) is an online brother of Brouter app, useful for
+* **Brouter** is a 3rd party standalone [Android Application](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB). See [Setting up the Android App](http://brouter.de/brouter/readme.txt)  and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
+
+* **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, useful for
     * Online interactive route planning with viapoints and nogo areas
     * Brouter profile testing
-    * GPX track preparation for Locus GPX navigation/guidance
-
+    * GPX track generation for GPX aware navigation/guidance applications.(Typically  OSMAnd, LocusMap or OruxMaps )
 
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated. 
 
@@ -62,7 +60,7 @@
 
 * **[SRTM - ( Shuttle Radar Topography Mission )](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission)**  was a space program of a radar survey of the Earth surface elevation by radar reflection. Originally it had resolution 90 m, later improved to 30m. 
 
-* **Template** is technically the BRouter profile as well, but is used instead as a base line for the profile generation. It is usually identical to the default profile. Other profiles are created by modifivcations its logical flags or numerical parameters.
+* **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
 
 * **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  
     * Note that Turncost(90) =Turncost is valid only for really rectangular scenario, like rectangular crossroads. Gradually bending curves are usually mapped in **OSM** as a sequence of several broken roads segments. BRouter evaluates such a curve like aserie of several curves.
