@@ -41,7 +41,9 @@
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
 
-* **OSM** = OpenStreetMap
+* **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
+
+* **Poutník* is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller
 
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
