@@ -6,7 +6,9 @@
 
 * Here is the [[Guide to get the profiles|Getting-profiles]] of interest.
  
-* As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].  An explanation of various terms is listed in [[Glossary|glossary]]. Some more verbose commentaries for Trekking/Hiking profiles  are on pages [[Trekking MTB Profiles legend|Trekking-MTB-Profiles---legend]] and [[Hiking profiles verbose comments|Hiking-profiles---verbose-comments]].
+* As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
+* An explanation of various terms is listed in [[Glossary|glossary]].
+* Some more verbose commentaries for Trekking/Hiking profiles  are on pages [[Trekking MTB Profiles legend|Trekking-MTB-Profiles---legend]] and [[Hiking profiles verbose comments|Hiking-profiles---verbose-comments]].
 
 ***
 
