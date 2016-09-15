@@ -1,6 +1,6 @@
 ### Welcome to the [[Poutnik's|Glossary]] Brouter custom profiles wiki
 
-* The profiles are used to calculate routes for bicycles, pedestrians and experimentally cars. [[Brouter profiles collection|Brouter profiles collection]] gives few general comments about the profiles.
+* The profiles are used by [[Brouter|Glossary]] to calculate routes for bicycles, pedestrians and experimentally cars. [[Brouter profiles collection|Brouter profiles collection]] gives few general comments about the profiles.
 
 * The bike profiles are mainly focused on trekking/travelling bikes. See [[Choosing bicycle profile|Choosing-bicycle-profile]]. The foot profiles are focused mainly on hiking / mountain hiking. [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
 
