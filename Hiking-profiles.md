@@ -11,9 +11,9 @@ but not in the Brouter (1.2) application.
 
 * **Walking-wet** and **Hiking-SAC2-wet** are intended to be used in rainy or wet weather, giving more priority to less problematic surfaces.
 
-* **Mountain-hiking** is intended for easy hiking in mountains, below the alpine difficulty scales SAC T4-T6, with optimal-maximal SAC scales T1-T3.
+* **Mountain-hiking-SAC3** is intended for hiking in mountains below the alpine difficulty [[SAC scales|Glossary]] T4-T6, with optimal-maximal SAC scales T1-T3.
 
-* See the full profile list to review Alpine hiking profiles (SAC opt-max T2-T4/T3-t5/T4-T6)
+* See the full profile list to review Alpine hiking profiles (SAC opt-max T2-T4/T3-T5/T4-T6)
 
 * More end user profiles can be easily derived by tuning tunable parameters of the template, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
