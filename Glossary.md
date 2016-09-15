@@ -82,14 +82,6 @@
     * 2 generates explicitly hints for LocusMap application in both Brouter and BROuter-web
     * 3 generates explicitly hints for OSMAnd   application in both Brouter and BROuter-web
 
-
-    * 0 generates no instructions(hints)
-
-
-
-
-
-
 * **Uphillcost** - see **Downhillcost**
 
 * **Uphillcostfactor** - see **Downhillcostfactor**.
