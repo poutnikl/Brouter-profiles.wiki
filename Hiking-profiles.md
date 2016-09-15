@@ -7,7 +7,7 @@
 * **Hiking-SAC2** is intended for easy hiking, with some stones under feet.(SAC opt-max T1-T2)
 
 * The old obsolete version of my Hiking profile [**Hiking-beta**](http://brouter.de/brouter/profiles2/hiking-beta.brf) is included in standard profile set of [**Brouter-web**](http://brouter.de/brouter-web/),
-but not in the Brouter (1.2) application.
+but not in the Brouter application.
 
 * **Walking-wet** and **Hiking-SAC2-wet** are intended to be used in rainy or wet weather, giving more priority to less problematic surfaces.
 
