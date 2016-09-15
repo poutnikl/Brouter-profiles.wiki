@@ -1,4 +1,4 @@
-* **Brouter** is a 3rd party standalone [Android Application](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB). See [Setting up the Android App](http://brouter.de/brouter/readme.txt)  and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
+* **Brouter** is a 3rd party standalone [Android Application](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB). Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations](https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue) for cars as well. See [Setting up the Android App](http://brouter.de/brouter/readme.txt)  and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
 * **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
