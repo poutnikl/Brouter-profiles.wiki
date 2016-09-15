@@ -21,6 +21,8 @@
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
     * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired sideeffects.
 
+* **Downhillcostfactor** ( not to be confused with downhillcost ) is **Costfactor**, that is used for a way going downhill ( slope >> **downhillcutoff** ). It may be calculated independently on Costfactor, or just modify its value.
+
 * **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
     * Typical value is 1.5.
 
@@ -64,4 +66,6 @@
 
 * **Uphillcost** - see Downhillcost
 
-* **Uphillcutoff** - see Downhillcost
+* **Uphillcostfactor** - see **Downhillcostfactor**.
+
+* **Uphillcutoff** - see Downhillcutoff
