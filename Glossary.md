@@ -68,6 +68,21 @@
 * **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  
     * Note that Turncost(90) =Turncost is valid only for really rectangular scenario, like rectangular crossroads. Gradually bending curves are usually mapped in **OSM** as a sequence of several broken roads segments. BRouter evaluates such a gradual 90 degree curve as a sequence of e.g. 4 curves per 22.5 degrees.
 
+* **turnInstructionMode** is the BRouter parameter affecting generation of navigation screen/voice instructions.
+`assign   turnInstructionMode  = 1  # 0=none, 1=auto-choose, 2=locus-style, 3=osmand-style`   
+    * 0 generates no instructions(hints)
+    * 1 generates instructions ONLY with Android application, with the format of application with last updated favourites. It generates NO hints with BRouter-web
+    * 2 generates explicitly hints for LocusMap application in both Brouter and BROuter-web
+    * 3 generates explicitly hints for OSMAnd   application in both Brouter and BROuter-web
+
+
+    * 0 generates no instructions(hints)
+
+
+
+
+
+
 * **Uphillcost** - see **Downhillcost**
 
 * **Uphillcostfactor** - see **Downhillcostfactor**.
