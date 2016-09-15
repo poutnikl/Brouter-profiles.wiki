@@ -14,11 +14,8 @@
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
 
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
-   * Local cycleroute network ( LCN )
-   * Regional cycleroute network ( RCN )
-   * National cycleroute network ( NCN )
-   * International cycleroute network ( ICN )
-
+   * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
+   * National cycleroute network ( NCN ), International cycleroute network ( ICN )
 
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
