@@ -16,9 +16,9 @@
     * By the Android application BRouter itself from [Google Play](https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB) ( just route generation )
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally via routing service API.
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
-        * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary]]
-
-* You can test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting their text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
+        * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary]].
+        * You can test the profiles online on [Brouter-web frontend](http://brouter.de/brouter-web/) by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. 
+        * You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
 
 ##### Profile development
 
