@@ -1,14 +1,13 @@
 ### Welcome to the [[Poutnik's|Glossary]] Brouter custom profiles wiki
 
-* The profiles are used by [[Brouter|Glossary]] to calculate routes for bicycles, pedestrians and experimentally cars. [[Brouter profiles collection|Brouter profiles collection]] gives few general comments about the profiles.
+* The profiles are used by [[Brouter|Glossary]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/travelling bikes. The foot profiles are focused mainly on hiking / mountain hiking. [[Brouter profiles collection]] gives few general comments about the profiles.
 
-* The bike profiles are mainly focused on trekking/travelling bikes. See [[Choosing bicycle profile|Choosing-bicycle-profile]]. The foot profiles are focused mainly on hiking / mountain hiking. [[Bicycle-Trekking-profiles|Bicycle-Trekking-profiles]] / [[Hiking-profiles|Hiking-profiles]] / [[Car-profiles|Car-profiles]] wiki pages contain more deeply commented various aspects of profile options and way how to activate them. 
+* See [[Choosing-bicycle-profile]] and the [[Guide to get the profiles|Getting-profiles]] of interest. 
 
-* Here is the [[Guide to get the profiles|Getting-profiles]] of interest.
+The pages [[Bicycle-Trekking-profiles]] / [[Hiking-profiles]] / [[Car-profiles]] contain more deeply commented various aspects of profile options and way how to activate them.  Some more verbose commentaries for Trekking/Hiking profiles  are on pages [[Trekking-MTB-Profiles---legend]] and [[Hiking-profiles---verbose-comments]].
  
 * As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
 * An explanation of various terms is listed in [[Glossary|glossary]].
-* Some more verbose commentaries for Trekking/Hiking profiles  are on pages [[Trekking MTB Profiles legend|Trekking-MTB-Profiles---legend]] and [[Hiking profiles verbose comments|Hiking-profiles---verbose-comments]].
 
 ***
 
