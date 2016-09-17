@@ -1,5 +1,6 @@
 
-### A-N  [**O-Z**](#o-z)
+### A-N 
+[**O-Z**](#o-z)
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
@@ -58,7 +59,8 @@
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
 
-### O-Z  [**A-N**](#a-n)
+### O-Z
+[**A-N**](#a-n)
 
 * **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
 
