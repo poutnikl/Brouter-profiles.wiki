@@ -1,10 +1,11 @@
-* There is several ways to get profiles.
+* **Recommended for most users** is to get one of selected profiles:
+   *  Download the respective archive `BR-xxxx-ProfilesMain` from [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles). Only the most used profiles are stored there.
+   * Review the present Legend file and wiki information. 
+   * Unpack and transfer the chosen profile(s) and to `profiles2` sub-folder of `Brouter` data folder ( Its placement is device specific ). 
 
-* (Recommended for most users) Download the respective archive `BR-xxxx-ProfilesMain` ( in zip or 7zip format) from [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles). Review the present Legend file and wiki information. Unpack and transfer the chosen profile(s) and to `profiles2` sub-folder of `Brouter` data folder ( Its placement is device specific ). Only the most used profiles are stored there.
+* If the profile of the interest is not present above, try to download the complete profile archive from the respective template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile), with the same procedure as above.
 
-* If the profile of the interest is not present above, try to download the full profile archive from the respective template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile), with the same procedure as above.
-
-* If you want profiles always based on the latest versions of the profile templates, and if you use Windows, you can Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat) via the same procedure I generate the profiles: 
+* If you want profiles based on the latest versions of the profile templates, and if you use Windows, you can Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat) via the same procedure I generate the profiles: 
 
      * Check its prerequisities inside the batch code, i.e. presence and provided location of
           * sed.exe  ( sed and wget can be provided by cygwin installation - see comments in sedbatch.bat )
