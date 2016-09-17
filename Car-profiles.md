@@ -13,15 +13,13 @@ Under construction
     * **road_restriction** with values 3-6 defines forbidden road to speed up long distance routing and to lower the resource consumption.
 
 ***
-* [[Costfactor(CF)|glossary]] is used to prioritize ways according to estimations of time or fuel spent per distance. 
-   * A 10 km long road that takes 50% more time than the fastest way is penalized with CF 1.5, so it is taken as if its length was 15 km.  
-   * Similarly a 10 km long road that is estimated to consume 20% more fuel than the ideal most economic road is penalized with CF 1.2, so it is taken as if its length was 12 km. 
-   * As an illustration, imagine 2 alternative roads from A to B.
-      * Route1 is 110 km long, with cruising speed 120 km/h, lasting 55 minutes, consuming e.g. 8 L/100 km, i.e. 7.33 L.
-      * Route2 is 90 km long, with cruising speed 90 km/h, lasting 60 minutes, consuming e.g. 6 L/100 km, i.e. 5.4 L.
-      * Route1 is slightly faster, but consumes more fuel, by longer distance and higher specific consumption.  
-      * Fast mode chooses Route1 as faster, Eco mode chooses Route2 as cheaper. 
+* The prioritizing of ways according to the travel time or spent fuel is managed by [[Costfactor(CF)|glossary]]. A 10 km long road that takes 50% more time than the fastest way is penalized with CF 1.5, so it is taken as if its length was 15 km.  Similarly, a 10 km long road that is estimated to consume 20% more fuel than the ideal most economic road is penalized with CF 1.2, so it is taken as if its length was 12 km. 
 
+* As an illustration, imagine 2 alternative roads from A to B.
+   * Route1 is 110 km long, with cruising speed 120 km/h, lasting 55 minutes, consuming e.g. 8 L/100 km, i.e. 7.33 L.
+   * Route2 is 90 km long, with cruising speed 90 km/h, lasting 60 minutes, consuming e.g. 6 L/100 km, i.e. 5.4 L.
+   * Route1 is slightly faster, but consumes more fuel, by longer distance and higher specific consumption.  
+   * Fast mode chooses Route1 as faster, Eco mode chooses Route2 as cheaper. 
 
 * Start/Stop points like crossroads and slowing down by curves affect traveling time in Fast profile and price in Eco profile. They are evaluated within abilities of Brouter scripts. 
 
