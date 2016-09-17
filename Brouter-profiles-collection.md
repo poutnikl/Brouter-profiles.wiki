@@ -1,6 +1,7 @@
-All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
+* All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
 
-* Advanced users can easily derive their own profile variants.
+* Ready to use profiles can be obtained at [[Getting-profiles]],  
+For bike profile with advantage of [[Choosing-bicycle-profile]]
 
 |Profile commentaries |Transportation mode profile template wiki |
 |---------------------|------------------------------------------|
