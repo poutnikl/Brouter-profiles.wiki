@@ -15,9 +15,10 @@
 
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated. 
 
-* **Costfactor(CF)**  is the BRouter feature defining the **way** priority. The ideal way has CF=1. The lower priority a way has, the higher CF it has. CF is proportionality constant for **EL = CF . L**,
-    * where **L** is the physical length of the way segment.
-    * **EF** is the equivalent length of perfect way the BRouter would take as equally good.
+* **Costfactor(CF)**  is the BRouter feature defining the **way** priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
+    * CF is proportionality constant for EL = CF . L,
+       * where L is the physical length of the way segment.
+       * EF is the equivalent length of perfect way the BRouter would take as equally good.
     * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
     * If a route segment is forbidden for bicycle ride, but pedestrians are allowed, the bicycle routing is still allowed, with costfactor at least 5. It takes than 200 m of leading a bicycle as at least 1000 m of bicycle ride.
@@ -43,6 +44,8 @@
 * **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
+
+* **Equivalent length** of a way is the length of the ideal way with costfactor=1.0, zero initialcost, turncost and elevationcost, that would be for the routing algorithm equally good to take.
 
 * **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
 
@@ -83,7 +86,7 @@
 
 * **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
 
-* **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  
+* **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  The way turncost is the sum of turncosts of all its curves. 
     * Note that Turncost(90) =Turncost is valid only for really rectangular scenario, like rectangular crossroads. Gradually bending curves are usually mapped in **OSM** as a sequence of several broken roads segments. BRouter evaluates such a gradual 90 degree curve as a sequence of e.g. 4 curves per 22.5 degrees.
 
 * **turnInstructionMode** is the BRouter parameter affecting generation of navigation screen/voice instructions.
