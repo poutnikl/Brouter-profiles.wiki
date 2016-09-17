@@ -13,7 +13,8 @@
     * Brouter profile testing
     * GPX track generation for GPX aware navigation/guidance applications.(Typically  OSMAnd, LocusMap or OruxMaps )
 
-* **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated. 
+* **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated.  
+Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
 
 * **Costfactor(CF)**  is the BRouter feature defining the **way** priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
     * CF is proportionality constant for EL = CF . L,
