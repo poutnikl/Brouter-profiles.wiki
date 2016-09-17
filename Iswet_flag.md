@@ -46,6 +46,3 @@ Imagine decision case of 5 km of primary road and alternative unpaved track.(num
 ***
 
 * Loosely related to Iswet flag are [[MTB_factor and smallpaved_factor|MTB_factor-and-smallpaved_factor]], but they serve different purposes.
-    * Logical Iswet addresses weather determined preference shifts.
-    * Numerical MTB_factor (renamed as Offroad factor for hiking profiles) addresses shifts of the profile behaviour toward MTB or road-bike profile.
-    * Numerical smallpaved_factor puts extra focus to being trekking profile,progressively penalizing big roads and unpaved ways.   All can be combined.
