@@ -13,7 +13,6 @@
     * Applying the different set of priorities for various combinations of OSM ways and surfaces.
     * Shifted decision point for routing algorithm what way from the alternatives to take.
     * Situations, when a biker feels the overall surface wet conditions crossed his/her personal "wet conditions threshold", depending on riding purpose, surface type and personal perception. 
-        * Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But during wet conditions, I rather take this main road detour."_ 
 
 * **Iswet applicability**
     * The main purpose of iswet in bike context is for _trekking bikes on mixed surface network_, switching road priorities, if there is "wet enough outside".
