@@ -15,16 +15,17 @@
     * Situations, when a biker feels the overall surface wet conditions crossed his/her personal "wet conditions threshold", depending on riding purpose, surface type and personal perception. 
         * Most bikers are familiar with typical scenario _"I usually take this shortcut along the soily but fine track. But during wet conditions, I rather take this main road detour."_ 
 
-*  There is several different **effects of the wet conditions**, affecting riding safety, difficulty or just convenience:
-    * Slippery of Cobblestone, setts, stones generally and grass
-    * Stickiness of sand, dust and fine gravel
-    * Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
-
 * **Iswet applicability**
     * The main purpose of iswet in bike context is for _trekking bikes on mixed surface network_, switching road priorities, if there is "wet enough outside".
     * Paved-road-only bikers may find just a limited use for cobblestone/sett road cases. 
     * MTB bikers riding soil/grass only trails may find little use for it, except for hiking note below, or eventually the fallback option if really very wet or if they are already tired. 
     * Iswet gets some use for urban area walking on mixed surface OSM network. For hiking on mainly grass/soil trail there is very limited use for iswet flag, like slippery grass or dolomite stones being better than muddy slides. 
+
+* **Effects of the wet conditions** may affect safety, difficulty or just convenience:
+    * Slippery of Cobblestone, setts, stones generally and grass
+    * Stickiness of sand, dust and fine gravel
+    * Soil and dust can get sticky, muddy, slippery, "splashy" and "pondy".
+
 
 * **Iswet implementation**
     * Road preferences are in BRouter expressed as the proportionality constant called **costfactor(CF)**. Any way of the length L is taken as if it has an equivalent length(EL) = CF . L.
