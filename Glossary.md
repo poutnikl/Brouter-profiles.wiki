@@ -59,7 +59,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
-* **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side.
+* **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
 
