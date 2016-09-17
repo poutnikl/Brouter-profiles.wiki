@@ -28,16 +28,14 @@
 
 
 * **Iswet implementation**
-    * Road preferences are in BRouter expressed as the proportionality constant called **costfactor(CF)**. Any way of the length L is taken as if it has an equivalent length(EL) = CF . L.
-         * In fact, everything is in BRouter expressed as EL and Brouter always search for the shortest total EL.one. It covers also initial way costs(ferries, switching roads) , turncost(curves) and the elevation changes.  
-    * Iswet increases CF ( by various amount ) for the affected ways and mildly decrease CF of paved ways( but the case for cobblestones/setts ).
+    * Road preferences are in BRouter expressed as [[costfactor(CF)|Glossary]]. Iswet increases CF ( by various amount ) for the affected ways and mildly decrease CF of paved ways( but the case for cobblestones/setts ).
     
 * **Example**
 
 Imagine decision case of 5 km of primary road and alternative unpaved track.(numbers just illustrative )
 
-|Track length[km]|Dry conditions decision |Wet conditions decision|
-|    :----:      | :--------------------- | :-------------------- |
+|Track length[km]|Dry conditions decision |Wet conditions decision
+|    :----:      | :--------------------- | :-------------------- 
 |1.0|I prefer tracks to cars|Shortcut is good to take|
 |1.5|I prefer tracks to cars|Shortcut is still good to take|
 |3.0|I prefer tracks to cars|Hm, I rather take the primary|
