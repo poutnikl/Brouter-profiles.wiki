@@ -2,7 +2,7 @@
 
 * To review intended use of Brouter for hiking, [[See more verbose info|Hiking-profiles---verbose-comments]].
 
-* **Walking.brf** is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1)
+* **Walking.brf** is the profile intended for easy paths, avoiding stoney terrains, as well as for general walks.(max SAC T1 in OSM [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale))
 
 * **Hiking-SAC2** is intended for easy hiking, with some stones under feet.(SAC opt-max T1-T2)
 
