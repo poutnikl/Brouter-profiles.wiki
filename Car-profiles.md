@@ -25,9 +25,9 @@ Under construction
 
 * As car routes are usually longer than bicycle routes, you may notice time outs in Locus for routes longer than 50-100 km, if navigation is configured to use Brouter. The reason is Brouter is computation intensive and Locus may not be patient enough.  There are 2 solutions>
 
-   1. - Generate GPX file and navigate along it.
+   1. Generate GPX file and navigate along it.
 
-   2. - Use timeout free BRouter routing generation. When Locus raises timeout msg, switch BRouter and select <.....> item at the top of the BRouter profiles list. It will continue in the route calculation in the timeoutfree mode. if you use the same destination+profile later in Locus, it will be fast enough to fit the time out limits. It is like a kind of the Brouter training for a particular route.  The data are volatile, so one must not use other Brouter routing in between.
+   2. Use timeout free BRouter routing generation. When Locus raises timeout msg, switch BRouter and select <.....> item at the top of the BRouter profiles list. It will continue in the route calculation in the timeoutfree mode. if you use the same destination+profile later in Locus, it will be fast enough to fit the time out limits. It is like a kind of the Brouter training for a particular route.  The data are volatile, so one must not use other Brouter routing in between.
 
 ***
 Fuel consuption estimation for given steady speed is derived from [mpgforspeed site](http://www.mpgforspeed.com).
