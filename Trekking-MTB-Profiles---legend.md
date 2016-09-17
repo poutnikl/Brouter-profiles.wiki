@@ -7,11 +7,14 @@
 * The idea behind Trekking MTB profiles is involving **MTB_factor** parameter, that causes...
       * progressive promotion of "bad" ways worse than small paved ways
       * progressive penalization of main roads
-      * rate of promotion/penalization is given by [[way coefficient|MTB_factor-and-smallpaved_factor]] and MTB_factor.
       * progressive cancelling eventual Smoothness/MTB-scale penalty and up/downhill costs,  
         full cancelling at MTB_factor = +3.0
 
-* MTB_factor can be combined with iswet=true/false flag, creating wet Trekking MTB profile variants (not tested ).
+* The rate of promotion/penalization is given by [[way coefficient|MTB_factor-and-smallpaved_factor]] and MTB_factor.
+
+* MTB_factor be negative, reversing the effect, making Fast Trekking profiles.
+
+* MTB_factor can be combined with iswet flag and smallpaved_factor.
 
 * MTB_factor can be used for profile trimming to balance personal preferences toward main roads and MTB trails.
 
