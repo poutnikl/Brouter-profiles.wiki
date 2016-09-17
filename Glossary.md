@@ -17,6 +17,7 @@
     * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
     * If a route segment is forbidden for bicycle ride, but pedestrians are allowed, the bicycle routing is still allowed, with costfactor at least 5. It takes than 200 m of leading a bicycle as at least 1000 m of bicycle ride.
+    * CF is not the only parameter affecting the final **Effective length** of the way. See also **Turncost**, **InitialCost** and **ElevationCost**
 
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
@@ -32,6 +33,8 @@
     * Typical value is 1.5.
 
 * **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used **SRTM** elevation data.
+
+* **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**.
 
 * **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
