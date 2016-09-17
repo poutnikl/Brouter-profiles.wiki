@@ -13,7 +13,9 @@
 
 * The routing / or just route generation can be done by one of the 3 ways:
     * By the Android application BRouter itself from [Google Play][1] ( just route generation )
-    * By Android GPS navigation application OSMAnd, Locus and OruxMaps, that call BRouter internally via routing service API.
+    * By Android GPS navigation application OSMAnd, Locus and OruxMaps
+        * via routing service API, that call BRouter internally.
+        * via navigation along imported BRouter GPX route(track)
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
         * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary]].
         * You can test the profiles online on [Brouter-web frontend][2] by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. 
