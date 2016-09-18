@@ -1,6 +1,8 @@
-* These profiles are primarily intended for bike trekking, but can be - and some are -  tuned toward the road or MTB usage. 
+* The way how to skip all talking, if being familiar with all the wiki info, is jumping to [[Getting profiles page|Getting-profiles]] 
 
-* For road bikes, consider also usage of Fastbike/Velomobile/Pedelec/Recumbent profiles. Similarly, for serious MTB usage, consider true MTB profiles. See [Standard profiles](http://brouter.de/brouter/profiles2/), [Brouter discussion group](https://groups.google.com/forum/#!forum/osm-android-bikerouting) , where you can as well subscribe for [email interface](mailto:osm-android-bikerouting@googlegroups.com).
+* The profiles are primarily intended for bike trekking, but some are , or can be tuned toward the road or MTB usage. 
+
+
 
 * The basis for profiles is the [Trekking-Poutnik template.](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf). It has many modifications wrt standard Trekking profile. It implements usage of OSM tags [Smoothness](http://wiki.openstreetmap.org/wiki/Key:smoothness#Values) and  [MTB scale](http://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6) for combined **Roughness** track penalties.   It also implement priority shifts, addresses climbing/down-riding specifics and some other enhancements.
 
@@ -19,7 +21,8 @@
   * **Trekking MTB strong**
   * **Trekking-Fast**
 
-* **MTB** AND **MTB-light** profiles were developed with cooperation with a MTBiker, involving also [smallpaved_factor](https://github.com/poutnikl/Brouter-profiles/wiki/MTB_factor-and-smallpaved_factor), promoting more the small paved roads and tracks.
+* **MTB** AND **MTB-light** profiles were developed with cooperation with a MTBikers, involving [[MTB_factor-and-smallpaved_factor]], promoting more the small paved roads and tracks. See also  [[Trekking-MTB-Profiles---legend]].
 
+***
 
-* Here you can find [comments about MTB factor profile tuning.](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend) 
+* For road bikes, consider also usage of Fastbike/Velomobile/Pedelec/Recumbent profiles. Similarly, for serious MTB usage, consider true MTB profiles. See [Standard profiles](http://brouter.de/brouter/profiles2/), [Brouter discussion group](https://groups.google.com/forum/#!forum/osm-android-bikerouting) , where you can as well subscribe for [email interface](mailto:osm-android-bikerouting@googlegroups.com).
