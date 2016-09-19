@@ -19,6 +19,7 @@
 
 * There are 3 types of the cycleroutes, regarding cycleroute_pref parameters.   
 
+cycleroute_pref value|Comment
 ---|---
 Cycleroute_pref 0.0|Used for -ICR profiles ( ignore cycleroutes, supposing no cycleroutes exist)
 Cycleroute_pref 0.2|Default value for bike profiles, with mild cycleroute preference.
