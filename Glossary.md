@@ -31,6 +31,9 @@
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
 
+* **cycleroute_pref** is numeric parameter managing level of cycleroute prferences. Its default value 0.2 means just the mild preference. 
+[![snap373.png](https://s20.postimg.org/8tlw1p6zx/snap373.png)](https://postimg.org/image/5ziqo94tl/)
+
 [**TOP**](#top) 
 ### D
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
