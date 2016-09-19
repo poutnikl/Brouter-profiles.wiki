@@ -3,7 +3,7 @@
 ### A 
 ### B 
 
-* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
+* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was offline routing and  travelling route generation for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
