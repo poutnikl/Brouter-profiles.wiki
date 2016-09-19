@@ -87,7 +87,7 @@ assign hills N|meaning
 
 [**TOP**](#top) 
 ### M
-* **Main road** is any way marked in OSM as highway=unclassified or better.
+* **Main road** is any way marked in OSM as [highway](https://wiki.openstreetmap.org/wiki/Key:highway#Roads)=unclassified or better.
 
 * **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
