@@ -18,7 +18,7 @@
         * via navigation along imported BRouter GPX route(track)
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
         * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary#t]].
-        * You can test the profiles online on [Brouter-web frontend][2] by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. 
+        * You can test the profiles online by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. 
         * You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
 
  
