@@ -4,7 +4,8 @@
 * The bike profiles are mainly focused on trekking/travelling bikes. 
 * The foot profiles are focused mainly on hiking / mountain hiking.
 * [[Brouter profiles collection]] gives few general comments about the profiles.
-* See [[Choosing-bicycle-profile]] ( choosing car or hiking profile is more straight-forward) and the [[Guide to get the profiles|Getting-profiles]] of interest. 
+* [[Choosing-bicycle-profile]] can advice you what you need for the bike( choosing car or hiking profile is more straight-forward)
+* [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. 
 * The pages [[Bicycle-Trekking-profiles]] / [[Hiking-profiles]] / [[Car-profiles]] contain more deeply commented various aspects of profile options and way how to activate them. 
 * An explanation of various terms is listed in [[Glossary|glossary]].
 
