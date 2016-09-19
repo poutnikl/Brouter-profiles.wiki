@@ -16,7 +16,7 @@
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps
         * via routing service API, that call BRouter internally.
         * via navigation along imported BRouter GPX route(track)
-    * By [[BRouter Web Desktop Frontend|glossary#b]] - useful for profile testing and route planning
+    * By [[BRouter Web Desktop Frontend|glossary#b]] - useful for profile testing, route planning and GPX exports
  
 ##### Profile development
 
