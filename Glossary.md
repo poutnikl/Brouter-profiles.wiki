@@ -105,9 +105,9 @@ avoid_motorways value|Meaning|Comment
 1|No restriction|( avoid_toll/motorways/unpaved still can take place)
 2|Avoids unpaved[**ways**](#w)|Equivalent to avoid_unpaved
 3|Minor roads|Only mainroads and urban roads, no paved tracks
-4|Tertiary roads|Only highway=tertiary and better ( including links ). Only 1 pass is performed.
-5|Secondary roads|Only highway=Secondary and better ( including links ). Only 1 pass is performed.
-6|Primary roads|Only highway=Primary and better ( including links ). Only 1 pass is performed.
+4|Tertiary roads|Only highway=tertiary(link) and better. For values 4-6, only 1 pass is performed.
+5|Secondary roads|Only highway=Secondary(link) and better.
+6|Primary roads|Only highway=Primary(link) and better.
 
 [**TOP**](#top) 
 ### S
