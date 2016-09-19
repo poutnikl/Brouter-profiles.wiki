@@ -25,7 +25,7 @@
     * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
     * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways.
     * If a route segment is forbidden for bicycle ride, but pedestrians are allowed, the bicycle routing is still allowed, with costfactor at least 5. It takes than 200 m of leading a bicycle as at least 1000 m of bicycle ride.
-    * CF is not the only parameter affecting the final **Effective length** of the way. See also **Turncost**, **InitialCost** and **ElevationCost**
+    * CF is not the only parameter affecting the final [Effective length](#e) of the [way](#w), but additional parameters [Turncost](#t), [InitialCost](#i) and [ElevationCost](#e) are added.
 
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical [way](#w) signs. In [OSM](#o) context, they come in 4 classes. The former two are in context of my profile considered as [local cycleroutes](#l) ones( by default ), the latter two as [long distance cycleroutes](#l).
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
@@ -35,20 +35,19 @@
 
 [**TOP**](#top) 
 ### D
-* **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
+* **Downhillcost** as the BRouter feature is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
-    * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired sideeffects.
+    * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired side effects.
 
-* **Downhillcostfactor** ( not to be confused with downhillcost ) is **Costfactor**, that is used for a way going downhill ( slope >> **downhillcutoff** ). It may be calculated independently on Costfactor, or just modify its value.
+* **Downhillcostfactor** ( not to be confused with downhillcost ) is [Costfactor](#c), that is used for a way going downhill ( slope \> [downhillcutoff](#d). It may be calculated either independently on the Costfactor, either as a modifier of the Costfactor value.
 
-* **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
-    * Typical value is 1.5.
+* **Downhillcutoff** as the BRouter feature is the percent threshold, under which the ways are considered flat, i.e. not downhill. Typical value is 1.5. Note that all [ways](#w) with the slope within range Downhillcutoff-Uphillcutoff are considered as flat terrain roads.
 
 [**TOP**](#top) 
 ### E
-* **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used [SRTM](#s) elevation data.
+* **Elevation Buffer** is BRouter feature to filter elevation noise, often caused by the artefacts of used [SRTM](#s) elevation data.
 
-* **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**.
+* **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**. Typical value is 60, so 100m of considered elevation = 6 km of Equivalent length.
 
 * **Elevation evaluation** is done via **UP/Downhillcost/cutoffs**. The penalty in the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
