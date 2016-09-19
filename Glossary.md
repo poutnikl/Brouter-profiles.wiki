@@ -65,6 +65,8 @@
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
 [**TOP**](#top) 
 
+* **iswet** is a flag parameter in my bike/foot profile, turned ON in the profiles applicable during [[wet conditions|iswet_flag]. It shifts [OSM way](#w) preferences in favor of paved surfaces, but without attempt to avoid them.
+
 ### J
 ### K
 ### L
