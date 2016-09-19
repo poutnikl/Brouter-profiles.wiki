@@ -27,8 +27,6 @@ Cycleroute_pref 0.6|Used for -FCR profiles ( follow cycleroutes), trying to stic
 
 * Below is the chart, how depends relative change of the way preference on cycleroute_pref parameter and original costfactor.
 
-[![Cycleroute_pref.png](https://s20.postimg.org/4z8onghbh/Cycleroute_pref.png)](https://postimg.org/image/qlnp4hfvt/)
-
-( to be continued ... )
+[![snap373.png](http://s20.postimg.org/8tlw1p6zx/snap373.png)](http://postimg.org/image/5ziqo94tl/)
 
 
