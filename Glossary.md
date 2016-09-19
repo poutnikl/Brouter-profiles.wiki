@@ -99,14 +99,15 @@ A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](
 ### R
 
 * **road_restrictions** is a numeric parameter of my car profiles. In contrary to flags **avoid_toll**, **avoid_motorways**, **avoid_unpaved**, its primarily purpose it to limit range of considered ways to increase routing speed. 
-avoid_motorways values|comment
----|---
-1|No restriction ( avoid_toll/motorways/unpaved still can take place)
-2|Avoids unpaved [**ways**](#w)
-3|
-4|
-5|
-6|
+
+avoid_motorways value|Meaning|Comment
+---|---|---
+1|No restriction|( avoid_toll/motorways/unpaved still can take place)
+2|Avoids unpaved[**ways**](#w)|Equivalent to avoid_unpaved
+3|Minor roads|Only mainroads and urban roads, no paved tracks
+4|Tertiary roads|Only highway=tertiary and better ( including links ). Only 1 pass is performed.
+5|Secondary roads|Only highway=Secondary and better ( including links ). Only 1 pass is performed.
+6|Primary roads|Only highway=Primary and better ( including links ). Only 1 pass is performed.
 
 [**TOP**](#top) 
 ### S
