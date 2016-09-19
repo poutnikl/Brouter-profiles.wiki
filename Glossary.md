@@ -64,15 +64,15 @@ A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
 [**TOP**](#top) 
+
+### J
+### K
 ### L
 * **Local cycleroutes** are **cycleroutes** defined in context of my profiles as local by **routelevel** parameter, by default LCN and RCN. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
 [**TOP**](#top) 
-### J
-### K
-### L
 ### M
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
