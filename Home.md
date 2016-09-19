@@ -6,7 +6,6 @@
 
 * The pages [[Bicycle-Trekking-profiles]] / [[Hiking-profiles]] / [[Car-profiles]] contain more deeply commented various aspects of profile options and way how to activate them. 
   
-* As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
 * An explanation of various terms is listed in [[Glossary|glossary]].
 
 ***
