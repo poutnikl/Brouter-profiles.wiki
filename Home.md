@@ -1,6 +1,6 @@
-### Welcome to the [[Poutnik's|Glossary]] Brouter custom profiles wiki
+### Welcome to the [[Poutnik's|Glossary#p]] Brouter custom profiles wiki
 
-* The profiles are used by [[Brouter|Glossary]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/travelling bikes. The foot profiles are focused mainly on hiking / mountain hiking. [[Brouter profiles collection]] gives few general comments about the profiles.
+* The profiles are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/travelling bikes. The foot profiles are focused mainly on hiking / mountain hiking. [[Brouter profiles collection]] gives few general comments about the profiles.
 
 * See [[Choosing-bicycle-profile]] ( choosing car or hiking profile is more straight-forward) and the [[Guide to get the profiles|Getting-profiles]] of interest. 
 
@@ -17,7 +17,7 @@
         * via routing service API, that call BRouter internally.
         * via navigation along imported BRouter GPX route(track)
     * By [BRouter Web Desktop Frontend](http://brouter.de/brouter-web/) - useful for profile testing and route planning
-        * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary]].
+        * Be aware if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary#t]].
         * You can test the profiles online on [Brouter-web frontend][2] by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. 
         * You can let the Web to generate GPX file and import it to Phone application to view it on route you along it.
 
@@ -33,5 +33,3 @@
 [3]: https://github.com/poutnikl/Trekking-Poutnik/wiki
 [4]: https://github.com/poutnikl/Hiking-Poutnik/wiki
 [5]: https://github.com/poutnikl/Car-Profile/wiki
-
-
