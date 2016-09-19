@@ -15,6 +15,10 @@
 
 * **MTB** AND **MTB-light** profiles were developed with cooperation with a MTBikers, involving [[MTB_factor-and-smallpaved_factor]], promoting more the small paved roads and tracks. See also  [[Trekking-MTB-Profiles---legend]].
 
+* **NEW** - With the written permission of the MTBiker and profile author @zossebart ,
+I have uploaded his ( now little outdated but useful ) [MTB profil](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/mtb-normal.brf)
+
+
 ***
 
 * For road bikes, consider also usage of Fastbike/Velomobile/Pedelec/Recumbent profiles. Similarly, for serious MTB usage, consider true MTB profiles. See [Standard profiles](http://brouter.de/brouter/profiles2/), [Brouter discussion group](https://groups.google.com/forum/#!forum/osm-android-bikerouting) , where you can as well subscribe for [email interface](mailto:osm-android-bikerouting@googlegroups.com).
