@@ -1,13 +1,14 @@
-
-### A-N 
-[**O-Z**](#o-z)
+### TOP 
+### B 
+[**C**](#c) [**D**](#d) [**E**](#e) [**I**](#i) [**L**](#l) [**M**](#m) [**O**](#o) 
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
 [BR Readme]: http://brouter.de/brouter/readme.txt
-
+[**TOP**](#top) 
+### B
 * **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
     * Brouter profile testing
@@ -15,7 +16,8 @@
 
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated.  
 Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
-
+[**TOP**](#top) 
+### C 
 * **Costfactor(CF)**  is the BRouter feature defining the **way** priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
     * CF is proportionality constant for EL = CF . L,
        * where L is the physical length of the way segment.
@@ -28,7 +30,8 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
-
+[**TOP**](#top) 
+### D
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
     * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired sideeffects.
@@ -37,7 +40,8 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 
 * **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
     * Typical value is 1.5.
-
+[**TOP**](#top) 
+### E
 * **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used **SRTM** elevation data.
 
 * **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**.
@@ -47,24 +51,27 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
 
 * **Equivalent length** of a way is the length of the ideal way with costfactor=1.0, zero initialcost, turncost and elevationcost, that would be for the routing algorithm equally good to take.
-
+[**TOP**](#top) 
+### I
 * **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
 
 * **InitialCost** is a BRouter profile feature, defining one time cost of a **way** or a **node** in the **equivalent length**. It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
-
+[**TOP**](#top) 
+### L
 * **Local cycleroutes** are **cycleroutes** defined in context of my profiles as local by **routelevel** parameter, by default LCN and RCN. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
-
+[**TOP**](#top) 
+### M
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
 * **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
+[**TOP**](#top) 
+### O
 
-### O-Z
-[**A-N**](#a-n)
 
 * **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
 
