@@ -155,11 +155,11 @@ avoid_motorways value|Meaning|Comment
 [**TOP**](#top) 
 ### U
 
-* **Uphillcost** - see **Downhillcost**
+* **Uphillcost** - see [Downhillcost](#d)
 
-* **Uphillcostfactor** - see **Downhillcostfactor**.
+* **Uphillcostfactor** - see [Downhillcostfactor](#d).
 
-* **Uphillcutoff** - see **Downhillcutoff**
+* **Uphillcutoff** - see [Downhillcutoff](#d).
 
 ### V
 ### W
