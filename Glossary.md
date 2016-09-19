@@ -57,7 +57,18 @@
 [**TOP**](#top) 
 ### F
 ### G
-### H   
+### H
+* **hills** is a numeric parameter of my bike profiles, used for choosing a predefined set of elevation parameters. Be aware of [MTB_factor](#m) effects.
+
+assign hills N|meaning
+---|---
+0|Standard Trekking profile default with downhillcutoff/cost 1.5/60. 
+1|Trekking-dry profile default. It additionally penalizes steep uphills over 3%  with uphillcutoff/cost 3.0/70
+2|Avoid hills, inspired by recumbent/velomobile profiles. Uses low up/downhillcutoff (1.0/0.5) and high costs (80)
+3|Experimental to get the fastest route
+4|Experimental valley mode to prefer as long as possible flat roads, even at expense of steep hills.
+
+[**TOP**](#top) 
 ### I
 * **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
 
