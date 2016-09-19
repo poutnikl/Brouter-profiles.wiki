@@ -1,5 +1,5 @@
 ### TOP 
-A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](#l) [**M**](#m) N [**O**](#o) [**P**](#p) Q R [**S**](#s) [**T**](#t) [**U**](#u) V W X Y Z
+A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](#l) [**M**](#m) N [**O**](#o) [**P**](#p) Q  [**R**](#r) [**S**](#s) [**T**](#t) [**U**](#u) V W X Y Z
 ### A 
 ### B 
 
@@ -9,19 +9,16 @@ A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
 [BR Readme]: http://brouter.de/brouter/readme.txt
 
-[**TOP**](#top) 
-
 * **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
     * Brouter profile testing
     * GPX track generation for GPX aware navigation/guidance applications.(Typically  OSMAnd, LocusMap or OruxMaps )
 
-* **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated.  
-Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
+* **BRouter profile** is plain text script-like file, defining how the priority of a particular [way](#w) segment is calculated.  See e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
 
 [**TOP**](#top) 
 ### C 
-* **Costfactor(CF)**  is the BRouter feature defining the **way** priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
+* **Costfactor(CF)**  is the BRouter feature defining the [way](#w) priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
     * CF is proportionality constant for EL = CF . L,
        * where L is the physical length of the way segment.
        * EF is the equivalent length of perfect way the BRouter would take as equally good.
@@ -30,7 +27,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
     * If a route segment is forbidden for bicycle ride, but pedestrians are allowed, the bicycle routing is still allowed, with costfactor at least 5. It takes than 200 m of leading a bicycle as at least 1000 m of bicycle ride.
     * CF is not the only parameter affecting the final **Effective length** of the way. See also **Turncost**, **InitialCost** and **ElevationCost**
 
-* **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
+* **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical [way](#w) signs. In [OSM](#o) context, they come in 4 classes. The former two are in context of my profile considered as [local cycleroutes](#l) ones( by default ), the latter two as [long distance cycleroutes](#l).
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
 
@@ -47,7 +44,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 
 [**TOP**](#top) 
 ### E
-* **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used **SRTM** elevation data.
+* **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used [SRTM](#s) elevation data.
 
 * **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**.
 
@@ -100,8 +97,20 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 
 [**TOP**](#top) 
 ### R
+
+* **road_restrictions** is a numeric parameter of my car profiles. In contrary to flags **avoid_toll**, **avoid_motorways**, **avoid_unpaved**, its primarily purpose it to limit range of considered ways to increase routing speed. 
+avoid_motorways values|comment
+---|---
+1|No restriction ( avoid_toll/motorways/unpaved still can take place)
+2|Avoids unpaved [**ways**](#w)
+3|
+4|
+5|
+6|
+
+[**TOP**](#top) 
 ### S
-    
+   
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
 * **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
