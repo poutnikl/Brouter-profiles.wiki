@@ -11,9 +11,9 @@
 
 * **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
-    * Brouter profile testing
     * GPX track generation for GPX aware navigation/guidance applications.(Typically  OSMAnd, LocusMap or OruxMaps )
-
+    * Brouter profile testing - You can test the profiles online by pasting the profile text content to bottom left paste field + pressing UPLOAD button. It then appears as Custom profile, aside of predefined ones. Notice the changelog comments at top and bottom of the profile code. **Be aware** if you need BRouter web to generate navigation instructions, you have to change [[turnInstructionMode|Glossary#t]].
+    
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular [way](#w) segment is calculated.  See e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
 
 [**TOP**](#top) 
