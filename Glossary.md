@@ -1,6 +1,6 @@
 ### TOP 
-[**C**](#c) [**D**](#d) [**E**](#e) [**I**](#i) [**L**](#l) [**M**](#m) [**O**](#o) [**P**](#p) [**S**](#s) [**T**](#t) [**U**](#u) 
-
+A [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) F G H [**I**](#i) J K [**L**](#l) [**M**](#m) N [**O**](#o) [**P**](#p) Q R [**S**](#s) [**T**](#t) [**U**](#u) V W X Y Z
+### A 
 ### B 
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
@@ -58,6 +58,9 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Equivalent length** of a way is the length of the ideal way with costfactor=1.0, zero initialcost, turncost and elevationcost, that would be for the routing algorithm equally good to take.
 
 [**TOP**](#top) 
+### F
+### G
+### H   
 ### I
 * **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
 
@@ -70,6 +73,9 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
 [**TOP**](#top) 
+### J
+### K
+### L
 ### M
 * **Main road** is any way marked in OSM as highway=unclassified or better.
 
@@ -78,6 +84,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
 
 [**TOP**](#top) 
+### N
 ### O
 
 * **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
@@ -92,6 +99,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
 
 [**TOP**](#top) 
+### R
 ### S
     
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
@@ -128,3 +136,9 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Uphillcostfactor** - see **Downhillcostfactor**.
 
 * **Uphillcutoff** - see **Downhillcutoff**
+
+### V
+### W
+### X
+### Y
+### Z
