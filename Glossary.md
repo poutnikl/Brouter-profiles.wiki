@@ -1,14 +1,16 @@
 ### TOP 
+[**C**](#c) [**D**](#d) [**E**](#e) [**I**](#i) [**L**](#l) [**M**](#m) [**O**](#o) [**P**](#p) [**S**](#s) [**T**](#t) [**U**](#u) 
+
 ### B 
-[**C**](#c) [**D**](#d) [**E**](#e) [**I**](#i) [**L**](#l) [**M**](#m) [**O**](#o) 
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was generation of travelling routes for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
 [BR Readme]: http://brouter.de/brouter/readme.txt
+
 [**TOP**](#top) 
-### B
+
 * **[Brouter-web service](http://brouter.de/brouter-web/)** is an online brother of Brouter app, being a web frontend for BRouter. It is useful for
     * Online interactive route planning with viapoints and nogo areas
     * Brouter profile testing
@@ -16,6 +18,7 @@
 
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular **way** segment is calculated.  
 Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
+
 [**TOP**](#top) 
 ### C 
 * **Costfactor(CF)**  is the BRouter feature defining the **way** priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
@@ -30,6 +33,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical **way** signs. In **OSM** context, they come in 4 classes. The former two are in context of my profile considered as **local cycleroutes** ones( by default ), the latter two as **long distance cycleroutes**.
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
+
 [**TOP**](#top) 
 ### D
 * **Downhillcost** is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
@@ -40,6 +44,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 
 * **Downhillcutoff** is the percent threshold, under which the ways are considered flat, i.e. not downhill.
     * Typical value is 1.5.
+
 [**TOP**](#top) 
 ### E
 * **Elevation Buffer** is BRouter feature to filter elevation noice, often caused by the artefacts of used **SRTM** elevation data.
@@ -51,6 +56,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
       max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
 
 * **Equivalent length** of a way is the length of the ideal way with costfactor=1.0, zero initialcost, turncost and elevationcost, that would be for the routing algorithm equally good to take.
+
 [**TOP**](#top) 
 ### I
 * **Initialclassifier** is auxililiary BRouter variable. The **initialCost** for a **way** segment is used only if the InitialClassifier value differs from the one of previous way.
@@ -62,6 +68,7 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **Local cycleroutes** are **cycleroutes** defined in context of my profiles as local by **routelevel** parameter, by default LCN and RCN. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
+
 [**TOP**](#top) 
 ### M
 * **Main road** is any way marked in OSM as highway=unclassified or better.
@@ -69,17 +76,23 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
 * **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
+
 [**TOP**](#top) 
 ### O
 
-
 * **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
+
+[**TOP**](#top) 
+### P
 
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. Is used in both religious and outdoor contexts.
 
 * **Priorityclassifier** is a BRouter numerical parameter calculated for **ways** and used for generation of pictogram/voice navigation instructions. Higher values means the more significant(=noticeable) way, AFA it can be predicted from **OSM** data. To avoid navigation instruction flood, the BRouter author ( Arndt Brenschede ) decided the instructions are provided only if:
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
+
+[**TOP**](#top) 
+### S
     
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
@@ -92,6 +105,9 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
    * Particularly, typical such scenarios are narrow valley, tunnels, bridges, ways in wood, rivers, "urban canyons" with tall buildings.
    * You can view it at this [illustrative route segment](http://brouter.de/brouter-web/#zoom=14&lat=49.39424&lon=16.72668&layer=OpenStreetMap&lonlats=16.7278,49.383155|16.736212,49.402708|16.737499,49.416948&nogos=&alternativeidx=0&format=geojson&profile=trekking) from the Moravian Karst ( South Moravia, Czech Republic ). In the link to BRouter web you can see an elevation profile on the left. There is like a 20 m elevation drop between 3.5 and 4.0 km, like as 4% downhill slope. But in reality there is a steady mild climbing, it just leaves the very narrow brook wood valley and continues in the open terrain near the villege.
 
+[**TOP**](#top) 
+### T
+
 * **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
 
 * **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. It is calculated as Turncost(angle) =Turncost * ( 2- 2*cos(angle)).  The way turncost is the sum of turncosts of all its curves. 
@@ -103,6 +119,9 @@ Here is e.g. [the standard reference Trekking profile](http://brouter.de/brouter
     * 1 generates instructions ONLY with Android application, with the format of application with last updated favourites. It generates NO hints with BRouter-web
     * 2 generates explicitly hints for LocusMap application in both Brouter and BROuter-web
     * 3 generates explicitly hints for OSMAnd   application in both Brouter and BROuter-web
+
+[**TOP**](#top) 
+### U
 
 * **Uphillcost** - see **Downhillcost**
 
