@@ -1,6 +1,4 @@
-### To avoid or suppress confusion about Iswet flag:
-
-* Suggested name of Locus GUI flag is **Wet conditions** 
+* Suggested name of the Locus GUI flag name is **Wet conditions** 
 
 * **iswet flag is not about**  
     * BRouter keywords nor features, as it is a user variable in my custom profiles.
