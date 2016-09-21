@@ -17,6 +17,7 @@
 * **BRouter profile** is plain text script-like file, defining how the priority of a particular [way](#w) segment is calculated.  See e.g. [the standard reference Trekking profile](http://brouter.de/brouter/profiles2/trekking.brf) from BRouter/BRouter-web internal profile set.
 
 [**TOP**](#top) 
+***
 ### C 
 * **Costfactor(CF)**  is the BRouter feature defining the [way](#w) priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
     * CF is proportionality constant for EL = CF . L,
@@ -34,6 +35,7 @@
 * **cycleroute_pref** is numeric parameter managing level of cycleroute prferences. Its default value 0.2 means just the mild preference. The value 0.0 is used for -ICR profiles ( ignore cycleroutes), the value 0.6 for -FCR profiles ( follow cycleroutes )
 
 [**TOP**](#top) 
+***
 ### D
 * **Downhillcost** as the BRouter feature is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
@@ -43,7 +45,8 @@
 
 * **Downhillcutoff** as the BRouter feature is the percent threshold, under which the ways are considered flat, i.e. not downhill. Typical value is 1.5. Note that all [ways](#w) with the slope within range Downhillcutoff-Uphillcutoff are considered as flat terrain roads.
 
-[**TOP**](#top) 
+[**TOP**](#top)
+***
 ### E
 * **Elevation Buffer** is BRouter feature to filter elevation noise, often caused by the artefacts of used [SRTM](#s) elevation data.
 
@@ -56,8 +59,13 @@
 * **Equivalent length** of a way is the length of the ideal way with costfactor=1.0, zero initialcost, turncost and elevationcost, that would be for the routing algorithm equally good to take.
 
 [**TOP**](#top) 
+***
 ### F
+[**TOP**](#top) 
+***
 ### G
+[**TOP**](#top) 
+***
 ### H
 * **hills** is a numeric parameter of my bike profiles, used for choosing a predefined set of elevation parameters. Be aware of [MTB_factor](#m) effects.
 
@@ -70,6 +78,7 @@ assign hills N|meaning
 4|Experimental valley mode to prefer as long as possible flat roads, even at expense of steep hills.
 
 [**TOP**](#top) 
+***
 ### I
 * **Ignore_cycleroutes** is flag of standard Trekking profile. If set to 1/true, it ignores routes marking, taking them as if not marked. It is used in the standard profile Trekking-ignore-cr. My profiles use alternative implementation as the numeric parameter cycleroute_pref 0.0.
 
@@ -81,14 +90,21 @@ assign hills N|meaning
 
 * **iswet** is a flag parameter in my bike/foot profile, turned ON in the profiles applicable during [[wet conditions|iswet_flag]]. It shifts [OSM way](#w) preferences in favor of paved surfaces, but without attempt to avoid them.
 
+[**TOP**](#top) 
+***
 ### J
+[**TOP**](#top) 
+***
 ### K
+[**TOP**](#top) 
+***
 ### L
 * **Local cycleroutes** are **cycleroutes** defined in context of my profiles as local by **routelevel** parameter, by default LCN and RCN. Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked routes|Marked-routes]]
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default NCN and RCN - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
 [**TOP**](#top) 
+***
 ### M
 * **Main road** is any way marked in OSM as [highway](https://wiki.openstreetmap.org/wiki/Key:highway#Roads)=unclassified or better.
 
@@ -97,12 +113,16 @@ assign hills N|meaning
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
 
 [**TOP**](#top) 
+***
 ### N
+[**TOP**](#top) 
+***
 ### O
 
 * **OSM** = [OpenStreetMap](https://www.openstreetmap.org) is community based vector world map and vector map data management.
 
 [**TOP**](#top) 
+***
 ### P
 
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
@@ -112,6 +132,7 @@ assign hills N|meaning
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
 
 [**TOP**](#top) 
+***
 ### R
 
 * **road_restrictions** is a numeric parameter of my car profiles. In contrary to flags **avoid_toll**, **avoid_motorways**, **avoid_unpaved**, its primarily purpose it to limit range of considered ways to increase routing speed. 
@@ -126,6 +147,7 @@ avoid_motorways value|Meaning|Comment
 6|Primary roads|Only highway=Primary(link) and better.
 
 [**TOP**](#top) 
+***
 ### S
    
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
@@ -140,6 +162,7 @@ avoid_motorways value|Meaning|Comment
    * You can view it at this [illustrative route segment](http://brouter.de/brouter-web/#zoom=14&lat=49.39424&lon=16.72668&layer=OpenStreetMap&lonlats=16.7278,49.383155|16.736212,49.402708|16.737499,49.416948&nogos=&alternativeidx=0&format=geojson&profile=trekking) from the Moravian Karst ( South Moravia, Czech Republic ). In the link to BRouter web you can see an elevation profile on the left. There is like a 20 m elevation drop between 3.5 and 4.0 km, like as 4% downhill slope. But in reality there is a steady mild climbing, it just leaves the very narrow brook wood valley and continues in the open terrain near the villege.
 
 [**TOP**](#top) 
+***
 ### T
 
 * **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
@@ -155,6 +178,7 @@ avoid_motorways value|Meaning|Comment
     * 3 generates explicitly hints for OSMAnd   application in both Brouter and BROuter-web
 
 [**TOP**](#top) 
+***
 ### U
 
 * **Uphillcost** - see [Downhillcost](#d)
@@ -163,13 +187,18 @@ avoid_motorways value|Meaning|Comment
 
 * **Uphillcutoff** - see [Downhillcutoff](#d).
 [**TOP**](#top) 
+***
 ### V
 [**TOP**](#top) 
+***
 ### W
 [**TOP**](#top) 
+***
 ### X
 [**TOP**](#top) 
+***
 ### Y
 [**TOP**](#top) 
+***
 ### Z
 [**TOP**](#top) 
