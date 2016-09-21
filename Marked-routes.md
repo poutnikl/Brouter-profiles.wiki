@@ -25,7 +25,14 @@ Cycleroute_pref 0.0|Used for -ICR profiles ( ignore cycleroutes, supposing no cy
 Cycleroute_pref 0.2|Default value for bike profiles, with mild cycleroute preference.
 Cycleroute_pref 0.6|Used for -FCR profiles ( follow cycleroutes), trying to stick to cycle routes
 
-* Below is the chart, how depends relative change of the way preference on cycleroute_pref parameter and original costfactor.
+* Below is the chart, how depends relative change of the way preference/penalty on [cycleroute_pref](glossary#c) parameter and original costfactor. Note that [local cycleroutes](glossary#l) are not affected by cycleroute_pref value.
+   * Purple  is the relative penalty for not marked [ways](glossary#w) for extreme value cycleroute_pref=1.0
+   * Red is the relative penalty for not marked ways in Trekking-FCR profile
+   * Orange is the relative penalty for not marked ways in Trekking-dry profile
+   * Yellow is the baseline value without any cycleroute preferences ( Trekking-ICR profile)
+   * Green is the relative preference boost for [long distance cycleroutes](glossary#l) in Trekking-dry profile
+   * Blue  is the relative preference boost for long distance cycleroutes in Trekking-FCR profile
+   * Violet   is the relative preference boost for long distance cycleroutes for cycleroute_pref=1.0
 
 [![snap373.png](http://s20.postimg.org/8tlw1p6zx/snap373.png)](http://postimg.org/image/5ziqo94tl/)
 
