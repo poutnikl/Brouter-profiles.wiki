@@ -137,6 +137,14 @@ assign hills N|meaning
 ***
 ### P
 
+* **Pass1coefficient, Pass2coefficient** are parameters for the BRouter 2 pass routing, affecting speed, resource demand and optimality of routing.
+   * The 1st pass Pass1coefficient is used in formula   
+`EstimatedRouteCost = StartToPointPartialCost + Pass1coefficient . StraightRemainingDistanceToDestination`
+where StartToPointPartialCost is partial route evaluation from the start to the examined point. The points with the least EstimatedRouteCost value is taken as the most promissing for further evaluation.
+   * There is granted to find the optimal cost, if the passcoeefficient<=1, but it is be slow and memory hungry for longer distances a/o high map density.
+   * ( to be continued..)  
+
+
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
 
 * **Priorityclassifier** is a BRouter numerical parameter calculated for **ways** and used for generation of pictogram/voice navigation instructions. Higher values means the more significant(=noticeable) way, AFA it can be predicted from **OSM** data. To avoid navigation instruction flood, the BRouter author ( Arndt Brenschede ) decided the instructions are provided only if:
