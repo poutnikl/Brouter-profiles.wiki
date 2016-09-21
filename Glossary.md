@@ -32,9 +32,9 @@
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
 
-* **cycleroute_pref** is numeric parameter managing level of cycleroute prferences. 
-    * Its default value 0.2 means just the mild preference. 
-    * The value 0.0 is used for -ICR profiles ( ignore cycleroutes ).
+* **cycleroute_pref** is numeric parameter managing level of cycleroute preferences in Poutnik's profiles. 
+    * Its default value 0.2 in Trekking-Dry means just the mild preference. 
+    * The value 0.0 is  used for -ICR profiles ( ignore cycleroutes ).
     * The value 0.6 is used for -FCR profiles ( follow cycleroutes ).
     * the effect is non-linear.
 
