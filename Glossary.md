@@ -1,5 +1,5 @@
 ### TOP 
-[**A**](#a) [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) [**F**](#f) [**G**](#g) [**H**](#h) [**I**](#i) [**J**](#j) [**K**](#k) [**L**](#l) [**M**](#m) [**N**](#n) [**O**](#o) [**P**](#p) Q  [**R**](#r) [**S**](#s) [**T**](#t) [**U**](#u) V W X Y Z
+[**A**](#a) [**B**](#b) [**C**](#c) [**D**](#d) [**E**](#e) [**F**](#f) [**G**](#g) [**H**](#h) [**I**](#i) [**J**](#j) [**K**](#k) [**L**](#l) [**M**](#m) [**N**](#n) [**O**](#o) [**P**](#p) [**Q**](#q) [**R**](#r) [**S**](#s) [**T**](#t) [**U**](#u) [**V**](#v) [**W**](#w) [**X**](#x) [**Y**](#y) [**Z**](#z)
 ### A 
 ### B 
 
@@ -105,7 +105,7 @@ assign hills N|meaning
 [**TOP**](#top) 
 ### P
 
-* **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. Is used in both religious and outdoor contexts.
+* **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
 
 * **Priorityclassifier** is a BRouter numerical parameter calculated for **ways** and used for generation of pictogram/voice navigation instructions. Higher values means the more significant(=noticeable) way, AFA it can be predicted from **OSM** data. To avoid navigation instruction flood, the BRouter author ( Arndt Brenschede ) decided the instructions are provided only if:
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
@@ -162,9 +162,14 @@ avoid_motorways value|Meaning|Comment
 * **Uphillcostfactor** - see [Downhillcostfactor](#d).
 
 * **Uphillcutoff** - see [Downhillcutoff](#d).
-
+[**TOP**](#top) 
 ### V
+[**TOP**](#top) 
 ### W
+[**TOP**](#top) 
 ### X
+[**TOP**](#top) 
 ### Y
+[**TOP**](#top) 
 ### Z
+[**TOP**](#top) 
