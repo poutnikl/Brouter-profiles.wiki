@@ -137,7 +137,7 @@ assign hills N|meaning
 ***
 ### P
 
-* **Pass1coefficient, Pass2coefficient** are parameters for the BRouter 2 pass routing, affecting speed, resource demand and optimality of routing.
+* **Pass1coefficient, Pass2coefficient** are parameters for the [BRouter 2 pass routing](http://brouter.de/brouter/algorithm.html), affecting speed, resource demand and optimality of routing.
    * The 1st pass makes rather a quick and dirty shoot to find some route, that may not be the optimal one.
    * The 1st pass Pass1coefficient is used in formula   
 `EstimatedRouteCost = StartToPointPartialCost + Pass1coefficient . StraightRemainingDistanceToDestination`
