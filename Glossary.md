@@ -139,7 +139,6 @@ assign hills N|meaning
 
 * **Pass1coefficient, Pass2coefficient** are parameters for the BRouter 2 pass routing, affecting speed, resource demand and optimality of routing.
    * The 1st pass makes rather a quick and dirty shoot to find some route, that may not be the optimal one.
-   * The 2nd pass is slower, but guarantees finding optimal route. It speeds up and saves resources by throwing away all points ( "cutoff feature" ), that cannot provide better route than the result of the 1st pass.
    * The 1st pass Pass1coefficient is used in formula   
 `EstimatedRouteCost = StartToPointPartialCost + Pass1coefficient . StraightRemainingDistanceToDestination`
 where StartToPointPartialCost is partial route evaluation from the start to the examined point. The points with the least EstimatedRouteCost value is taken as the most promissing for further evaluation.
@@ -148,10 +147,9 @@ where StartToPointPartialCost is partial route evaluation from the start to the 
    * Values >1.3 .. 2.0(2.2) start to prefer the tested points closer to destination, as it overestimates the cost of the remaining not yet evaluated part.
    * The higher are average costfactors, and the more hilly the area is, the higher  pass1coeficient you can afford.
    * With sufficiently low pass1coefficient you may afford avoiding the 2nd pass.
-   * Optimal routing and routing finding the optimal route may not be the same....
+   * The 2nd pass is slower, but guarantees finding optimal route. It speeds up and saves resources by throwing away all points ( "cutoff feature" ), that cannot provide better route than the result of the 1st pass.
    * The values for the Pass2coefficient are used either ( -1 = disabled ) or 0 ( Used Dijkstra algorithm with cut off) is used in formula   
-   * ( to be continued..)  
-
+   * Note the Optimal routing and Routing finding the optimal route may not be the same, especially for very long distances ....
 
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
 
