@@ -57,14 +57,12 @@
    * E.g. if the way climbs 20 m along 500 m, and uphillcutoff=3.0, then 10*3.0* 0.5 = 15 m is taken away and only remaining 5 m accumulates.  But if it climbed only 10 m on those 500m, all 10 m would be "swallowed" by cutoff, together with up to 5 m from the buffer, if there were any.
    *  When elevation does not fit the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used, otherwise CostFactor is used.
 ( to be continued )
-
-* **elevationpenaltybuffer** is BRouter variable, with default value 5(m) : The variable value is used for 2 purposes:
-    * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost,   
+   * **elevationpenaltybuffer** is BRouter variable, with default value 5(m) : The variable value is used for 2 purposes:
+      * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost,   
 with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10
-    * The Up/downhillcost factor takes place instead of costfactor at the percantage of how much is WayLength[km] * elevationbufferreduce*10 is saturated by the buffer content above elevationpenaltybuffer.
-
-* **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor.
-   * elevationbufferreduce - default 0(slope%)- ( to be continued )
+      * The Up/downhillcost factor takes place instead of costfactor at the percantage of how much is WayLength[km]  * elevationbufferreduce*10 is saturated by the buffer content above elevationpenaltybuffer.
+   * **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor.
+   * **elevationbufferreduce** - default 0(slope%)- is rate of conversion of the buffer content above elevationpenaltybuffer to [ElevationCost](#e). For a way of length L,  the amount of converted elevation is L[km]*elevationbufferreduce[%]*10. the conversion rate is given by [Up/downhillcost](#d)
 
 
 * **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**. Typical value is 60, so 100m of considered elevation = 6 km of Equivalent length.
