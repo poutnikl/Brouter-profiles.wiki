@@ -55,9 +55,9 @@
 * **Elevation Buffer** is BRouter feature to filter elevation noise, real, or caused by the artefacts of used [SRTM](#s) elevation data. What remains from the elevation raise/drop after applying [up/downhillcutoff](#c), it starts to cumulate in the buffer of the size elevationmaxbuffer. IF cutoff was not saturated from incoming elevation, it is applied on elevation remaining in the buffer as well.  
 What elevation overflows the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used.
 ( to be continued )
-   * elevationpenaltybuffer - default 5(m) - 
-   * elevationmaxbuffer - default 10(m)
-   * elevationbufferreduce - default 0
+   * elevationpenaltybuffer - default 5(m) : The elevation values between elevationpenaltybuffer and elevationmaxbuffer are used for progressive switching between costfactor and up/downhillcostfactor.( to be continued )
+   * elevationmaxbuffer - default 10(m) - size of the buffer.
+   * elevationbufferreduce - default 0(slope%)- ( to be continued )
 
 
 * **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**. Typical value is 60, so 100m of considered elevation = 6 km of Equivalent length.
