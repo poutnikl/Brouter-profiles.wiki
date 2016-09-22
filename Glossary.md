@@ -59,9 +59,11 @@
 ( to be continued )
 
 * **elevationpenaltybuffer** is BRouter variable, with default value 5(m) : The variable value is used for 2 purposes:
-   * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost, with rate of conversion min (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10]
-   * The elevation values between elevationpenaltybuffer and elevationmaxbuffer are forused for progressive switching between costfactor and up/downhillcostfactor.( to be continued )
-   * elevationmaxbuffer - default 10(m) - size of the buffer.
+    * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost,   
+with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10
+    * The Up/downhillcost factor takes place instead of costfactor at the percantage of how much is WayLength[km] * elevationbufferreduce*10 is saturated by the buffer content above elevationpenaltybuffer.
+
+* **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor.
    * elevationbufferreduce - default 0(slope%)- ( to be continued )
 
 
