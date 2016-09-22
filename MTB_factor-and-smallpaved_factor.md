@@ -1,18 +1,17 @@
-* Parameters **MTB_factor** and **smallpaved_factor** can shift or "bend" the default behaviour of profiles derived from the Trekking-Poutnik template.
+* Parameters **MTB_factor** and **smallpaved_factor** can in my profiles shift or "bend" the default behaviour of  the default Trekking-Dry profile.
 
-* Imagine the template behaviour as a music equalizer.   
+* Imagine the tweaking of the profile behaviour as an involving of the music equalizer.   
   Zero values of MTB_factor and smallpaved_factor are like default level settings for
    * low frequencies    - mainroads
    * middle frequencies - small paved roads/tracks
-   * high frequencies   - unpaved tracks / paths
+   * high frequencies   - unpaved roads / tracks / paths
 
 * Positive values of MTB_factor suppress the lows ( penalize mainroads ) and boost the highs ( prefer unpaved roads)  
   Additionally, they decreases  
         * the hillcosts so bikers are more stimulated to take up/down tracks  
         * the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
 
-* Negative values of MTB_factor boost the lows ( mainroads ) and supresses the highs ( unpaved )  
-  Hillcosts nor are not affected.
+* Negative values of MTB_factor have the opposite effect: they boost the lows ( mainroads ) and supresses the highs ( unpaved ) . Hillcosts are not affected.
 
 * Positive values of smallpaved_factor suppresses both lows ( mainroads ) and highs ( unpaved ),  
   giving them higher costs and boosting small paved roads.
