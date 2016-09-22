@@ -61,8 +61,8 @@
       * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost,   
 with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10
       * The Up/downhillcost factor takes place instead of costfactor at the percantage of how much is WayLength[km]  * elevationbufferreduce*10 is saturated by the buffer content above elevationpenaltybuffer.
-   * **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor.
-   * **elevationbufferreduce** - default 0(slope%)- is rate of conversion of the buffer content above elevationpenaltybuffer to [ElevationCost](#e). For a way of length L,  the amount of converted elevation is L[km]*elevationbufferreduce[%]*10. the conversion rate is given by [Up/downhillcost](#d)
+   * **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor in way cost calculation.
+   * **elevationbufferreduce** - default 0(slope%)- is rate of conversion of the buffer content above elevationpenaltybuffer to [ElevationCost](#e). For a way of length L,  the amount of converted elevation is L[km]  \*elevationbufferreduce[%]\*10. The elevation to Elevationcost conversion ratio is given by [Up/downhillcost](#d)
    * Let examine steady slopes with elevationmaxbuffer=10, elevationpenaltybuffer=5, elevationbufferreduce=0.5, cutoffs=1.5, Up/downhillcosts=60
        * All slopes within 0 .. 1.5% are swallowed by the cutoff
        * For slope 1.75%, there will remain 0.25%.  That saturates the elevationbufferreduce 0.5% by 50%. That gives Way cost to be calculated 50% from costfactor and 50% from Up/downhillcostfactor. Additionally, 0.25% gives 2.5 m per 1km, converted to 2.5*60 = 150m of Elevationcost.
