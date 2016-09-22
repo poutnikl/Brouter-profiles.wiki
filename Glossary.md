@@ -63,6 +63,13 @@ with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * ele
       * The Up/downhillcost factor takes place instead of costfactor at the percantage of how much is WayLength[km]  * elevationbufferreduce*10 is saturated by the buffer content above elevationpenaltybuffer.
    * **elevationmaxbuffer** - default 10(m) - is the size of the buffer, above which all elevation is converted to Elevationcost by Up/Downhillcost ratio, and - if defined - Up/downhillcostfactor fully replaces Costfactor.
    * **elevationbufferreduce** - default 0(slope%)- is rate of conversion of the buffer content above elevationpenaltybuffer to [ElevationCost](#e). For a way of length L,  the amount of converted elevation is L[km]*elevationbufferreduce[%]*10. the conversion rate is given by [Up/downhillcost](#d)
+   * Let examine steady slopes with elevationmaxbuffer=10, elevationpenaltybuffer=5, elevationbufferreduce=0.5, cutoffs=1.5, Up/downhillcosts=60
+       * All slopes within 0 .. 1.5 are swallowed by the cutoff
+       * For slope 1.75%, there will remain 0.25%.  That saturates the elevationbufferreduce 0.5% by 50%. That gives Way cost to be calculated 50% from costfactor and 505 from Up/downhillcostfactor. Additionally, 0.25% gives 2.5 m per 1km, converted to 2.5*60 = 150m of Elevationcost.
+       * For slope 2.0%, there will remain 0.5%.  That saturates the elevationbufferreduce 0.5% by 100%. That gives Way cost to be calculated folly from Up/downhillcostfactor. Additionally, 0.5% gives 5 m per 1km, converted to 5*60 = 300m of Elevationcost. Up to slope 2.0% the buffer value stays at 5m = elevationpenaltybuffer.
+       * For slope 2.5%, there will remain 1.0% after cutoff subtractm, and 0.5% after the buffer reduce subtract.but. The remaining 0.5% accumulates in the buffer by rate 5 m/km.  After 1 km the buffer is full (elevationmaxbuffer). After that, elevation transforms to elevationcost by full rate of 1.0%, i.e. 10 m/km, giving elevationcost 10*60=600 m/km.
+
+
 
 
 * **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**. Typical value is 60, so 100m of considered elevation = 6 km of Equivalent length.
