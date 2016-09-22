@@ -143,9 +143,9 @@ assign hills N|meaning
 `EstimatedRouteCost = StartToPointPartialCost + Pass1coefficient . StraightRemainingDistanceToDestination`
 where StartToPointPartialCost is partial route evaluation from the start to the examined point. The points with the least EstimatedRouteCost value is taken as the most promissing for further evaluation.
    * There is granted to find the optimal cost, if the passcoeefficient<=1, but it is slow and memory hungry for longer distances a/o high map density.
-   * The values >1 and <1.2-1.3 ma be still considered quite safe, as the shortest route is statistically typicaly 1.2-1.3 times the distance to the destination.
-   * Values >1.3 .. 2.0(2.2) start to prefer the tested points closer to destination, as it overestimates the cost of the remaining not yet evaluated part.
-   * The higher are average costfactors, and the more hilly the area is, the higher  pass1coeficient you can afford.
+   * The values >1 and <1.2-1.3 ma be still considered quite safe, as the shortest route is statistically typically 1.2-1.3 times longer than the direct distance to the destination.
+   * Values >1.3, if greater than average cost/distance ratio, start to prefer points closer to destination, as it overestimates the "future cost" of the remaining not yet evaluated part.
+   * The higher are average costfactors, and the more hilly the area is, the higher pass1coeficient you can afford.
    * With sufficiently low pass1coefficient you may afford avoiding the 2nd pass.
    * The 2nd pass is slower, but guarantees finding optimal route. It speeds up and saves resources by throwing away all points ( "cutoff feature" ), that cannot provide better route than the result of the 1st pass.
    * The values for the Pass2coefficient are used either ( -1 = disabled ) or 0 ( Used Dijkstra algorithm with cut off) is used in formula   
