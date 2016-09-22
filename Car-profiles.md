@@ -9,11 +9,11 @@ Under construction
 * There are several flag based modificators of profile behaviour:
     * **avoid_tolls** forbides a passage through paid motorways and toll points.  
     * **avoid_motorways** forbides usage motorways
-    * **avoid_unpaved** forbides usage of unpaved [[ways|glossary]].
-    * **road_restriction** with values 3-6 defines forbidden road to speed up long distance routing and to lower the resource consumption.
+    * **avoid_unpaved** forbides usage of unpaved [[ways|glossary#w]].
+    * **[[road_restriction|glossary#r]]** with values 3-6 defines forbidden road to speed up long distance routing and to lower the resource consumption.
 
 ***
-* The prioritizing of ways according to the travel time or spent fuel is managed by [[Costfactor(CF)|glossary]]. A 10 km long road that takes 50% more time than the fastest way is penalized with CF 1.5, so it is taken as if its length was 15 km.  Similarly, a 10 km long road that is estimated to consume 20% more fuel than the ideal most economic road is penalized with CF 1.2, so it is taken as if its length was 12 km. 
+* The prioritizing of ways according to the travel time or spent fuel is managed by [[Costfactor(CF)|glossary#c]]. A 10 km long road that takes 50% more time than the fastest way is penalized with CF 1.5, so it is taken as if its length was 15 km.  Similarly, a 10 km long road that is estimated to consume 20% more fuel than the ideal most economic road is penalized with CF 1.2, so it is taken as if its length was 12 km. 
 
 * As an illustration, imagine 2 alternative roads from A to B.
    * Route1 is 110 km long, with cruising speed 120 km/h, lasting 55 minutes, consuming e.g. 8 L/100 km, i.e. 7.33 L.
