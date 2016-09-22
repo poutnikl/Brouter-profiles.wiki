@@ -57,7 +57,10 @@
    * E.g. if the way climbs 20 m along 500 m, and uphillcutoff=3.0, then 10*3.0* 0.5 = 15 m is taken away and only remaining 5 m accumulates.  But if it climbed only 10 m on those 500m, all 10 m would be "swallowed" by cutoff, together with up to 5 m from the buffer, if there were any.
    *  When elevation does not fit the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used, otherwise CostFactor is used.
 ( to be continued )
-   * elevationpenaltybuffer - default 5(m) : The elevation values between elevationpenaltybuffer and elevationmaxbuffer are used for progressive switching between costfactor and up/downhillcostfactor.( to be continued )
+
+* **elevationpenaltybuffer** is BRouter variable, with default value 5(m) : The variable value is used for 2 purposes:
+   * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost, with rate of conversion min (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10]
+   * The elevation values between elevationpenaltybuffer and elevationmaxbuffer are forused for progressive switching between costfactor and up/downhillcostfactor.( to be continued )
    * elevationmaxbuffer - default 10(m) - size of the buffer.
    * elevationbufferreduce - default 0(slope%)- ( to be continued )
 
