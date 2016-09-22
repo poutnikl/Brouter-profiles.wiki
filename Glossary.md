@@ -52,8 +52,10 @@
 [**TOP**](#top)
 ***
 ### E
-* **Elevation Buffer** is BRouter feature to filter elevation noise, real, or caused by the artefacts of used [SRTM](#s) elevation data. What remains from the elevation raise/drop after applying [up/downhillcutoff](#c), it starts to cumulate in the buffer of the size elevationmaxbuffer. IF cutoff was not saturated from incoming elevation, it is applied on elevation remaining in the buffer as well.  
-What elevation overflows the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used.
+* **Elevation Buffer** is BRouter feature to filter elevation noise along the route. It may be real, or caused by the artefacts of used [SRTM](#s) elevation data.
+   * From every elevation change is at the first place cut out amount 10*[up/downhillcutoff](#d) per every km of the way length. What elevation remains from the elevation raise/drop after applying [up/downhillcutoff](#c), starts to accumulate in the buffer. IF cutoff demand of elevation per length is not saturated from incoming elevation, it is applied on elevation remaining in the buffer as well.  
+   * E.g. if the way climbs 20 m along 500 m, and uphillcutoff=3.0, then 10*3.0* 0.5 = 15 m is taken away and only remaining 5 m accumulates.  But if it climbed only 10 m on those 500m, all 10 m would be "swallowed" by cutoff, together with up to 5 m from the buffer, if there were any.
+   *  When elevation does not fit the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used, otherwise CostFactor is used.
 ( to be continued )
    * elevationpenaltybuffer - default 5(m) : The elevation values between elevationpenaltybuffer and elevationmaxbuffer are used for progressive switching between costfactor and up/downhillcostfactor.( to be continued )
    * elevationmaxbuffer - default 10(m) - size of the buffer.
