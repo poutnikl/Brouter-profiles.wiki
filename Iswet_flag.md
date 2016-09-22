@@ -34,12 +34,12 @@ Imagine decision case of 5 km of primary road and alternative unpaved track.(num
 |Track length[km]|Dry conditions decision |Wet conditions decision
 |    :----:      | :--------------------- | :-------------------- 
 |1.0|I prefer tracks to cars|Shortcut is good to take|
-|1.5|I prefer tracks to cars|Shortcut is still good to take|
-|3.0|I prefer tracks to cars|Hm, I rather take the primary|
-|3.0|I prefer tracks to cars|...|
+|1.5|I prefer tracks to cars|Hmm, but shortcut is still good to take|
+|3.0|I prefer tracks to cars|Hmm, I rather take the primary|
+|5.0|I prefer tracks to cars|...|
 |7.0|I still prefer tracks to cars|...|
-|10.0|I still prefer tracks to cars|...|
-|15.0|Hmm, I take rather the primary|...|
+|10.0|Hmm, but I still prefer tracks to cars|...|
+|15.0|Hmm, I rather take the primary|...|
 
 ***
 
