@@ -7,8 +7,8 @@ Under construction
 * **Short** profile choosing the shortest possible route. This is not useful for the everyday car routing. It may find a use as a technical emergency, when a car is still operational, reaching the destination at limited speed ASAP.
 
 * There are several flag based modificators of profile behaviour:
-    * **avoid_tolls** forbides a passage through paid motorways and toll points.  
-    * **avoid_motorways** forbides usage motorways
+    * **avoid_tolls** forbides usage of paid motorways and passing toll points.  
+    * **avoid_motorways** forbides usage of motorways( either free or not).
     * **avoid_unpaved** forbides usage of unpaved [[ways|glossary#w]].
     * **[[road_restriction|glossary#r]]** with values 3-6 defines forbidden road to speed up long distance routing and to lower the resource consumption.
 
