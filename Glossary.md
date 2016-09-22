@@ -36,7 +36,7 @@
     * Its default value 0.2 in Trekking-Dry means just the mild preference. 
     * The value 0.0 is  used for -ICR profiles ( ignore cycleroutes ).
     * The value 0.6 is used for -FCR profiles ( follow cycleroutes ).
-    * the effect is non-linear, see [[Marked_routes]]
+    * the effect is non-linear, see [[Marked-routes]]
 
 [**TOP**](#top) 
 ***
