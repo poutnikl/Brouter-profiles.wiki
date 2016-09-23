@@ -71,11 +71,11 @@ with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * ele
 
 
 
-* **Elevationcost** is an additional length added to the way Equivalent length, calculated from the way elevation profile. See  **Elevation evaluation**. Typical value is 60, so 100m of considered elevation = 6 km of Equivalent length.
+* **Elevationcost** is an additional length added to the way Equivalent length, calculated from the elevation slope. See  **Elevation evaluation**. Typical value is extra 600 m for 10 m of elevation, but is driven by elevation parameters.
 
 * **Elevation evaluation** is determined via **UP/Downhillcost/cutoffs**. The elevation penalty expressed as the equivalent length is approximately calculated as:
     * Elevation equivalent length = abs(elevation_difference) * up(down)hillcost *  
-      max(0,[abs(elevation_difference/waysegment_length*100 - up(down)])
+      max(0,[abs(elevation_difference/waysegment_length*100 - up(down)hillcutoff])
 
 * **Equivalent length** of a OSM [way](#w) segment is the length of the ideal way with optimal costfactor=1.0, zero initialcost, zero turncost and zero elevationcost, that would be for the routing algorithm equally good to take.
 It is calculated as EL = CF . L + IC + total TC + EC,   where
