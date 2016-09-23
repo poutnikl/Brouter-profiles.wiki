@@ -202,7 +202,7 @@ road_restrictions value|Meaning|Comment
    
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
-* **smallpaved_factor** is numeric parameter decreasing priorities of ways far from being small paved road.
+* [[smallpaved_factor|MTB_factor-and-smallpaved_factor]] is numeric parameter decreasing priorities of ways far from being small paved road.
 
 * **[Smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness)** is the OSM tag to evaluate physical usability for vehicles. combined with **MTB:scale**, it is used to evaluate driving conditions.
 
