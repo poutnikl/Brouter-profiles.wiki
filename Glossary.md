@@ -111,7 +111,7 @@ assign hills N|meaning
 
 * **Ignore_cycleroutes** is flag of standard Trekking profile. If set to 1/true, it ignores routes marking, taking them as if not marked. It is used in the standard profile Trekking-ignore-cr. My profiles use alternative implementation as the numeric parameter [cycleroute_pref](#c) 0.0.
 
-* **Initialclassifier** is auxililiary BRouter variable. The **InitialCost** for a [**way**](#w) segment is used only if the **InitialClassifier** value differs from the one of previous way.
+* **Initialclassifier** is auxililiary BRouter variablerelated to the **InitialCost** for a [**way**](#w) segment. The Initialcost of the way is applied only if the **InitialClassifier** value differs from the one of the previous way segment. If the Initialclassifier is not defined, the [costfactor](#c) is used instead.
 
 * **InitialCost** is a BRouter profile feature, defining one time cost of a [**way**](#w) or a [**node**](#n) in the [**Equivalent length**](#e). It may serve for real well estimated delays, like for ferries, toll points, traffic lights. Or it may served as estimated penalty for a scenario temporary slow down, like dense network of narrow residential roads. 
     *  If **node** Initialcost is >= 1000000, the node is considered as forbidden, and the passing through is not evaluated during route searching. It may be e.g. a toll point when you want a toll-free route.
