@@ -187,7 +187,7 @@ where StartToNodePartialCost is partial route evaluation from the start to the e
 
 * **road_restrictions** is a numeric parameter of my car profiles. In contrary to flags **avoid_toll**, **avoid_motorways**, **avoid_unpaved**, its primarily purpose it to limit range of considered ways to increase routing speed. 
 
-avoid_motorways value|Meaning|Comment
+road_restrictions value|Meaning|Comment
 ---|---|---
 1|No restriction|( avoid_toll/motorways/unpaved still can take place)
 2|Avoids unpaved[**ways**](#w)|Equivalent to avoid_unpaved
