@@ -164,13 +164,13 @@ assign hills N|meaning
 
 * **Pass1coefficient, Pass2coefficient** are parameters for the [BRouter 2 pass routing](http://brouter.de/brouter/algorithm.html), affecting speed, resource demand and optimality of routing.
    * The 1st pass makes rather a quick and dirty shoot to find some route, that may not be the optimal one.
-   * The 1st pass Pass1coefficient is used in formula   
-`EstimatedRouteCost = StartToPointPartialCost + Pass1coefficient . StraightRemainingDistanceToDestination`
-where StartToPointPartialCost is partial route evaluation from the start to the examined point. The points with the least EstimatedRouteCost value is taken as the most promissing for further evaluation.
-   * There is granted to find the optimal cost, if the passcoeefficient<=1, but it is slow and memory hungry for longer distances a/o high map density.
-   * The values >1 and <1.2-1.3 ma be still considered quite safe, as the shortest route is statistically typically 1.2-1.3 times longer than the direct distance to the destination.
-   * Values >1.3, if greater than average cost/distance ratio, start to prefer points closer to destination, as it overestimates the "future cost" of the remaining not yet evaluated part.
-   * The higher are average costfactors, and the more hilly the area is, the higher pass1coeficient you can afford.
+   * The 1st pass Pass1coefficient is the a priori estimation of the average route cost per the unit of airdistance. It is used in formula   
+`EstimatedRouteCost = StartToNodePartialCost + Pass1coefficient . AirDistanceToDestination`
+where StartToNodePartialCost is partial route evaluation from the start to the examined node. The point with the least EstimatedRouteCost value is taken as the most promising for further evaluation.
+   * There is granted to find the optimal route, if the passcoeefficient<=1, but it is slow and memory hungry for longer distances a/o high map density.
+   * The values >1 and <1.2-1.3 may be still considered quite safe for longer distances, as the shortest route is statistically typically 1.2-1.3 times longer than the airdistance to the destination.
+   * Values >1.2-1.3, if greater than average cost/distance ratio, bring unjustified preference of points closer to destination, as they overestimate the "future cost" of the remaining not yet evaluated route. Too high pass1coefficient is a danger for 1 pass only scenario,  OTOH it can be advantage for 2 pass scenario, as finding a route fast is more important than finding the optimal one.
+   * The higher the average costfactor is, and more hilly the region is, the higher pass1coeficient you can afford.
    * With sufficiently low pass1coefficient you may afford avoiding the 2nd pass.
    * The 2nd pass is slower, but guarantees finding optimal route. The pat finding algorithm is the [Dijkstra](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm), but it employes the A* formula  `pastcost + remainingdistance` for the different, tricky purpose. If the given [node](#n) is proven not being able to provide better route than the 1st pass result, it is thrown away. It is equivalent to [A* algorithm](https://en.wikipedia.org/wiki/A*_search_algorithm), but is more memory efficient.
    * The values for the Pass2coefficient are used either -1 = disabled or 0 = enabled.  
