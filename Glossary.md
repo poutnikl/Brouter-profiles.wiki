@@ -1,6 +1,9 @@
 ### TOP 
 [**-A-**](#a) [**-B-**](#b) [**-C-**](#c) [**-D-**](#d) [**-E-**](#e) [**-F-**](#f) [**-G-**](#g) [**-H-**](#h) [**-I-**](#i) [**-J-**](#j) [**-K-**](#k) [**-L-**](#l) [**-M-**](#m) [**-N-**](#n) [**-O-**](#o) [**-P-**](#p) [**-Q-**](#q) [**-R-**](#r) [**-S-**](#s) [**-T-**](#t) [**-U-**](#u) [**-V-**](#v) [**-W-**](#w) [**-X-**](#x) [**-Y-**](#y) [**-Z-**](#z)
 ### A 
+
+[**TOP**](#top) 
+***
 ### B 
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was offline routing and  travelling route generation for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
@@ -224,8 +227,8 @@ avoid_motorways value|Meaning|Comment
 `assign   turnInstructionMode  = 1  # 0=none, 1=auto-choose, 2=locus-style, 3=osmand-style`   
     * 0 generates no instructions(hints)
     * 1 generates instructions ONLY with Android application, with the format of application with last updated favourites. It generates NO hints with BRouter-web
-    * 2 generates explicitly hints for LocusMap application in both Brouter and BROuter-web
-    * 3 generates explicitly hints for OSMAnd   application in both Brouter and BROuter-web
+    * 2 generates explicitly hints for LocusMap application in both Brouter and BRouter-web
+    * 3 generates explicitly hints for OSMAnd   application in both Brouter and BRouter-web
 
 [**TOP**](#top) 
 ***
@@ -236,6 +239,7 @@ avoid_motorways value|Meaning|Comment
 * **Uphillcostfactor** - see [Downhillcostfactor](#d).
 
 * **Uphillcutoff** - see [Downhillcutoff](#d).
+
 [**TOP**](#top) 
 ***
 ### V
