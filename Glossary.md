@@ -53,10 +53,9 @@
 ***
 ### E
 * **Elevation Buffer** is BRouter feature to filter elevation noise along the route. It may be real, or caused by the artefacts of used [SRTM](#s) elevation data.
-   * From every elevation change is at the first place cut out amount 10*[up/downhillcutoff](#d) per every km of the way length. What elevation remains from the elevation raise/drop after applying [up/downhillcutoff](#c), starts to accumulate in the buffer. IF cutoff demand of elevation per length is not saturated from incoming elevation, it is applied on elevation remaining in the buffer as well.  
-   * E.g. if the way climbs 20 m along 500 m, and uphillcutoff=3.0, then 10*3.0* 0.5 = 15 m is taken away and only remaining 5 m accumulates.  But if it climbed only 10 m on those 500m, all 10 m would be "swallowed" by cutoff, together with up to 5 m from the buffer, if there were any.
-   *  When elevation does not fit the buffer, is recalculated by [up/downhillcost](#d) to Elevationcost portion of Equivalent length. If up/downhillcostfactors are defined, they are used, otherwise CostFactor is used.
-( to be continued )
+   * From every elevation change is at the first place cut out amount 10*[up/downhillcutoff](#d) per every km of the way length. What remains, starts to accumulate in the buffer. IF cutoff demand of elevation per length is not saturated from incoming elevation, it is applied on elevation remaining in the buffer as well.  
+   * E.g. if the way climbs 20 m along 500 m, and uphillcutoff=3.0, then 10\*3.0\*0.5 = 15 m is taken away and only remaining 5 m accumulates.  But if it climbed only 10 m on those 500m, all 10 m would be "swallowed" by cutoff, together with up to 5 m from the buffer, if there were any.
+   *  When elevation does not fit the buffer of size **elevationmaxbuffer**, it is converted by [up/downhillcost](#d) ratio to **Elevationcost** portion of **Equivalentlength**. **[Up/downhillcostfactors](#d)** are used, if defined, otherwise CostFactor is used.
    * **elevationpenaltybuffer** is BRouter variable, with default value 5(m) : The variable value is used for 2 purposes:
       * With the buffer content > elevationpenaltybuffer, it starts partially convert the buffered elevation to ElevationCost by Up/downhillcost,   
 with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * elevationbufferreduce*10
