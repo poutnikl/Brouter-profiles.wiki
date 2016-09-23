@@ -172,8 +172,8 @@ where StartToPointPartialCost is partial route evaluation from the start to the 
    * Values >1.3, if greater than average cost/distance ratio, start to prefer points closer to destination, as it overestimates the "future cost" of the remaining not yet evaluated part.
    * The higher are average costfactors, and the more hilly the area is, the higher pass1coeficient you can afford.
    * With sufficiently low pass1coefficient you may afford avoiding the 2nd pass.
-   * The 2nd pass is slower, but guarantees finding optimal route. It speeds up and saves resources by throwing away all points ( "cutoff feature" ), that cannot provide better route than the result of the 1st pass.
-   * The values for the Pass2coefficient are used either ( -1 = disabled ) or 0 ( Used Dijkstra algorithm with cut off) is used in formula   
+   * The 2nd pass is slower, but guarantees finding optimal route. The pat finding algorithm is the [Dijkstra](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm), but it employes the A* formula  `pastcost + remainingdistance` for the different, tricky purpose. If the given [node](#n) is proven not being able to provide better route than the 1st pass result, it is thrown away. It is equivalent to [A* algorithm](https://en.wikipedia.org/wiki/A*_search_algorithm), but is more memory efficient.
+   * The values for the Pass2coefficient are used either -1 = disabled or 0 = enabled.  
    * Note the Optimal routing and Routing finding the optimal route may not be the same, especially for very long distances ....
 
 * **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
