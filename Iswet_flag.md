@@ -4,10 +4,11 @@
     * BRouter keywords nor features, as it is a user variable in my custom profiles.
     * Addressing persistent wet conditions. There is OSM tagging for it, like surface=mud, or ford=yes.
     * Relation to any OSM weather specific conditional tagging.
-    * Forbidding any road
+    * Absolute avoidance of ways.
 
 * **iswet flag is about**  
     * Weather related, temporary surface wet conditions.
+    * Relative avoidance of ways.
     * Applying the different set of priorities for various combinations of OSM ways and surfaces.
     * Shifted decision point for routing algorithm what way from the alternatives to take.
     * Situations, when a biker feels the overall surface wet conditions crossed his/her personal "wet conditions threshold", depending on riding purpose, surface type and personal perception. 
