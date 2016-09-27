@@ -20,7 +20,7 @@
  
 ##### Profile development
 
-* For reviewing development of my profile templates,  and/or testing of not yet published versions, or to get all generated profiles
+* For reviewing development of my profile templates,  and/or testing of not yet published profile versions, or to get all generated profiles
      * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
      * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
 
