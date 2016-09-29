@@ -6,19 +6,21 @@
    * middle frequencies - small paved roads/tracks
    * high frequencies   - unpaved roads / tracks / paths
 
-* Positive values of MTB_factor suppress the lows ( penalize mainroads ) and boost the highs ( prefer unpaved roads)  
-  Additionally, they decreases  
-        * the hillcosts so bikers are more stimulated to take up/down tracks  
-        * the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
+* The Positive values of MTB_factor 
+    * suppress the lows ( penalize mainroads ) and boost the highs ( prefer unpaved roads)  
+    * decrease hillcosts so bikers are more stimulated to take up/down tracks  
+    * decrease the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
 
-* Negative values of MTB_factor have the opposite effect: they boost the lows ( mainroads ) and supresses the highs ( unpaved ) . Hillcosts are not affected.
+* The Negative values of MTB_factor have the opposite effect: 
+    * They prefers the lows ( mainroads ) and supresses the highs ( unpaved )
+    * They increase hillcosts, preferring flatter roads.
+    * They suppresses rough surfaces.
 
-* Positive values of smallpaved_factor suppresses both lows ( mainroads ) and highs ( unpaved ),  
-  giving them higher costs and boosting small paved roads.
-
+* Positive values of smallpaved_factor suppresses both lows ( mainroads ) and highs ( unpaved ).
 * Negative values of smallpaved_factor suppresses small paved roads. Usually used with strong MTB_factor.
 
-* The road suppressing/boosting scale is unified now for the both factors, using the common scaling factor univ_factor_coef.
+* The road suppressing/boosting scale is unified now for the both factors, using the common scaling factor univ_factor_coef. Similarly is unified the approach to elevation and roughtness penalties.
+    * Positive values MTBfactor - smallpavedfactor decrease the penalties, negative ones increase them
 
 * MTB_factor 1.0 adds 1.0 to the highway=trunk costfactor, making 1 km of such road effectively 1 km longs. As the opposite, it adds -1.0 to the costfactor of highways=track|path, trackgrade=grade5, surface=ground, making 1 km effectively 1 km shorter.( Notes that the base effective length of such 1 km track is significantly bigger than 1 km.) 
 
