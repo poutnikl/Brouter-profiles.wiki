@@ -15,8 +15,8 @@
 * For testing of not yet published profile versions...
      * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
      * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
-***
 
+***
 * The routing / or just route generation can be done by one of the 3 ways:
     * By the Android application BRouter itself from [Google Play][1] ( just route generation )
     * By Android GPS navigation application OSMAnd, Locus and OruxMaps
