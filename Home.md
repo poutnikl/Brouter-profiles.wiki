@@ -10,6 +10,12 @@
 * An explanation of various terms is listed in [[Glossary|glossary]].
 
 ***
+* For reviewing development of profile templates, or 
+* For getting profiles not included in the published profile selection, or
+* For testing of not yet published profile versions...
+     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
+     * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
+***
 
 * The routing / or just route generation can be done by one of the 3 ways:
     * By the Android application BRouter itself from [Google Play][1] ( just route generation )
@@ -18,10 +24,6 @@
         * via navigation along imported BRouter GPX route(track)
     * By [[BRouter Web Desktop Frontend|glossary#b]] - useful for profile testing, route planning and GPX exports
 
-***
-* For reviewing development of my profile templates,  and/or testing of not yet published profile versions, or to get all generated profiles
-     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
-     * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
