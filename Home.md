@@ -10,9 +10,9 @@
 * An explanation of various terms is listed in [[Glossary|glossary]].
 
 ***
-* For reviewing development of profile templates, or 
-* For getting profiles not included in the published profile selection, or
-* For testing of not yet published profile versions...
+* For reviewing development of profile templates, or  
+For getting profiles not included in the published profile selection, or   
+For testing of not yet published profile versions...
      * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
      * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
 
