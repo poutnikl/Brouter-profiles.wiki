@@ -91,6 +91,11 @@ It is calculated as EL = CF . L + IC + total TC + EC,   where
 [**TOP**](#top) 
 ***
 ### G
+* **Guidance(Locus)** is user is several closely related meanings>
+    * Following the route, not restricted to [OSM ways](#o) ( usually created manuallyouting engines ) in point to point way
+    * Visual / voise instructions related to reaching next point. Instructions are not related to intersections/junction turns, but just to points of the route.
+    * See also [Navigation](#n)
+
 [**TOP**](#top) 
 ***
 ### H
@@ -147,6 +152,15 @@ assign hills N|meaning
 [**TOP**](#top) 
 ***
 ### N
+* **Navigation(Locus)** can be used in several related but distinguished meanings:
+   * a)Routing service ( online like MapQuest or OSRM, offline like BRouter of Graphhopper),  
+ offering generation of a route to follow
+   * b)Procedure using such a service to create such a route
+   * c}Following such a route, usually with help of pictogram/voise hints about turns at intersections/junctions.
+   * See also [guidance](#g)
+
+
+
 * **NCN** means National Cycleroute Network
 
 [**TOP**](#top) 
