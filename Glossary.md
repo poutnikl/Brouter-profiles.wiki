@@ -91,8 +91,8 @@ It is calculated as EL = CF . L + IC + total TC + EC,   where
 [**TOP**](#top) 
 ***
 ### G
-* **Guidance(Locus)** is user is several closely related meanings>
-    * Following the route, not restricted to [OSM ways](#o) ( usually created manuallyouting engines ) in point to point way
+* **Guidance(Locus)** is used is several closely related meanings>
+    * Following the route, not restricted to [OSM ways](#o) ( usually created manually) in point to point way
     * Visual / voise instructions related to reaching next point. Instructions are not related to intersections/junction turns, but just to points of the route.
     * See also [Navigation](#n)
 
