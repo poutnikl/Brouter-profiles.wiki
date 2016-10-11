@@ -17,13 +17,6 @@ For testing of not yet published profile versions...
      * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
 
 ***
-* The routing / or just route generation can be done by one of the 3 ways:
-    * By the Android application BRouter itself from [Google Play][1] ( just route generation )
-    * By Android GPS navigation application OSMAnd, Locus and OruxMaps
-        * via routing service API, that call BRouter internally.
-        * via navigation along imported BRouter GPX route(track)
-    * By [[BRouter Web Desktop Frontend|glossary#b]] - useful for profile testing, route planning and GPX exports
-
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
