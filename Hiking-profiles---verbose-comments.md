@@ -11,7 +11,7 @@ it the marked ways are the only legal a/o safe ways to follow ,especially in eme
     * import in Locus the route Brouter generated from MAPITEMS
     * set navigation a/o guideance along the route
 
-* The profiles evaluate road/track/path classes, quality of surface and and also [[SAC scale|Glossary]]. If SAC scale rating is missing, then - if available - evaluation falls back to evaluation of [[MTB scale|Glossary]]. There is done MTB to SAC mapping in such a case. 
+* The profiles evaluate road/track/path classes, quality of surface and and also [[SAC scale|Glossary#s]]. If SAC scale rating is missing, then - if available - evaluation falls back to evaluation of [[MTB scale|Glossary#m]]. There is done MTB to SAC mapping in such a case. 
 
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
