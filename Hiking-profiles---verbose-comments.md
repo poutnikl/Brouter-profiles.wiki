@@ -1,6 +1,6 @@
 * BRouter means Bicycle Router, but its principles can be used for foot routes as well. Profiles for hiking are the long term experiment, triggered by a user demand to make SAC_scale alpine restrictions for trip planning/routing for seniors. 
 
-* **BE AWARE** that Brouter cannot be used for off-the-way free hiking. Brouter is applicable to the OSM mapped **[[ways|glossary]]** only. Therefore its usage in areas with sparse OSM ways is very limited. 
+* **BE AWARE** that Brouter cannot be used for off-the-way free hiking. Brouter is applicable to the OSM mapped **[[ways|glossary#w]]** only. Therefore its usage in areas with sparse OSM ways is very limited. 
 
 * The usage of Brouter in mountains areas can be advantage,
 it the marked ways are the only legal a/o safe ways to follow ,especially in emergency or bad trail visibility.
@@ -16,7 +16,7 @@ it the marked ways are the only legal a/o safe ways to follow ,especially in eme
 * See also some OSM related pages like [Hiking](http://wiki.openstreetmap.org/wiki/Hiking) or [Safety measures] (http://wiki.openstreetmap.org/wiki/Safety measures_on_hiking_trails).
 
 * Hiking profiles implements SAC scale parameters. 
-    * The first value is "end of comfort zone", after which the path [[costfactor|glossary]] progressively grows.
+    * The first value is "end of comfort zone", after which the path [[costfactor|glossary#c]] progressively grows.
     * The second one as "hard limit of the challenging zone". 
         * IF this hard limit is crossed, the default behavior is the forbidden path will be routed through ONLY if it is the only option left to ever reach the destination. 
         * This behavior can be changed by setting hard limit penalty to 10000 that totally forbids such routing, so the routing will fail. It may happen in the only path case, or if the start, destination or via-points lay on such forbidden path.
