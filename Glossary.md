@@ -218,6 +218,8 @@ road_restrictions value|Meaning|Comment
 5|Secondary roads|Only highway=Secondary(link) and better.
 6|Primary roads|Only highway=Primary(link) and better.
 
+* **Route** is a collection of start, destination and set of viapoints, prepared during planning a trip over the paper map, later for GPS navigation system.
+
 * **Routing** term can be seen in 2 contexts \: 1/Generating a route/track 2/ Guiding along such route.  
 The routing / or just route generation can be done by one of the 3 ways:
     * By the Android application BRouter itself from [Google Play][1] ( just route generation )
