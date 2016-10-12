@@ -236,7 +236,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **[[smallpaved_factor|MTB_factor-and-smallpaved_factor]]** is numeric parameter decreasing priorities of ways far from being small paved road.
 
-* **[Smoothness](https://wiki.openstreetmap.org/wiki/Key:smoothness)** is the OSM tag to evaluate physical usability for vehicles. combined with **MTB:scale**, it is used to evaluate driving conditions.
+* **[Smoothness][2]** is the OSM tag to evaluate physical usability for vehicles. combined with **MTB:scale**, it is used to evaluate driving conditions.
 
 * **SRTM**  stands for ["Shuttle Radar Topography Mission"](https://en.wikipedia.org/wiki/Shuttle_Radar_Topography_Mission) and was a space program of a radar survey of the Earth surface elevation by radar reflection. Originally it had resolution 90 m, later improved to 30m. Brouter uses the data for elevation evaluation using bilinear interpolation, currently AFAIK the original 90 m resolution.
    * Be aware that SRTM elevation data may be a subject of various artefacts, showing elevation jumps where there are none. It happens if the scanned terrain 90x90 or 30x30 m squares have very variable elevation. In such cases it happens avg elevation differs from real elevation of the *way* and/or each to other for neighbor squares.
@@ -290,3 +290,4 @@ The routing / or just route generation can be done by one of the 3 ways:
 [**TOP**](#top) 
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
+[2]: https://wiki.openstreetmap.org/wiki/Key:smoothness
