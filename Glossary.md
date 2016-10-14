@@ -6,7 +6,19 @@
 ***
 ### B 
 
-* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was offline routing and  travelling route generation for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt)  
+* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was offline routing and  travelling route generation for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt) .
+   * Locus can use BRouter by 4way, if I remember correctly.
+
+        * 1/ Brouter can be set in Locus navigation configuration as 3rd party offline routing service, similarly as other online services like Mapquest. For defines start, destination and optionally 2 viapoints it calculates a bicycle route, according to chosen BRouter routing profile.
+
+        * 2/ The user can define in Locus a route manually, via Add new route feature, and Locus call Brouter routing between each 2 points of the route.
+
+        * 3/ As 2/, but the user defines a special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9" and then launch the BRouter application manually. Brouter read the waypoints database and takes those points as implicitly defined route. It then generates the GPX file, based on the BRouter profile the user had manually chosen. The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
+
+        * 4/ The user runs directly Brouter and chooses any waypoints from the Locus point DB to define the route. The rest is as at 3/.
+
+        * 5/ The user uses BRouter-web and download generated GPX route file. The rest is like /3 and /4.
+
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
