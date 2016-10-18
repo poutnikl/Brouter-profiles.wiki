@@ -174,13 +174,11 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 ***
 ### N
 * **Navigation(Locus)** can be used in several related but distinguished meanings:
-   * a)Routing service ( online like MapQuest or OSRM, offline like BRouter of Graphhopper),  
- offering generation of a route to follow
-   * b)Procedure using such a service to create such a route
-   * c}Following such a route, usually with help of pictogram/voise hints about turns at intersections/junctions.
+      * a)Routing service ( online like MapQuest or OSRM, offline like BRouter of Graphhopper), offering generation of a route to follow
+      * b)Procedure using such a service to create such a route
+      * c}Following such a route, usually with help of pictogram/voise hints about turns at intersections/junctions.
+  
    * See also [guidance](#g)
-
-
 
 * **NCN** means National Cycleroute Network
 
