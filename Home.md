@@ -2,21 +2,21 @@
 
 * The profiles are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/travelling, the foot ones on ( mountain ) hiking.
 * [[Brouter profiles collection]] gives few general comments about the profiles.
-* [[Choosing-bicycle-profile]] can advice you in what you need for the bike( choosing car or hiking profile is more straight-forward). [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. 
-* The pages [[Bicycle-Trekking-profiles]] / [[Hiking-profiles]] / [[Car-profiles]] contain more deeply commented various aspects of profile options and way how to activate them. 
-* An explanation of various terms is listed in [[Glossary|glossary]].
+* [[Choosing-bicycle-profile]] can advice you in what you need for the bike( choosing car or hiking profile is more straight-forward).
+* [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. 
+* [[Glossary|glossary]] provides explanations of various terms used context of the profiles, Brouter or Locus.
 
-***
-* For reviewing development of profile templates, or  
-For getting profiles not included in the published profile selection, or   
-For testing of not yet published profile versions...
-     * see their template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile)
-     * and their respective wiki pages [Trekking-Poutnik wiki][3]/ [Hiking-Poutnik wiki][4] / [Car-Profile wiki][5]
-
-***
+Transportation Mode|Bike|Foot|Car  
+---|---|---|---  
+Wiki pages for the transportation mode |[[Bicycle-Trekking-profiles]]|[[Hiking-profiles]]|[[Car-profiles]]
+New profile versions or less used profiles|[Trekking-Poutnik][6]|[Hiking-Poutnik][7]|[Car-Profile][8]
+Profile Development wikis|[Trekking-Poutnik wiki][3]|[Hiking-Poutnik wiki][4]|[Car-Profile wiki][5]
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
 [3]: https://github.com/poutnikl/Trekking-Poutnik/wiki
 [4]: https://github.com/poutnikl/Hiking-Poutnik/wiki
 [5]: https://github.com/poutnikl/Car-Profile/wiki
+[6]: https://github.com/poutnikl/Trekking-Poutnik
+[7]: https://github.com/poutnikl/Hiking-Poutnik
+[8]: https://github.com/poutnikl/Car-Profile
