@@ -1,13 +1,5 @@
 * All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
 
-* Ready to use profiles can be obtained at [[Getting-profiles]],  
-For bike profile with advantage of [[Choosing-bicycle-profile]]
-
-|Profile commentaries |Transportation mode profile template wiki |
-|---------------------|------------------------------------------|
-|[[Bicycle profiles|Bicycle-Trekking-profiles]] | [Bicycle profiles template wiki](https://github.com/poutnikl/Trekking-Poutnik/wiki)|
-|[[Hiking profiles|Hiking-profiles]] | [Hiking profiles template wiki](https://github.com/poutnikl/Hiking-Poutnik/wiki)|
-|[[Experimental Car profiles|Car-Profiles]] | [Car Profiles template wiki](https://github.com/poutnikl/Car-Profile/wiki)| 
 
 * **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
 
