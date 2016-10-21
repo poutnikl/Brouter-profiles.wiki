@@ -4,7 +4,7 @@
 
 * **Trekking-Dry** is my default trekking bike profile, being identical to default configuration of the template.
 
-* **Trekking Wet** is modification of the above. It is applicable during wet conditions and have set ON the flag parameter **iswet**. It somewhat shifts [[way|glossary#w]] priorities toward paved roads, but distinguishes weather effect on different surfaces. As there was recently some confusion about used iswet flag, see the [[Iswet flag wiki page|Iswet_flag]].
+* **Trekking Wet** is modification of the above. It is applicable during wet conditions and have set ON the flag parameter iswet. It somewhat shifts [[OSM way|glossary#w]] priorities toward paved roads, but distinguishes weather effect on different surfaces. As there was recently some confusion about used iswet flag, see the [[Iswet flag page|Iswet_flag]].
 
 * **Trekking MTBs** profiles are tuned toward more MTB-like user experience by [MTB_factor usage](https://github.com/poutnikl/Brouter-profiles/wiki/Trekking-MTB-Profiles---legend). 
 
