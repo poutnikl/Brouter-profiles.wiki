@@ -4,7 +4,7 @@
 * [[Brouter profiles collection]] gives few general comments about the profiles.
 * [[Choosing-bicycle-profile]] can advice you in what you need for the bike( choosing car or hiking profile is more straight-forward).
 * [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. 
-* [[Glossary|glossary]] provides explanations of various terms used context of the profiles, Brouter or Locus.
+* [[Glossary|glossary]] provides explanations of various terms used in context of the profiles, Brouter or Locus.
 
 Transportation Mode|Bike|Foot|Car  
 ---|---|---|---  
