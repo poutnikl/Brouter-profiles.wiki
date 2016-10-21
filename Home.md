@@ -9,8 +9,8 @@
 Transportation Mode|Bike|Foot|Car  
 ---|---|---|---  
 Wiki pages for the transportation mode |[[Bicycle-Trekking-profiles]]|[[Hiking-profiles]]|[[Car-profiles]]
-New profile versions or less used profiles|[Trekking-Poutnik][6]|[Hiking-Poutnik][7]|[Car-Profile][8]
-Profile Development wikis|[Trekking-Poutnik wiki][3]|[Hiking-Poutnik wiki][4]|[Car-Profile wiki][5]
+New profile versions or less used profiles|[Project page][6]|[Project page][7]|[Project page][8]
+Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
