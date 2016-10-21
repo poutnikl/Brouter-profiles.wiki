@@ -3,15 +3,14 @@
 Purpose|Profile
 ---|---
 Fast road bike|FastBike /1
-Fast trekking/travelling|Trekking-Fast /2
+Fast trekking/travelling|Trekking-Fast 
 Non biased Trekking|Trekking-Dry or Trekking /1 
 Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
-MTB rides|MTB or [MTB-medium][2] /3
+MTB rides|MTB or [MTB-medium][2] /2
 
 /1 - standard BRouter profiles  
-/2 - A positive feedback > "I used trekking bike profile (trekking fast wet) from Poutnik, on a recent bike trip from Perpignan to Lille (France, 1275km). It was exactly the road type I was looking for, and it was very well explained on the wiki. Thanks you Poutnik for the great job. "  
-/3 - MTB profile from the MTBiker Zossebart
+/2 - MTB profile from the MTBiker Zossebart
 
 * If you feel the ways are generally at [[wet conditions|Iswet_flag]], deserving a second thought about road priorities,  choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces.
 
