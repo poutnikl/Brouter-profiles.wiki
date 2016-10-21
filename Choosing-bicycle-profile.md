@@ -1,12 +1,19 @@
 * I suggest in first step to choose from this **main serie of profiles**, depending on the ride purpose.
 
-     `FastBike*) - Trekking-Fast - Trekking-Dry or Trekking*)  - Trekking-MTB-Medium - MTB-light**) - MTB**) `
+Purpose|Profile
+---|---
+Fast road bike|FastBike /1
+Fast trekking/travelling|Trekking-Fast /2
+Non biased Trekking|Trekking-Dry or Trekking /1 
+Trekking with more unpaved roads|Trekking-MTB-Medium
+Trekking with lot ofunpaved roads/light MTB profile|MTB-light
+MTB rides|MTB or [MTB-medium][2] /3
 
-      \*) - standard BRouter profiles  
-       **) - MTB profiles from MTBikers (Zossebart) are probably better
+/1 - standard BRouter profiles  
+/2 - A positive feedback > "I used trekking bike profile (trekking fast wet) from Poutnik, on a recent bike trip from Perpignan to Lille (France, 1275km). It was exactly the road type I was looking for, and it was very well explained on the wiki. Thanks you Poutnik for the great job. "  
+/3 - MTB profile from the MTBiker Zossebart
 
-* If you feel there are [[wet conditions around|Iswet_flag]], deserving a second thought about road priorities,  
-choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces.
+* If you feel the ways are generally at [[wet conditions|Iswet_flag]], deserving a second thought about road priorities,  choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces.
 
 * If you are (not) interested in marked cycleroutes, there is a serie  
 `Trekking-ICR*)-Dry Trekking-Dry Trekking-FCR**)`
@@ -33,3 +40,6 @@ See especially the pages about [[MTB and smallpaved factors|MTB_factor-and-small
 All profiles are in the [Bicycle trekking template repository](https://github.com/poutnikl/Trekking-Poutnik).
 
 * See [[Getting profiles|Getting-profiles]] Procedure .
+
+[1]: https://groups.google.com/forum/#!searchin/osm-android-bikerouting/trekking-fast-wet|sort:relevance/osm-android-bikerouting/MNiQAFOK-Ts/6ACUFE0OAgAJ
+[2]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/mtb-normal.brf
