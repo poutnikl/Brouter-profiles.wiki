@@ -152,7 +152,7 @@ assign hills N|meaning
 
 * **Local cycleroutes** are [**cycleroutes**](#c) defined in context of my profiles as local by [**routelevel**](#r) parameter, by default [LCN](#l) and [RCN](#r). Their preference is somewhere in the middle of non cycleroute and long distance cycleroute. See [[Marked-routes]]
 
-* **[Locus/LocusMap](http://www.locusmap.eu/)** is one of 3 BRouter-aware Android GPS map applications.  
+* **[Locus/LocusMap](http://www.locusmap.eu/)** is one of 3 [BRouter](#b)-aware Android GPS map applications.  
 The BRouter can be involved in Locus route creation procedures by several ways \:
    * Direct call by Locus-BRouter API
    * Via Add new route Locus feature with BRouter calculating route to every added point from the last one.
