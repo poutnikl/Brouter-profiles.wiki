@@ -8,17 +8,6 @@
 ### B 
 
 * **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was offline routing and  travelling route generation for bicycles. But is was revealed as usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt) .
-   * Locus can use BRouter by 5 ways, if I remember correctly.
-
-        * 1/ Brouter can be set in Locus navigation configuration as 3rd party offline routing service, similarly as other online services like Mapquest. For defines start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
-
-        * 2/ The user can define in Locus a route manually, via Add new route feature, and Locus cann call Brouter routing between each 2 points of the route, to fill the waypoints. It save a lot of waypoint manual addition.
-
-        * 3/ As 2/, but the user defines by Locus Quick points special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9" and then launches the BRouter application manually. Brouter reads the waypoints database and takes those points as implicitly defined route. It then generates the GPX file, based on the BRouter profile the user had manually chosen. The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
-
-        * 4/ The user runs directly Brouter and chooses any waypoints from the Locus point DB to define the route. The rest is as at 3/.
-
-        * 5/ The user uses BRouter-web and download generated GPX route file. The rest is like /3 and /4.
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
@@ -154,11 +143,18 @@ assign hills N|meaning
 
 * **[Locus/LocusMap](http://www.locusmap.eu/)** is one of 3 [BRouter](#b)-aware Android GPS map applications.  
 The BRouter can be involved in Locus route creation procedures by several ways \:
-   * Direct call by Locus-BRouter API
-   * Via Add new route Locus feature with BRouter calculating route to every added point from the last one.
-   * Via Locus quick points with predefined point names, calling Brouter and import generated GPX route file.
-   * Generation of GPX route file directly from Brouter, importing it to Locus.
-   * Generation of GPX route file interactively on [BRouter-web](#b), downloading and importing it to Locus. 
+   * Locus can use BRouter by 5 ways, if I remember correctly.
+
+        * 1/ Brouter can be set in Locus navigation configuration as 3rd party offline routing service, similarly as other online services like Mapquest. For defines start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
+
+        * 2/ The user can define in Locus a route manually, via Add new route feature, and Locus cann call Brouter routing between each 2 points of the route, to fill the waypoints. It save a lot of waypoint manual addition.
+
+        * 3/ As 2/, but the user defines by Locus Quick points special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9" and then launches the BRouter application manually. Brouter reads the waypoints database and takes those points as implicitly defined route. It then generates the GPX file, based on the BRouter profile the user had manually chosen. The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
+
+        * 4/ The user runs directly Brouter and chooses any waypoints from the Locus point DB to define the route. The rest is as at 3/.
+
+        * 5/ The user uses BRouter-web and download generated GPX route file. The rest is like /3 and /4.
+
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default [NCN](#n) and [ICN](#i) - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
