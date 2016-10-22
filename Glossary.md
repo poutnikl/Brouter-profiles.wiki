@@ -145,16 +145,19 @@ assign hills N|meaning
 The BRouter can be involved in Locus route creation procedures by several ways \:
    * Locus can use BRouter by 5 ways, if I remember correctly.
 
-        * 1/ Brouter can be set in Locus navigation configuration as 3rd party offline routing service, similarly as other online services like Mapquest. For defines start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
+        * 1/ 3rd party offline routing service: The user defines in the Locus naavigation settings BRouter as the navigation routing service, similarly as online services like Mapquest. For defined start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
+        * 2/ [Add new route & measure][addnr]: this Locus feature allows hybrid automatic/manual approach. The user can define manually the route points in a sparse manner, while BRouter calculates the route and add points between the 2 manually added points. It saves a lot of waypoint manual addition.
+        * 3/ [Alternative Route Planning with BRouter][brqp]: 
+             * Define by [Locus Quick points][lqp] special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9".
+             * Launch the BRouter application. Brouter searches the Locus waypoints database for the points with the above names. If it finds them, it takes those points as implicitly defined route.
+             * BRouter then generates the GPX file, based on the BRouter profile the user had manually chosen.
+             * The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
+        * 4/ The user runs directly Brouter and chooses any waypoints from the Locus waypoint DB to define the route. The rest is as at 3/.
+        * 5/ The user uses [BRouter-web](http://brouter.de/brouter-web/) to define the route interactivel and then  generates and downloads generated GPX route file. The rest is like /3 and /4.
 
-        * 2/ The user can define in Locus a route manually, via Add new route feature, and Locus cann call Brouter routing between each 2 points of the route, to fill the waypoints. It save a lot of waypoint manual addition.
-
-        * 3/ As 2/, but the user defines by Locus Quick points special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9" and then launches the BRouter application manually. Brouter reads the waypoints database and takes those points as implicitly defined route. It then generates the GPX file, based on the BRouter profile the user had manually chosen. The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
-
-        * 4/ The user runs directly Brouter and chooses any waypoints from the Locus point DB to define the route. The rest is as at 3/.
-
-        * 5/ The user uses BRouter-web and download generated GPX route file. The rest is like /3 and /4.
-
+[addnr]: http://docs.locusmap.eu/doku.php?id=manual:user_guide:tracks:planning
+[brqp]: http://docs.locusmap.eu/doku.php?id=manual:user_guide:tracks:planning:brouter
+[lqp]: http://docs.locusmap.eu/doku.php?id=manual:user_guide:points:quick_add
 
 * **Long distance cycleroutes** are in context of my profiles the routes determined as long distance by **routelevel** parameter, by default [NCN](#n) and [ICN](#i) - see **cycleroutes** and [[Marked routes|Marked-routes]]
 
