@@ -143,10 +143,10 @@ assign hills N|meaning
 
 * **[Locus/LocusMap](http://www.locusmap.eu/)** is one of 3 [BRouter](#b)-aware Android GPS map applications.  
 The BRouter can be involved in Locus route creation procedures by several ways \:
-    * 1/ 3rd party offline routing service: The user defines in the Locus naavigation settings BRouter as the navigation routing service, similarly as online services like Mapquest. For defined start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
+    * 1/ 3rd party offline [routing service](#r): The user defines in the Locus naavigation settings BRouter as the navigation routing service, similarly as online services like Mapquest. For defined start, destination and optionally 2 viapoints it calculates a bicycle route, according to assigned BRouter routing profile.
     * 2/ [Add new route & measure][addnr]: this Locus feature allows hybrid automatic/manual approach. The user can define manually the route points in a sparse manner, while BRouter calculates the route and add points between the 2 manually added points. It saves a lot of waypoint manual addition.
     * 3/ [Alternative Route Planning with BRouter][brqp]: 
-         * Define by [Locus Quick points][lqp]\(Locus Map Pro only\) special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9".
+         * Define in Locus ( the best in dedicated BRouter waypoint folder ) special waypoints(favourites) called "from" , "to", optionally "via1" .. "via9". Locus Pro users can use the convenient point creation by [Locus Quick points][lqp].
          * Launch the BRouter application. Brouter searches the Locus waypoints database for the points with the above names. If it finds them, it takes those points as implicitly defined route.
          * BRouter then generates the GPX file, based on the BRouter profile the user had manually chosen.
          * The user imports GPX to Locus and set Locus to navigate along the route, that already contains turning navigation hints.
