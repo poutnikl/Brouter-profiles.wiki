@@ -94,15 +94,15 @@ It is calculated as EL = CF . L + IC + total TC + EC,   where
 [**TOP**](#top) 
 ***
 ### G
-* **Guidance(Locus)** is used is several closely related meanings>
-    * Following the route, not restricted to [OSM ways](#o) ( usually created manually) in point to point way
-    * Visual / voise instructions related to reaching next point. Instructions are not related to intersections/junction turns, but just to points of the route.
+* **Guidance(Locus)** is used in several closely related meanings:
+    * Following the route along [OSM ways](#o) or in free terrains in point to point way.
+    * Visual / voice instructions related to reaching next point. Instructions consider just the context of the routepoint serie, ignoring eventual [OSM way](#o) network.
     * See also [Navigation](#n)
 
 [**TOP**](#top) 
 ***
 ### H
-* **hills** is a numeric parameter of my bike profiles, used for choosing a predefined set of elevation parameters. Be aware of [MTB_factor](#m) effects.
+* **hills** is a numeric parameter of my Brouter bike profiles, used for choosing a predefined set of elevation parameters. Be aware of [MTB_factor](#m) effects.
 
 assign hills N|meaning
 ---|---
