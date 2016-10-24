@@ -1,4 +1,4 @@
-* Parameters **MTB_factor** and **smallpaved_factor** can in my profiles shift or "bend" the default behaviour of  the default Trekking-Dry profile.
+* Parameters **MTB_factor** and **smallpaved_factor** can in my profiles shift, tilt or bend the default behavior of  the default Trekking-Dry profile.
 
 * ![MTB and SP factor](https://s20.postimg.org/59gsosect/MTBfactor.png)
 
