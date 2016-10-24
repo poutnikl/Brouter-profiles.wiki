@@ -31,6 +31,7 @@
 * Values below are  from Trekking-Poutnik template version 2.4.15 ALFA, can be subject of later tuning.  
   For current values, see [Trekking-Poutnik current template](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf)
 
+```
 assign univ_factor_coef = (  
 
     
@@ -66,3 +67,4 @@ assign univ_factor_coef = (
           )           
                    
 )
+```
