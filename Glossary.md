@@ -182,6 +182,8 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 
 * **NCN** means National Cycleroute Network
 
+* **Nogo point** is a Brouter feature restricting the area allowed to be routed through. Brouter analyzes the waypoint database of the [target application](#t). If it finds a waypoint called "nogo[N][ name]", it defines a "nogo" zone of radius N meters ( by default 20m), optionally named for the user convenience. BRouter avoids routing via such nogo zones at any cost. I recommend to create in Locus a dedicated Nogos folder, similarly as a folder for from / to / viaN points for implicit route definition.
+
 [**TOP**](#top) 
 ***
 ### O
@@ -259,6 +261,8 @@ The routing / or just route generation can be done by one of the 3 ways:
 [**TOP**](#top) 
 ***
 ### T
+
+* **Target application** is a narrow sense a BRouter aware Android navigation application, currently LocusMap, OSMAnd and Oruxmaps. In wider sense it can be any application able to import and process BRouter route exported in GPX format.
 
 * **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
 
