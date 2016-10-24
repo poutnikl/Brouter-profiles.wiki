@@ -1,26 +1,16 @@
 * Parameters **MTB_factor** and **smallpaved_factor** can in my profiles shift or "bend" the default behaviour of  the default Trekking-Dry profile.
 
-* Imagine the tweaking of the profile behaviour as an involving of the music equalizer.   
-  Zero values of MTB_factor and smallpaved_factor are like default level settings for
-   * low frequencies    - mainroads
-   * middle frequencies - small paved roads/tracks
-   * high frequencies   - unpaved roads / tracks / paths
+* ![MTB and SP factor](https://s20.postimg.org/59gsosect/MTBfactor.png)
 
-* The Positive values of MTB_factor 
-    * suppress the lows ( penalize mainroads ) and boost the highs ( prefer unpaved roads)  
-    * decrease hillcosts so bikers are more stimulated to take up/down tracks  
-    * decrease the roughness additional costs ( combined evaluation of tags smoothness and MTB_scale )
+* The OSM ways classes are figurally spreaded on the horizontal scale with big roads like trunks on the very left, and small gravel/soil paths on the very right.
 
-* The Negative values of MTB_factor have the opposite effect: 
-    * They prefers the lows ( mainroads ) and supresses the highs ( unpaved )
-    * They increase hillcosts, preferring flatter roads.
-    * They suppresses rough surfaces.
+* The Positive values of MTB_factor progressively  increases [costfactor](glossary#c) of mainroads, while decreases costfactor of of unpaved tracks/paths. It additionally decreases [elevationcost](glossary#e) and [roughness](glossary#r) cost ( combined evaluation of tags smoothness and MTB_scale ), so bikers are more stimulated to take up/down tracks. 
 
-* Positive values of smallpaved_factor suppresses both lows ( mainroads ) and highs ( unpaved ).
-* Negative values of smallpaved_factor suppresses small paved roads. Usually used with strong MTB_factor.
+*  The Negative values of MTB_factor have the opposite effect: They progressively prefer the mainroads and supress unpaved ways, increase elevationcosts(preferring flatter roads) and additionally suppress rough surfaces.
 
-* The road suppressing/boosting scale is unified now for the both factors, using the common scaling factor univ_factor_coef. Similarly is unified the approach to elevation and roughtness penalties.
-    * Positive values MTBfactor - smallpavedfactor decrease the penalties, negative ones increase them
+* Positive values of smallpaved_factor progressively suppress mainroads and unpaved ways, promoting small paved roads. Negative values suppresses small paved roads - this makes sense together with big MTB_factor.
+
+* The road suppressing/boosting scale is unified for the both factors, using the common scaling factor `univ_factor_coef`. Similarly is unified the approach to elevation and roughtness penalties.
 
 * MTB_factor 1.0 adds 1.0 to the highway=trunk costfactor, making 1 km of such road effectively 1 km longs. As the opposite, it adds -1.0 to the costfactor of highways=track|path, trackgrade=grade5, surface=ground, making 1 km effectively 1 km shorter.( Notes that the base effective length of such 1 km track is significantly bigger than 1 km.) 
 
