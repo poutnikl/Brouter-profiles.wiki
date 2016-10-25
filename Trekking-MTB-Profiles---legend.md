@@ -10,7 +10,7 @@
 
     * Trekking profiles    -0.5 - +1.0.
     * MTBlike profiles     +1.0 - +2.5.
-    * Fast profiles        -0.2 - -1.5
+    * Fast profiles        -0.5 - -1.5
     * As extreme can be used -1.5 - -2.0 as fastbike-like profile, or +2.5 - +3.0(MTB hardcore). 
 
 * **Warning** MTB_factor 3.0 takes all MTB scales as equal,  so it can kill you. In contrary to [SAC](https://wiki.openstreetmap.org/wiki/Key:sac_scale#Values) hard limits of [[Hiking-profiles]],  
