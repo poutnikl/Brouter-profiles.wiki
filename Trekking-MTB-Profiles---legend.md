@@ -1,6 +1,6 @@
  * Trekking MTB profiles are rather making trekking routes more MTB-like, than being MTB profiles. For serious and true MTB profiles, search for or ask MTB specialists in [Brouter support Google group](https://groups.google.com/forum/#!forum/osm-android-bikerouting),   or subscribe to the group and post there by [sending email](mailto:osm-android-bikerouting@googlegroups.com)
 
-* The idea behind Trekking MTB profiles is involving [[**MTB_factor**|MTB_factor-and-smallpaved_factor]], that causes progressive promotion of "bad" ways worse than small paved ways and penalization of mainroads. It also causes progressive cancelling eventual way [roughness](glossary#r) ( combined Smoothness/MTB-scale penalty ) and up/downhill costs ( fully at MTB_factor = +3.0 ).
+* The idea behind Trekking MTB profiles is involving **[[MTB_factor|MTB_factor-and-smallpaved_factor]]**, that causes progressive promotion of "bad" ways worse than small paved ways and penalization of mainroads. It also causes progressive cancelling eventual way [roughness](glossary#r) ( combined Smoothness/MTB-scale penalty ) and up/downhill costs ( fully at MTB_factor = +3.0 ).
 
 * The rate of promotion/penalization is given by the multiple of [[way coefficient|MTB_factor-and-smallpaved_factor]] from interval +1(trunks)..-1(paths) and MTB_factor. E.g. if MTB factor is 2, a track has a factor -0.5, promotion of the tracks +2 time -0.5 = -1.0, so the track gets the costfactor decreased by 1.0.
 
