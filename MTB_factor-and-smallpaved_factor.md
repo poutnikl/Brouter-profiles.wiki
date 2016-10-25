@@ -2,7 +2,7 @@
 
 * ![MTB and SP factor](https://s20.postimg.org/59gsosect/MTBfactor.png)
 
-* The OSM ways classes are figurally spreaded on the horizontal scale with big roads like trunks on the very left, and small gravel/soil paths on the very right.
+* The OSM ways classes are figurally spreaded along the horizontal scale with big roads like trunks on the very left, small paved roads/tracks in the middle and small gravel/soil paths on the very right.
 
 * The Positive values of MTB_factor progressively  increases [costfactor](glossary#c) of mainroads, while decreases costfactor of of unpaved tracks/paths. It additionally decreases [elevationcost](glossary#e) and [roughness](glossary#r) cost ( combined evaluation of tags smoothness and MTB_scale ), so bikers are more stimulated to take up/down tracks. 
 
