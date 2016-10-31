@@ -4,9 +4,7 @@
 * All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
 * The templates are under occasional development, so some experimental features, less used profiles of new versions of profiles may be found in respective project of the profile templates.
 
-* [[Choosing-bicycle-profile]] can advice you in what you need for the bike( choosing car or hiking profile is more straight-forward).
-* [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. 
-* [[Glossary|glossary]] provides explanations of various terms used in context of the profiles, Brouter or Locus.
+* [[Choosing-bicycle-profile]] can advice you in what you need for the bike( choosing car or hiking profile is more straight-forward). [[Getting profiles|Getting-profiles]] guide can advice how to get what you want. [[Glossary|glossary]] provides explanations of various terms used in context of the profiles, Brouter or Locus.
 
 Transportation Mode|Bike|Foot|Car  
 ---|---|---|---  
