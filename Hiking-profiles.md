@@ -12,10 +12,7 @@
 
 * More end user profiles can be easily derived by tuning tunable parameters of the template, e.g. different [SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale) profiling.
 
-* My Hiking profiles are based on the release version of 
-[Hiking profile template](https://raw.githubusercontent.com/poutnikl/Hiking-Poutnik/master/Hiking.brf).
-
-* [**Hiking profile template development versions**](https://github.com/poutnikl/Hiking-Poutnik)
+* My Hiking profiles are based on the release version of [Hiking profile template](https://github.com/poutnikl/Hiking-Poutnik)
 
 ***
 ### HikingComments
