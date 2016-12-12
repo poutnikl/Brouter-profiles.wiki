@@ -1,6 +1,4 @@
 
-***
-Under construction
 * **Fast** profile takes  motorways as the ideal ways, taking their real length. Length of the slower roads is considered effectively longer than the real one, and then there is evaluated shortest = fastest route.  
 * **Eco** profile is based on the least estimated fuel consumption.   
 * **EcoFast** profile (recommended) is a weighted average of Fast and Eco ones, balancing spent time and fuel cost. It gives 60% weight to Eco router evaluation and 40% to Fast one.
@@ -33,3 +31,6 @@ Under construction
 Fuel consuption estimation for given steady speed is derived from [mpgforspeed site](http://www.mpgforspeed.com).
 
 [See also Care profiles wiki](https://github.com/poutnikl/Car-Profile/wiki)
+***
+* Turn restriction implemented in BRouter 1.4.8 ( with RD5 data 14-NOV-2016 or newer ). No change needed for car profiles. Bicycle profile need it turn on explicitly. Be aware of still marked as incomplete.
+
