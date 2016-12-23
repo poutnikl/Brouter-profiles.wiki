@@ -28,8 +28,8 @@
        * where L is the physical length of the way segment.
        * EF is the equivalent length of perfect way the BRouter would take as equally good.
     * 15 km of a perfect way with CF=1 is taken as equally long as 5 km of a bad way with CF=3.
-    * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. In fact, Brouter pretends such a way does not physically exist. It can be e.g. a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways. 
-    * if CF = 9999, the way is processed as above, but is considered by navigation hint generator. It addresses navigation hint confusion, if BRouter pretends a ways does not exist.
+    * if CF >= 10000, the way is considered as forbidden, and its passing is not evaluated during route searching. In fact, Brouter pretends such a way does not physically exist. As a side effect, it simplifies the road network and speeds up the routing. It can be e.g.a motorway or an unpaved way, if you have chosen avoiding motorways or unpaved ways for any cost. 
+    * if CF = 9999, the way is processed as above, but is considered by navigation hint generator. It addresses navigation hint confusion a roundabouts, when BRouter pretended a way does not exist.
     * if CF < 9999, but  >> 1.0, the way is allowed for routing, but due very high cost is usually chosen as the last option only.
     * If a route segment is forbidden for bicycle ride, but pedestrians are allowed, the bicycle routing is still allowed, with costfactor at least 5. It takes than 200 m of leading a bicycle as at least 1000 m of bicycle ride.
     * CF is not the only parameter affecting the final [Effective length](#e) of the [way](#w), but additional parameters [Turncost](#t), [InitialCost](#i) and [ElevationCost](#e) are added.
