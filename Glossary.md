@@ -184,7 +184,7 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 
 * **NCN** means National Cycleroute Network
 
-* **Nogo point** is a Brouter feature restricting the area allowed to be routed through. Brouter analyzes the waypoint database of the [target application](#t). If it finds a waypoint called "nogo[N][ name]", it defines a "nogo" zone of radius N meters ( by default 20m), optionally named for the user convenience. BRouter avoids routing via such nogo zones at any cost. I recommend to create in Locus a dedicated Nogos folder, similarly as a folder for from / to / viaN points for implicit route definition.
+* **Nogo point** is a Brouter feature restricting the area allowed to be routed through. Brouter analyzes the waypoint database of the [target application](#t). If it finds a waypoint called "nogo[N][ name]", it defines a "nogo" zone of radius N meters ( by default 20m), optionally named for the user convenience. BRouter avoids routing via such nogo zones at any cost. I recommend to create in Locus a dedicated Nogos folder, similarly as a folder for from / to / viaN points for implicit route definition. Brouter-web allows to create one-time nogo points during interactive GPX route creation.
 
 [**TOP**](#top) 
 ***
