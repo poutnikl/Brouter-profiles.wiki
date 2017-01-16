@@ -164,6 +164,8 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 ### M
 * **Main road** is any way marked in OSM as [highway](https://wiki.openstreetmap.org/wiki/Key:highway#Roads)=unclassified or better.
 
+* **Mapping**, also OSM mapping, is procedure how to properly record the physical and logical state of real terrain and ways in the OSM( Openstreetmap) database.
+
 * **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
@@ -304,6 +306,8 @@ The routing / or just route generation can be done by one of the 3 ways:
 * **Way/OSM way** is a general term of any oriented line-shape structure, consisting of OSM nodes. The most important class of OSM ways are highways ( OSM tag highway= ), from highway=motorways to highway=path.
 
 * **Waypoint** is a general term for any point of a track or a route. Points of routes are called [routepoints](#r), of a track - [trackpoints](#t).
+
+* **Wrong mapping to fix routing, wrong routing to fix mapping** - this should be avoided. OSM Mapping should reflect the physical state of [OSM ways](#o). Routing should be based what is in the map, not what is in the terrain. If there is map versus reality disagreement, it is the map that should be fixed, not the routing. Currently, the BRouter RD5 files are usually updates every 7-10 days. Until the update, use via-points or perhaps even better - specifically for BRouter - use [nogo points](#n).
 
 [**TOP**](#top) 
 ***
