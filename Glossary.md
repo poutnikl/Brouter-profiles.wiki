@@ -164,7 +164,7 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 ### M
 * **Main road** is any way marked in OSM as [highway](https://wiki.openstreetmap.org/wiki/Key:highway#Roads)=unclassified or better.
 
-* **Mapping**, also OSM mapping, is procedure how to properly record the physical and logical state of real terrain and ways in the OSM( Openstreetmap) database.
+* **Mapping**, also OSM mapping, is procedure how to properly record the physical and logical state of real terrain and ways in the OSM \([Openstreetmap](https://www.openstreetmap.org) database.)\)
 
 * **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
 
