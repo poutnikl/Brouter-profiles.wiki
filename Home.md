@@ -16,8 +16,6 @@ Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 ***
 * **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
 
-* The BRouter is inherently elevation aware, able to give penalties to slopes. It can even evaluate all OSM ways differently, if on flat, uphill or downhill. E.g. it can promote main roads for downhill fast ride, while penalize it for uphill climbing. Or penalize rough surface difficult to climb up or ride down. This and its powerful scripting makes BRouter a quite unique bicycle router.
-
 * Trekking profiles evaluate OSM tags [[smoothness|glossary#s]] and [[MTB_scale|glossary#m]] for extra penalization. Similarly, hiking profiles evaluate the tags [[SAC_scale|glossary#s]] and [[MTB_scale|glossary#m]].
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
