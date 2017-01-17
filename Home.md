@@ -1,6 +1,7 @@
 ### Welcome to the [[Poutnik's|Glossary#p]] Brouter custom profiles wiki
 
 * The profiles are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/travelling, the foot ones on ( mountain ) hiking. 
+* You can learn a lot about concepts a/o terms of my profiles in the [Glossary](Glossary) page. There are partially presented also related terms of Brouter itself and hosting applications ( mainly LocusMap ).
 * All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
 * The templates are under occasional development, so some experimental features, less used profiles of new versions of profiles may be found in respective project of the profile templates.
 
