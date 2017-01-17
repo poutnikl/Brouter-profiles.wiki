@@ -217,6 +217,8 @@ where StartToNodePartialCost is partial route evaluation from the start to the e
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
 
+* **Profile** - also Brouter profile - is a [script-like text file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf), describing the procedure how a particular way or a map feature are evaluated during the optimal route generation.
+
 [**TOP**](#top) 
 ***
 ### R
