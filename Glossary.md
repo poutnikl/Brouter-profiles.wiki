@@ -7,7 +7,8 @@
 ***
 ### B 
 
-* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was bicycle targetted offline routing service for Map software like OSMAnd, LocusMap and OruxMaps, and generation GPX based traveling route files. But is was revealed BRouter is usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt) .
+* **Brouter** is a 3rd party standalone [Android Application][Android]. Its primary purpose was bicycle targetted offline routing service for Map software like OSMAnd, LocusMap and OruxMaps, and generation GPX based traveling route files. But is was revealed BRouter is usable for hiking as well and with some [limitations][limitations] for cars as well. See [Setting up the Android App][BR Readme] and [Brouter KitKat(A4.4+) survival guide](http://brouter.de/brouter/kitkat_survival_readme.txt).  
+The BRouter is natively elevation aware, able to give penalties to slopes. It can even evaluate all OSM ways differently, if on flat, uphill or downhill. E.g. it can promote main roads for downhill fast ride, while penalize it for uphill climbing. Or penalize rough surface difficult to climb up or ride down. This and its powerful scripting makes BRouter a quite unique bicycle router, able to consider near all OSM tagging, related to the travel quality.
 
 [Android]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [limitations]: https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue
