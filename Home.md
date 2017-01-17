@@ -1,6 +1,8 @@
 ### Welcome to the [[Poutnik's|Glossary#p]] Brouter custom profiles wiki
 
-* The profiles are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. The bike profiles are mainly focused on trekking/traveling, the foot ones on ( mountain ) hiking. 
+* The [[profiles|Glossary#p]] are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. 
+* The bike profiles are mainly focused on trekking/traveling, evaluating thoroughly road types, surface conditions and difficulty like [[OSM tag smoothness|glossary#s]] and [[MTB_scale|glossary#m]] for extra penalization.
+* The foot profile are mainly focused on ( mountain ) hiking, taking into OSM way types, surface and difficulty like [[OSM tag SAC_scale|glossary#s]] and [[MTB_scale|glossary#m]].
 * You can learn a lot about concepts a/o terms of my profiles in the [[Glossary]] page. There are partially presented also related terms of Brouter itself and hosting applications ( mainly LocusMap ).
 * All profiles are based on universal templates for hiking / biking / car driving respectively. They are derived by switching respective logical flags and by changing numerical parameters to tweak the profile behavior. The final profiles are given  more or less self-explaining names, with verbose comments in legend files. 
 * The templates are under occasional development, so some experimental features, less used profiles of new versions of profiles may be found in respective project of the profile templates.
@@ -14,9 +16,7 @@ New profile versions or less used profiles|[Project page][6]|[Project page][7]|[
 Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 
 ***
-* **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. High MTB/SAC scale grades, or grades out of your experience could be health/life threatening.
-
-* Trekking profiles evaluate OSM tags [[smoothness|glossary#s]] and [[MTB_scale|glossary#m]] for extra penalization. Similarly, hiking profiles evaluate the tags [[SAC_scale|glossary#s]] and [[MTB_scale|glossary#m]].
+* **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. A difficult terrain or weather conditions challenging your experience or health conditions can be health/life threatening.
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
