@@ -217,7 +217,7 @@ where StartToNodePartialCost is partial route evaluation from the start to the e
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
 
-* **Profile** - also Brouter profile - is a [script-like text file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf), describing the procedure how a particular way or a map feature are evaluated during the optimal route generation.
+* **Profile** - also Brouter profile - is a [script-like text file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf), describing the procedure how a particular way or a map feature are evaluated during the optimal route generation. It is like a computer program computing how much is a way suitable for the intended route.
 
 [**TOP**](#top) 
 ***
@@ -271,7 +271,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **Target application** is a narrow sense a BRouter aware Android navigation application, currently LocusMap, OSMAnd and Oruxmaps. In wider sense it can be any application able to import and process BRouter route exported in GPX format.
 
-* **Template** ( or profile template) is technically the BRouter profile as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
+* **Template** ( or profile template) is technically the BRouter [[profile|#p]] as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
 
 * **Trackpoint** is a point of a track, an oriented sequence of points marking the passed way as a recorded log. 
 
