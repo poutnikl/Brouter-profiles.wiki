@@ -1,9 +1,9 @@
 ### Welcome to the [[Poutnik's|Glossary#p]] Brouter custom profiles wiki
 
 * The [[profiles|Glossary#p]] are used by [[Brouter|Glossary#b]] to calculate routes for bicycles, pedestrians and experimentally cars. 
-* The bike profiles are mainly focused on trekking/traveling, evaluating thoroughly road types, surface conditions and difficulty like [[OSM tag smoothness|glossary#s]] and [[MTB_scale|glossary#m]] for extra penalization.
+* My bike profiles are focused on bike trekking/traveling. They evaluate thoroughly road types, surface conditions and difficulties like [[OSM tag smoothness|glossary#s]] and [[MTB_scale|glossary#m]]. They contain features to bias them toward road-bikes or MTB, but by their nature they remain trekking profiles. 
 * The foot profile are mainly focused on ( mountain ) hiking, taking into OSM way types, surface and difficulty like [[OSM tag SAC_scale|glossary#s]] and [[MTB_scale|glossary#m]].
-* You can learn a lot about concepts a/o terms of my profiles in the [[Glossary]] page. There are partially presented also related terms of Brouter itself and hosting applications ( mainly LocusMap ).
+* You can learn a lot about concepts and terms of my profiles in the [[Glossary]] page. There are partially presented also related terms of Brouter itself and hosting applications ( mainly LocusMap ).
 * All profiles are derived from universal templates for hiking / biking / car driving respectively by switching logical flags a/o by changing numerical parameters. These changes tweak the profile behavior. The final profiles are given more or less self-explaining names, with short comments in the profile header comments. 
 * The [[templates|glossary#t]] are under occasional development, so some experimental features, less used profiles of new versions of profiles may be found in respective project of the profile templates.
 
