@@ -273,6 +273,12 @@ The routing / or just route generation can be done by one of the 3 ways:
 * **Target application** is a narrow sense a BRouter aware Android navigation application, currently LocusMap, OSMAnd and Oruxmaps. In wider sense it can be any application able to import and process BRouter route exported in GPX format.
 
 * **Template** ( or profile template) is technically the BRouter [profile](#p) as well, and can be directly used e.g. for experimenting with its settings in the BRouter-web. But its primary use is as a base line for the profile generation. It is usually identical to the default profile for given transportation mode. Other profiles are created by modification its logical flags/switches or numerical parameters.
+    * The idea behind the 1 template + many profile is this : 
+        * "No size fits all" - a single profile always finds a part of its users unsatisfied.
+        * Many of them would like to tweak its behavior for them, or for some scenarios.
+        * There is implemented tweaking system and several of expected tweaking was given an selfexplaining name of the profile.
+        * Much more tweaking combinations is possible, but this is left to advanced users, who know what they want and what they are doing.
+
 
 * **Trackpoint** is a point of a track, an oriented sequence of points marking the passed way as a recorded log. 
 
