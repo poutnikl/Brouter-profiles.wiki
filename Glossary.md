@@ -167,9 +167,12 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 
 * **Mapping**, also OSM mapping, is procedure how to properly record the physical and logical state of real terrain and ways in the OSM \([Openstreetmap](https://www.openstreetmap.org) database.)\)
 
-* **MTB_factor** is numeric parameter tilting priorities of ways with **main roads ** on one side and unpaved traks/paths on the other side. See [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]
+* **MTB_factor** is numeric parameter shifting priorities of ways according to supposed rider preferences. It gradually evolved in the aggregation of several effects linked to the single parameter.
+    * Original intention was shifting preferences toward unpaved tracks/paths - see [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]. 
+    * Later was added weakening hesitance toward hills and surface pass ability ( [smoothness](#s), MTB scale ).
+    * Recently was added weakening hesitance toward fords and decreasing [turncosts](#c) ( can become negative )
 
-* **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as **SAC scale**.
+* **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as [**SAC scale**](#s).
 
 [**TOP**](#top) 
 ***
