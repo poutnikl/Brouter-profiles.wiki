@@ -1,7 +1,7 @@
 ### TOP 
 [**-A-**](#a) [**-B-**](#b) [**-C-**](#c) [**-D-**](#d) [**-E-**](#e) [**-F-**](#f) [**-G-**](#g) [**-H-**](#h) [**-I-**](#i) [**-J-**](#j) [**-K-**](#k) [**-L-**](#l) [**-M-**](#m) [**-N-**](#n) [**-O-**](#o) [**-P-**](#p) [**-Q-**](#q) [**-R-**](#r) [**-S-**](#s) [**-T-**](#t) [**-U-**](#u) [**-V-**](#v) [**-W-**](#w) [**-X-**](#x) [**-Y-**](#y) [**-Z-**](#z)
 ### A 
-* **A\* / A-star algorithm** is an algorithm widely used for route computation. It scores point in the road network topology by sum of partial route length and and air distance to destination. Note that the length is taken in BRouter context as [Equivalent length](#e). Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient as the air distance multiplier. See [Wikipedia](https://en.wikipedia.org/wiki/A*_search_algorithm)
+* [**A\* / A-star algorithm**](https://en.wikipedia.org/wiki/A*_search_algorithm) is an algorithm widely used for route computation. It scores point in the road network topology by sum of partial route length and and air distance to destination. Note that the length is taken in BRouter context as [Equivalent length](#e). Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient as the air distance multiplier. 
 
 [**TOP**](#top) 
 ***
