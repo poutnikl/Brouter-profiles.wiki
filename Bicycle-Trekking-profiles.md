@@ -15,10 +15,7 @@
 
 * **MTB** AND **MTB-light** profiles were developed with cooperation with a MTBikers, involving [[MTB_factor-and-smallpaved_factor]], promoting more the small paved roads and tracks. See also  [[Trekking-MTB-Profiles---legend]].
 
-* **NEW** - With the written permission of the MTBiker and profile author @zossebart ,
-I have uploaded his ( now little outdated but useful ) [MTB profil](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/mtb-normal.brf). 
-   * NEW - @zossebart created his own profile [MTB profile GitHub repository](https://github.com/zossebart/brouter-mtb)
-
+* **NEW** - Then MTBiker and profile author @zossebart created his own dedicated[MTB profile GitHub repository](https://github.com/zossebart/brouter-mtb), that I recommend for the true MTBikers, instead of my profile tweaks.
 
 ***
 
