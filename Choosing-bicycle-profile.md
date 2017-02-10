@@ -7,7 +7,7 @@ Fast trekking/travelling|Trekking-Fast
 Non biased Trekking|Trekking-Dry or Trekking /1 
 Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
-MTB rides|MTB profile, or [@zossebart MTB profile repository][2]
+MTB rides|MTB profile, or [@zossebart MTB profiles][2]
 
 /1 - standard BRouter profiles  
 
