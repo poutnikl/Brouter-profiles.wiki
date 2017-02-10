@@ -7,10 +7,9 @@ Fast trekking/travelling|Trekking-Fast
 Non biased Trekking|Trekking-Dry or Trekking /1 
 Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
-MTB rides|MTB or [MTB-medium][2] /2
+MTB rides|MTB profile, or [@zossebart MTB profile repository][2]
 
 /1 - standard BRouter profiles  
-/2 - MTB profile from the MTBiker Zossebart
 
 * If you feel the ways are generally at [[wet conditions|Iswet_flag]], deserving a second thought about road priorities,  choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces.
 
@@ -41,4 +40,4 @@ All profiles are in the [Bicycle trekking template repository](https://github.co
 * See [[Getting profiles|Getting-profiles]] Procedure .
 
 [1]: https://groups.google.com/forum/#!searchin/osm-android-bikerouting/trekking-fast-wet|sort:relevance/osm-android-bikerouting/MNiQAFOK-Ts/6ACUFE0OAgAJ
-[2]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/mtb-normal.brf
+[2]: https://github.com/zossebart/brouter-mtb
