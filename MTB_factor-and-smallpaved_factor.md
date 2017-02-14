@@ -1,8 +1,12 @@
-* Parameters **MTB_factor** and **smallpaved_factor** can in my profiles shift, tilt or bend the default behavior of  the default Trekking-Dry profile.
+* Parameters **MTB_factor** and **smallpaved_factor** modifies the behavior of profiles based on the Trekking-Poutnik template. 
+* The value +/- means there the effect is created by the positive/negative value. 0 means no effect.
 
-* ![MTB and SP factor](https://s20.postimg.org/59gsosect/MTBfactor.png)
-
-* The OSM ways classes are figurally spreaded along the horizontal scale with big roads like trunks on the very left, small paved roads/tracks in the middle and small gravel/soil paths on the very right.
+Effect|MTB_factor|Smallpaved_factor
+---|---|---
+Supresses unpaved roads| + | +
+Supresses main roads| - | +
+Prefers small roads| 0 | +
+Prefers less hilly roads| - | +
 
 * The Positive values of MTB_factor progressively  increases [costfactor](glossary#c) of mainroads, while decreases costfactor of of unpaved tracks/paths. It additionally decreases [elevationcost](glossary#e) and [roughness](glossary#r) cost ( combined evaluation of tags smoothness and MTB_scale ), so bikers are more stimulated to take up/down tracks. 
 
@@ -17,6 +21,11 @@
 * Smallpaved_factor 1.0 adds 1.0 to costfactor of both trunk and unpaved ground tracks.
 
 * Effect of both factors on intermediate road classes a/o surfaces is somewhere between both extremes.
+
+* ![MTB and SP factor](https://s20.postimg.org/59gsosect/MTBfactor.png)
+
+* The OSM ways classes are figurally spreaded along the horizontal scale with big roads like trunks on the very left, small paved roads/tracks in the middle and small gravel/soil paths on the very right.
+
 
 * Values below are  from Trekking-Poutnik template version 2.4.15 ALFA, can be subject of later tuning.  
   For current values, see [Trekking-Poutnik current template](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf)
@@ -58,3 +67,4 @@ assign univ_factor_coef = (
                    
 )
 ```
+
