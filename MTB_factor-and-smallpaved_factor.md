@@ -1,5 +1,4 @@
-* Parameters **MTB_factor** and **smallpaved_factor** modifies the behavior of profiles based on the Trekking-Poutnik template. 
-* The value +/- means there the effect is created by the positive/negative value. 0 means no effect.
+* Parameters **MTB_factor** and **smallpaved_factor** modifies the behavior of profiles based on the Trekking-Poutnik template. The effect is created by the parameter of positive value (+), negative value (-) or parameter has no effect (0).
 
 Effect|MTB_factor|Smallpaved_factor
 ---|---|---
