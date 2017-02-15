@@ -1,11 +1,13 @@
-* Parameters **MTB_factor** and **smallpaved_factor** modifies the behavior of profiles based on the Trekking-Poutnik template. The effect is created by the parameter of positive value (+), negative value (-) or parameter has no effect (0).
+* Parameters **MTB_factor** and **smallpaved_factor** modifies the behavior of profiles based on the Trekking-Poutnik template. The effect is created by the parameter of positive value (+), negative value (-) or parameter has no effect (0). The opposite parameter value sign has the opposite effect.
 
 Effect|MTB_factor|Smallpaved_factor
 ---|---|---
 Supresses unpaved roads| + | +
 Supresses main roads| - | +
-Prefers small roads| 0 | +
+Prefers small paved roads| 0 | +
 Prefers less hilly roads| - | +
+Decreases turncost|+|-
+Decreases turncost|+|-
 
 * The Positive values of MTB_factor progressively  increases [costfactor](glossary#c) of mainroads, while decreases costfactor of of unpaved tracks/paths. It additionally decreases [elevationcost](glossary#e) and [roughness](glossary#r) cost ( combined evaluation of tags smoothness and MTB_scale ), so bikers are more stimulated to take up/down tracks. 
 
