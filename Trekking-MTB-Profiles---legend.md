@@ -1,4 +1,4 @@
- * Trekking MTB profiles are rather making trekking routes more MTB-like, than being MTB profiles. For serious and true MTB profiles, search for or ask MTB specialists in [Brouter support Google group](https://groups.google.com/forum/#!forum/osm-android-bikerouting),   or subscribe to the group and post there by [sending email](mailto:osm-android-bikerouting@googlegroups.com)
+ * Trekking MTB profiles are rather making trekking routes more MTB-like, than being MTB profiles. For serious and true MTB profiles, try e.g. some of @zossebart [MTB profiles](https://github.com/zossebart/brouter-mtb). Or search for info in [Brouter support Google group](https://groups.google.com/forum/#!forum/osm-android-bikerouting).
 
 * The idea behind Trekking MTB profiles is involving **[[MTB_factor|MTB_factor-and-smallpaved_factor]]**, that causes progressive promotion of "bad" ways worse than small paved ways and penalization of mainroads. It also causes progressive cancelling eventual way [roughness](glossary#r) ( combined Smoothness/MTB-scale penalty ) and [Elevationcost](glossary#e), ( fully at MTB_factor = +3.0 ).
 
