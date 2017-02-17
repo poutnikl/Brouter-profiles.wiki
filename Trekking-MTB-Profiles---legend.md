@@ -1,4 +1,4 @@
- * Trekking MTB profiles are rather making trekking routes more MTB-like, than being MTB profiles. For serious and true MTB profiles, I recommend some of [**@zossebart MTB profiles**](https://github.com/zossebart/brouter-mtb), as I do not personally perform "MTBing". 
+ * Trekking MTB profiles are rather for making trekking routes more MTB-like. They can be used for MTB, especially if you want to play with tuning between Trekking and MTB purpose. But for serious and true MTB, the profiles like [**@zossebart MTB profiles**](https://github.com/zossebart/brouter-mtb) may be better.
 
 * The idea behind Trekking MTB profiles is involving **[[MTB_factor|MTB_factor-and-smallpaved_factor]]**, that causes progressive promotion of "bad" ways worse than small paved ways and penalization of mainroads. It also causes progressive cancelling eventual way [roughness](glossary#r) ( combined Smoothness/MTB-scale penalty ) and [Elevationcost](glossary#e), ( fully at MTB_factor = +3.0 ).
 
