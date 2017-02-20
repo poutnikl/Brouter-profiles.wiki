@@ -5,6 +5,8 @@
 
 * If the profile of the interest is not present above, try to download the complete profile archive from the respective template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile), with the same procedure as above.
 
+* If the listed/generated profiles do not suit your needs, and/or if you want to experiment, try to flip profiles flags and tweak the profile numerical parameters, namely MTB_factor and smallpaved_factor, according the wiki info and your needs/interests.
+
 * If you want profiles based on the latest versions of the profile templates, and if you use Windows, you can Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat) via the same procedure I generate the profiles: 
 
      * Check its prerequisities inside the batch code, i.e. presence and provided location of
@@ -16,9 +18,6 @@
           * `main`  if you want to get major foot/bike/car profiles
           * `all`   if you want to get all   foot/bike/car profiles
           * any combination of `car bike foot`  to get all profiles just for some transportation modes.
-
-* If the listed/generated profiles do not suit your needs, try to flip profiles flags and tweak the profile numerical parameters, namely MTB_factor and smallpaved_factor, according the wiki and profile internal info.
-
 
 
 
