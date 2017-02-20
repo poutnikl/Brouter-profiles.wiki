@@ -1,5 +1,5 @@
 * **Recommended for most users** is to get one of selected profiles:
-   *  Download the respective archive `BR-xxxx-ProfilesMain` from [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles). Only the most used profiles are stored there.
+   *  Download the respective archive `BR-xxxx-ProfilesMain-yyyyyy` from [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles). Only the most used profiles are stored there.
    * Review the present Legend file and wiki information. 
    * Unpack and transfer the chosen profile(s) to `profiles2` sub-folder of `Brouter` data folder ( Its placement is device specific ). 
 
