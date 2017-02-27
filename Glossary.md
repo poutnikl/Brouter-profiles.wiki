@@ -325,7 +325,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **Waypoint** is a general term for any point of a track or a route. Points of routes are called [routepoints](#r), of a track - [trackpoints](#t).
 
-* **Wrong mapping to fix routing, wrong routing to fix mapping** - this should be avoided. OSM Mapping should reflect the physical state of [OSM ways](#o). Routing should be based what is in the map, not what is in the terrain. If there is map versus reality disagreement, it is the map that should be fixed, not the routing. Currently, the BRouter RD5 files are usually updates every 7-10 days. Until the update, use via-points or perhaps even better - specifically for BRouter - use [nogo points](#n).
+* **Wrong mapping to fix routing, wrong routing to fix mapping** - this should be avoided. OSM Mapping should reflect the physical a/o logical verifyable state of [OSM ways](#o). There is needed somewhat weakened approach to subjective paramaters like [Smoothness[(#s), [MTB scale](#m), [SAC scale](#s), Trail visibility or others. Routing should be based on what is in the OSM based map, not what is in the terrain. If there is map versus reality disagreement, it is the map that should be fixed, not the routing. Currently, the BRouter RD5 files are usually updates every 7-10 days. Until the update, use via-points or perhaps even better - specifically for BRouter - use [nogo points](#n).
 
 [**TOP**](#top) 
 ***
