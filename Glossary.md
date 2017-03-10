@@ -24,6 +24,21 @@ The BRouter is natively elevation aware, able to give penalties to slopes. It ca
 [**TOP**](#top) 
 ***
 ### C 
+
+* **Coordinate format - Nominatim** : [reported valid formats](https://github.com/openstreetmap/Nominatim/blob/1542a006cbb315812316e6788ad68f7f3010e557/lib/lib.php#L607-L683) for coordinate search on [Brouter-web](#b).
+Note the ASCII code way for ° is ALT 0176.
+
+Format description|format for search|full format
+----|----|----
+degrees decimal minutes|N 40 26.767, W 79 58.933|N 40°26.767′, W 79°58.933′
+degrees decimal minutes|40 26.767 N, 79 58.933 W|40° 26.767′ N 79° 58.933′ W
+degrees decimal seconds|N 40 26 46 W 79 58 56|N 40° 26′ 46″, W 79° 58′ 56″
+degrees decimal seconds|40 26 46 N 79 58 56 W|40° 26′ 46″ N, 79° 58′ 56″ W  
+degrees decimal|N 40.446° W 79.982°
+degrees decimal|40.446° N 79.982° W
+degrees decimal|12.34, 56.78|[12.456,-78.90]
+  
+
 * **Costfactor(CF)**  is the BRouter feature defining the [way](#w) priority or preference to be chosen. It has a numeric value and for an ideal way CF=1.0 . Ways with lower priority have a higher CF and are taken as if they were longer than they are. 
     * CF is proportionality constant for EL = CF . L,
        * where L is the physical length of the way segment.
