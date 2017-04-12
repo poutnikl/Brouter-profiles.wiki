@@ -53,14 +53,14 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
 * **Cycleroutes** are publicly recommended bicycle routes, marked in tourist maps and by physical [way](#w) signs. In [OSM](#o) context, they come in 4 classes. The former two are in context of my profile considered as [local cycleroutes](#l) ones( by default ), the latter two as [long distance cycleroutes](#l).
    * Local cycleroute network ( LCN ),    Regional cycleroute network ( RCN )
    * National cycleroute network ( NCN ), International cycleroute network ( ICN )
-   * See also [Cycleroute-preference on Wiki](../../../Trekking-Poutnik/wiki/Cycleroute-preference)
+   * See also [Cycleroute-preference on Wiki](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference)
 
 * **cycleroute_pref** is numeric parameter managing level of cycleroute preferences in Poutnik's profiles. 
    * Its default value 0.2 in Trekking-Dry means just the mild preference. 
    * The value 0.0 is  used for -ICR profiles ( ignore cycleroutes ).
    * The value 0.6 is used for -FCR profiles ( follow cycleroutes ).
    * the effect is non-linear, see [[Marked-routes]]
-   * See also [Cycleroute-preference on Wiki](../../../Trekking-Poutnik/wiki/Cycleroute-preference)
+   * See also [Cycleroute-preference on Wiki](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference)
 
 [**TOP**](#top) 
 ***
