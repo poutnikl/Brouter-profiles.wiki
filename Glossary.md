@@ -73,7 +73,7 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
 
 * **Downhillcutoff** as the BRouter feature is the percent threshold, under which the ways are considered flat, i.e. not downhill. Typical value is 1.5. Note that all [ways](#w) with the slope within range Downhillcutoff-Uphillcutoff are considered as flat terrain roads.
 
-* **Downhillcutoffvalue / Downhillcostvalue ** are custom variables specific for my bicycle profiles. The integer value of the profile variable **hills* determines
+* **Downhillcutoffvalue / Downhillcostvalue** are custom variables specific for my bicycle profiles. The integer value of the profile variable **[Hills](#h)** determines
 which set of  Up/Downhillcutoffvalue / Up/Downhillcostvalue are used. Their meaning is the same as of the Brouter counterparts  Up/Downhillcutoff / Up/Downhillcost.
 The difference is, they are not used by Brouter directly, being an intermediate values for final calculation of Up/Downhillcutoff/cost. As these values are not fixed, but depend on other parameters like MTB_factor. 
 
