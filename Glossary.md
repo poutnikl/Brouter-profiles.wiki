@@ -132,7 +132,7 @@ assign hills N|meaning
 0|Standard Trekking profile default with downhillcutoff/cost 1.5/60, uphillcutoff/cost 1.5/0. 
 1|Trekking-dry profile default. It additionally penalizes steeper uphills over 3%  with uphillcutoff/cost 3.0/70
 2|Avoids hills, inspired by recumbent/velomobile profiles. Uses low up/downhillcutoff (1.0/0.5) and high costs (80). Useful for long distance heavy loaded trekking.
-3|Experimental to get the fastest route. Not intended for regular use.
+3|Experimental to get the fastest route. Not finished, considers just elevations, but not surfaces in context of speed impact. Not intended for regular use.
 4|Experimental valley mode on a user demand. It prefers flat roads along valleys as long as possible, even at expense of steep climb at escapes from valleys. It combines non standard usage of both elevation cost and up/down hillcostfactors. Not intended for regular use.
 
 [**TOP**](#top) 
