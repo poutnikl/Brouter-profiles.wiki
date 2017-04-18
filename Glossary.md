@@ -92,9 +92,9 @@ with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * ele
        * For slope 2.0%, there will remain 0.5%.  That saturates the elevationbufferreduce 0.5% by 100%. That gives Way cost to be calculated fully from Up/downhillcostfactor. Additionally, 0.5% gives 5 m per 1km, converted to 5*60 = 300m of Elevationcost. Up to slope 2.0% the buffer value stays at 5m = elevationpenaltybuffer.
        * For slope 2.5%, there will remain 1.0% after cutoff subtract, and 0.5% after the buffer reduce subtract. The remaining 0.5% accumulates in the buffer by rate 5 m/km.  When the buffer is full (elevationmaxbuffer), the elevation transforms to elevationcost by full rate of 1.0%, i.e. 10 m/km, giving elevationcost 10*60=600 m/km.
 
-* **Elevationcost** is an additional length added to the way **Equivalent length**, calculated from the elevation slope. Typical value is extra 600 m for 10 m of elevation, but depends on used parameters. It is calculated as:
+* **Elevationcost** is an additional cost added to the way way cost, equal to calculated **Equivalent length** (with cost, calculated from the elevation slope. Typical value is extra 600 m for 10 m of elevation, but depends on used parameters. It is calculated as:
     * ElevationCost = WayPhysicalLength \* up(down)hillcost \*  AverageslopeAfterCutoffSubtract/100
-    * AverageslopeAfterCutoffSubtract = max(0,elevation_difference/WayPhysicalLength\*100 - up(down)hillcutoff)
+    * AverageslopeAfterCutoffSubtract = max(0,abs(elevation_difference)/WayPhysicalLength\*100 - up(down)hillcutoff)
 
 * **Equivalent length** of a OSM [way](#w) segment is the length of the ideal way with optimal [costfactor](#c)=1.0, zero [initialcost](#i), zero [turncost](#t) and zero **elevationcost**, that would be for the routing algorithm equally good to take.
 It is calculated as EL = CF . L + IC + total TC + EC,   where
