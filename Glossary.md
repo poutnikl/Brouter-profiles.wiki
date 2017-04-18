@@ -65,7 +65,7 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
 [**TOP**](#top) 
 ***
 ### D
-* **Downhillcost** as the BRouter feature is the proportionality constant, expressing the decreased elevation as equivalent penalty length. The **downhillcutoff** is subtracted from the **way** slope before calculation.
+* **Downhillcost** is the BRouter feature, expressing the penalty for elevation change in form of an additional length-like term in total cost calculation. I call it elevation **[equivalent length](#e)**. The **downhillcutoff** is subtracted from the **way** slope before calculation.
     * Typical value is 60. i.e. 100 m elevation difference is taken as 6 km of equivalent length.
     * Be aware that elevation management parameters are in my bicycle/Hiking profiles calculated, so manual modification may have undesired side effects.
 
