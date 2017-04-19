@@ -1,7 +1,15 @@
 ### TOP 
 [**-A-**](#a) [**-B-**](#b) [**-C-**](#c) [**-D-**](#d) [**-E-**](#e) [**-F-**](#f) [**-G-**](#g) [**-H-**](#h) [**-I-**](#i) [**-J-**](#j) [**-K-**](#k) [**-L-**](#l) [**-M-**](#m) [**-N-**](#n) [**-O-**](#o) [**-P-**](#p) [**-Q-**](#q) [**-R-**](#r) [**-S-**](#s) [**-T-**](#t) [**-U-**](#u) [**-V-**](#v) [**-W-**](#w) [**-X-**](#x) [**-Y-**](#y) [**-Z-**](#z)
 ### A 
-* [**A\* / A-star algorithm**](https://en.wikipedia.org/wiki/A*_search_algorithm) is an algorithm widely used for route computation. It scores point in the road network topology by sum of partial route length and and air distance to destination. Note that the length is taken in BRouter context as [Equivalent length](#e). Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient as the air distance multiplier. 
+* [**A\* / A-star algorithm**](https://en.wikipedia.org/wiki/A*_search_algorithm) is an algorithm widely used for route computation.  It estimates the total route cost using known partial cost of the already computed partil route.
+    * EstimatedTotalRouteCost = PartialRouteCost + HeuristicCoefficient * RemainingAirDistance. 
+    * HeuristicCoefficient is equal to 1 for original A*, guaranteeing provide optimal routes if cost/_length >= 1.
+    * With increasing "spread" = (Average(Cost/airdistance) - 1 ), the performance of the A\* decreases. As it underestimates the remaining cost of route variants. This is affected by route_length/airdistance ration, [Costfactor](#c))\>0 and [ElevationCost](#e).
+    * E.g. let suppose the average totalcost/airdistance ratio = 2.0 ( easy to achieve ), Start-destination air distance 400 km. Then at the worst circumstances ( straight flat road with CF=1.0), the route calculation can go up to 200 km in the opposite directions before it is concluded this is not the optimal route. Formally correct, otherwise insane.
+    * Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient Pass1coefficient > 1. It speeds up the first pass, but increases probability the optimal routes is missed.
+    * For use of 1pass only routing, my experience says Pass1Coefficient = SafetyCoef * (cost/distance) , with SafetyCoef 0.5-0.7 is still good.
+    * My approach is, **"optimal routing"** and **"routing providing the optimal route"** are 2 different things. As the former takes into considerations other factors too, like calculation time ( 30 minute calculation or triggering timeout is not optimal routing ) and required resouces ( Calculation causing crashes/hangs/runtime errors is not optimal routing either ).
+
 
 [**TOP**](#top) 
 ***
