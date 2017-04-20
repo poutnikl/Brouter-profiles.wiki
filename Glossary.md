@@ -338,13 +338,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 ***
 ### U
 
-* **Uphillcost** - see [Downhillcost](#d)
-
-* **Uphillcostfactor** - see [Downhillcostfactor](#d).
-
-* **Uphillcutoff** - see [Downhillcutoff](#d).
-
-* **Uphillcutoffvalue / Uphillcostvalue ** - See [Downhillcutoffvalue / Downhillcostvalue](#d)
+* **Uphill(cost|cutoff), Uphillcostfactor, Uphill(cost|cutoff)value** - see [Downhill variants](#d)
 
 [**TOP**](#top) 
 ***
