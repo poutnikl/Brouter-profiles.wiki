@@ -73,7 +73,7 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
    * the effect is non-linear, see [[Marked-routes]]
    * See also [Cycleroute-preference](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference) for incoming chnages in development version of Trekking-Poutnik template.
    ![Brouter cycleroute preference](https://raw.githubusercontent.com/poutnikl/Brouter-Glossary/master/img/BrouterCRP.png)
-
+   ![Brouter cycleroute preference](img/BrouterCRP.png)
 
 [**TOP**](#top) 
 ***
