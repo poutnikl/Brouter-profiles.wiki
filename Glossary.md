@@ -1,9 +1,11 @@
 ### TOP 
 [**-A-**](#a) [**-B-**](#b) [**-C-**](#c) [**-D-**](#d) [**-E-**](#e) [**-F-**](#f) [**-G-**](#g) [**-H-**](#h) [**-I-**](#i) [**-J-**](#j) [**-K-**](#k) [**-L-**](#l) [**-M-**](#m) [**-N-**](#n) [**-O-**](#o) [**-P-**](#p) [**-Q-**](#q) [**-R-**](#r) [**-S-**](#s) [**-T-**](#t) [**-U-**](#u) [**-V-**](#v) [**-W-**](#w) [**-X-**](#x) [**-Y-**](#y) [**-Z-**](#z)
 ### A 
-* [**A\* / A-star algorithm**](https://en.wikipedia.org/wiki/A*_search_algorithm) is an algorithm widely used for route computation.  It estimates the total route cost using known partial cost of the already computed partil route.
+* [**A\* / A-star algorithm**](https://en.wikipedia.org/wiki/A*_search_algorithm) is an algorithm widely used for route computation.  
+    * It estimates the total route length using known length of the computed partial route and remaining air-distance to destination.  
     * EstimatedTotalRouteCost = PartialRouteCost + HeuristicCoefficient * RemainingAirDistance. 
-    * HeuristicCoefficient is equal to 1 for original A*, guaranteeing provide optimal routes if cost/_length >= 1.
+    * HeuristicCoefficient is equal to 1 for original A*, guaranteeing to compute the shortest route if cost/_length >= 1.
+    * In routing implementations, real way length is substituted by the [\"Equivalent length\"](#e) to express prioritization of ways. Longer the Equivalent length, less likely to be chosen.
     * With increasing "spread" = (Average(Cost/airdistance) - 1 ), the performance of the A\* decreases. As it underestimates the remaining cost of route variants. This is affected by route_length/airdistance ration, [Costfactor](#c))\>0 and [ElevationCost](#e).
     * E.g. let suppose the average totalcost/airdistance ratio = 2.0 ( easy to achieve ), Start-destination air distance 400 km. Then at the worst circumstances ( straight flat road with CF=1.0), the route calculation can go up to 200 km in the opposite directions before it is concluded this is not the optimal route. Formally correct, otherwise insane.
     * Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient Pass1coefficient > 1. It speeds up the first pass, but increases probability the optimal routes is missed.
@@ -72,6 +74,7 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
    * See also [Cycleroute-preference](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference) for incoming chnages in development version of Trekking-Poutnik template.
    ![Brouter cycleroute preference](https://raw.githubusercontent.com/poutnikl/Brouter-Glossary/master/img/BrouterCRP.png)
 
+
 [**TOP**](#top) 
 ***
 ### D
@@ -107,7 +110,7 @@ with elevation taken = MIN (Buffer - elevationpenaltybuffer, WayLength[km] * ele
        * For slope 2.0%, there will remain 0.5%.  That saturates the elevationbufferreduce 0.5% by 100%. That gives Way cost to be calculated fully from Up/downhillcostfactor. Additionally, 0.5% gives 5 m per 1km, converted to 5*60 = 300m of Elevationcost. Up to slope 2.0% the buffer value stays at 5m = elevationpenaltybuffer.
        * For slope 2.5%, there will remain 1.0% after cutoff subtract, and 0.5% after the buffer reduce subtract. The remaining 0.5% accumulates in the buffer by rate 5 m/km.  When the buffer is full (elevationmaxbuffer), the elevation transforms to elevationcost by full rate of 1.0%, i.e. 10 m/km, giving elevationcost 10*60=600 m/km.
 
-* **Elevationcost** is an additional cost added to the way way cost, equal to calculated **Equivalent length** (with cost, calculated from the elevation slope. Typical value is extra 600 m for 10 m of elevation, but depends on used parameters. It is calculated as:
+* **Elevationcost** is an additional cost added to the way cost, making a term of the way **Equivalent length** . It is proportionality constant, converting elevation difference to extra distance. Typical value 60 makes an extra distance 600 m for 10 m of elevation change, it it depends also on other factors. It is calculated as:
     * ElevationCost = WayPhysicalLength \* up(down)hillcost \*  AverageslopeAfterCutoffSubtract/100
     * AverageslopeAfterCutoffSubtract = max(0,abs(elevation_difference)/WayPhysicalLength\*100 - up(down)hillcutoff)
 
@@ -143,7 +146,7 @@ assign hills N|meaning
 1|Trekking-dry profile default. It additionally penalizes steeper uphills over 3%  with uphillcutoff/cost 3.0/70
 2|Avoids hills, inspired by recumbent/velomobile profiles. Uses low up/downhillcutoff (1.0/0.5) and high costs (80). Useful for long distance heavy loaded trekking.
 3|Experimental to get the fastest route. Not finished, considers just elevations, but not surfaces in context of speed impact. Not intended for regular use.
-4|Experimental valley mode on a user demand. It prefers flat roads along valleys as long as possible, even at expense of steep climb at escapes from valleys. It combines non standard usage of both elevation cost and up/down hillcostfactors. Not intended for regular use.
+4|Experimental valley mode on a user demand. It prefers flat roads along valleys as long as possible, even at expense of steep climb at escapes from valleys. It combines non standard usage of both elevation cost and up/down hillcostfactors. E.g.: 40 km of flat road and 5 km of 10% climbing is preferred to 20 km of flats and 25 km of 2% climbing. Not intended for regular use.
 
 [**TOP**](#top) 
 ***
@@ -326,12 +329,12 @@ The routing / or just route generation can be done by one of the 3 ways:
     * the turncost penalty is calculated as Turncost(angle) =Turncost * ( 1- cos(angle)), so it goes from 0 for angle=0deg to 2*turncost for angle=180deg.  
     * The turncost for the whole way is the sum of turncosts of its curves. 
     * Note that Turncost(90) =Turncost is valid only for really rectangular scenario, like rectangular crossroads. Gradually bending curves are usually mapped in **OSM** as a sequence of several broken roads segments. BRouter evaluates such a gradual 90 degree curve as a sequence of e.g. 4 curves per 22.5 degrees.
-    * Interesting effect has **negative** Turncost value. It decreases the cost of a winding way, compared to the straight but otherwise the same quality way. It may be interesting for motorbikes or bikers, preferring to avoid boring straight ways. Be aware it may have very funny result in city routing cases, especially if too strong. It was recently realized negative turncosts may cause at very winding a/o short way segments the **error: re-tracking a track**, probably due violation of minimal way cost. If it occurs, either disable negative values by "assign turncost max 0 <turncost expression)>", either try to used less agressive values.
+    * Interesting effect has **negative** Turncost value. It decreases the cost of a winding way, compared to the straight but otherwise the same quality way. It may be interesting for motorbikes or bikers, preferring to avoid boring straight ways. Be aware it may have very funny result in city routing cases, especially if too strong. __It was recently realized negative turncosts may cause at very winding a/o short way segments the **error: re-tracking a track**, probably due violation of minimal way cost. If it occurs, either disable negative values by "assign turncost max 0 <turncost expression)>", either try to used less agressive values. See raised [Brouter issue 77](https://github.com/abrensch/brouter/issues/77) __
 
-* **turnInstructionMode** is the BRouter parameter affecting generation of navigation screen/voice instructions.
+* **turnInstructionMode** is the BRouter parameter affecting generation of navigation screen/voice instructions.  
 `assign   turnInstructionMode  = 1  # 0=none, 1=auto-choose, 2=locus-style, 3=osmand-style`   
     * 0 generates no instructions(hints)
-    * 1 generates instructions ONLY with Android application, with the format of application with last updated favourites. It generates NO hints with BRouter-web
+    * 1 generates instructions ONLY with Android application, with the format of application with last updated favourites. It generates NO hints with BRouter-web. If you use only LocusMap or only OSMAnd, you can with advantage use exclusively the explicit application mode 2 or 3, as Brouter-web will be aware of your application.
     * 2 generates explicitly hints for LocusMap application in both Brouter and BRouter-web
     * 3 generates explicitly hints for OSMAnd   application in both Brouter and BRouter-web
 
@@ -339,7 +342,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 ***
 ### U
 
-* **Uphill(cost|cutoff), Uphillcostfactor, Uphill(cost|cutoff)value** - see [Downhill variants](#d)
+* **Uphill(cost|cutoff), Uphillcostfactor, Uphill(cost|cutoff)value** - see respective [Downhill variants](#d)
 
 [**TOP**](#top) 
 ***
@@ -353,7 +356,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **Waypoint** is a general term for any point of a track or a route. Points of routes are called [routepoints](#r), of a track - [trackpoints](#t).
 
-* **Wrong mapping to fix routing, wrong routing to fix mapping** - this should be avoided. OSM Mapping should reflect the physical a/o logical verifyable state of [OSM ways](#o). There is needed somewhat weakened approach to subjective paramaters like [Smoothness[(#s), [MTB scale](#m), [SAC scale](#s), Trail visibility or others. Routing should be based on what is in the OSM based map, not what is in the terrain. If there is map versus reality disagreement, it is the map that should be fixed, not the routing. Currently, the BRouter RD5 files are usually updates every 7-10 days. Until the update, use via-points or perhaps even better - specifically for BRouter - use [nogo points](#n).
+* **Wrong mapping to fix routing, wrong routing to fix mapping** - this should be avoided. OSM Mapping should reflect the physical a/o logical verifyable state of [OSM ways](#o). There is needed somewhat weakened approach to subjective paramaters like [Smoothness](#s), [MTB scale](#m), [SAC scale](#s), Trail visibility or others. Routing should be based on what is in the OSM based map, not what is in the terrain. If there is map versus reality disagreement, it is the map that should be fixed, not the routing. Currently, the BRouter RD5 files are usually updates every 7-10 days. Until the update, use via-points or perhaps even better - specifically for BRouter - use [nogo points](#n).
 
 [**TOP**](#top) 
 ***
