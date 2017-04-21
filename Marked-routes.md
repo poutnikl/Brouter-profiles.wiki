@@ -9,7 +9,8 @@
 `assign   cycleroutes_pref       0.2 # costfactor penalty for not being cycleroute`  
 `assign   routelevel             2   # default =2, 1-icn only, 2 +ncn, 3 +rcn, 4 all`
 
-* **NEW** - there is a completely reworked [implementation in the incoming new Trekking-Poutnik version](https://github.com/poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference)
+* **NEW** - there is a completely reworked  
+[implementation in the incoming new Trekking-Poutnik version](https://github.com/poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference)
 
 * Costfactor for non cycleroutes is then calculated as  
 ` Costfactor * ( 1 + cycleroute_pref ) - cycleroute_pref * ( 1- cycleroute_pref )  `
