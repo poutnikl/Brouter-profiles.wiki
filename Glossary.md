@@ -71,10 +71,9 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
    * The value 0.0 is  used for -ICR profiles ( ignore cycleroutes ).
    * The value 0.6 is used for -FCR profiles ( follow cycleroutes ).
    * the effect is non-linear, see [[Marked-routes]]
-   * **NEW in inocming versions** 
-   * See also [Cycleroute-preference](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference) for incoming chnages in development version of Trekking-Poutnik template.
-   
-   ![Brouter cycleroute preference](img/BrouterCRP.png)
+   * **NEW in incoming Trekking-Poutnik version** 
+       * See also [Cycleroute-preference](https://github.com/Poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference) for incoming chnages in development version of Trekking-Poutnik template.
+       * ![Brouter cycleroute preference](img/BrouterCRP.png)
 
 
 [**TOP**](#top) 
