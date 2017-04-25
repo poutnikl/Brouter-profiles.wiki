@@ -6,8 +6,7 @@ You want a [general bicycle trekking OR MTB](#1) profile or [different profile](
 
 ### 2
 
-* Download Trekking-Dry profile
-* Download Zossebart MTB profile
+You want [Trekking](Download Trekking-Dry profile) or [MTB](Download Zossebart MTB profile) profile
 
 ### 3
 
