@@ -1,12 +1,15 @@
-# The key to determine the optimal bicycle profile
-( an a progress )
+( In a progress, to be continued.... )
 
-### a
+### 1
 
-Do you want a general, all purpose bicycle trekkign profile ? 
-[yes](#b)  [no](#c)
+You want a [general bicycle trekking OR MTB](#1) profile or [different profile](#2) ?
 
-### b
+### 2
 
-### c
+* Download Trekking-Dry profile
+* Download Zossebart MTB profile
 
+### 3
+
+Do you want a general, all purpose bicycle trekking profile ?  [yes](#b)
+Do you want a different bicycle profile ?                      [no](#c)
