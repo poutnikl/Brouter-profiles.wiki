@@ -1,4 +1,4 @@
-( In a progress, to be continued.... )
+( In a progress, not yet functional, to be continued.... )
 
 ### 1
 
