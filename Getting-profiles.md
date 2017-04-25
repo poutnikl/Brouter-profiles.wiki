@@ -1,9 +1,7 @@
 * **Recommended for most users** is to get one of selected profiles:
-   *  Download the respective archive `BR-xxxx-ProfilesMain-yyyyyy` from [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles). Only the most used profiles are stored there.
-   * Review the present Legend file and wiki information. 
+   *  Download the latest archive from [Brouter profiles releases](https://github.com/poutnikl/Brouter-profiles/releases). 
+   * Review the present Legend files and related wiki information. 
    * Unpack and transfer the chosen profile(s) to `profiles2` sub-folder of `Brouter` data folder ( Its placement is device specific ). 
-
-* If the profile of the interest is not present above, try to download the complete profile archive from the respective template repositories [Trekking-Poutnik](https://github.com/poutnikl/Trekking-Poutnik) / [Hiking-Poutnik](https://github.com/poutnikl/Hiking-Poutnik) / [Car-Profile](https://github.com/poutnikl/Car-Profile), with the same procedure as above.
 
 * If the listed/generated profiles do not suit your needs, and/or if you want to experiment, try to flip profiles flags and tweak the profile numerical parameters, namely MTB_factor and smallpaved_factor, according the wiki info and your needs/interests.
 
