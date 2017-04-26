@@ -26,22 +26,22 @@
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### Tuned
+### tuned
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### Special
+### special
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### Cooked
+### cooked
 
 * Download my Trekking-Poutnik profile template:
    * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](experimental)
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### Activities
+### activities
 
 Purpose|Profile|Comments
 ---|---|---
