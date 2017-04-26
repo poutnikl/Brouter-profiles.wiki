@@ -2,14 +2,14 @@
 
 ### Top
 
-* [General purpose bicycle profiles](#Allpurpose)  for either road, trekking or MTB bike
-* [Tuned/biased bicycle profiles](#Tuned)
-* [Special purpose bicycle profiles](#Special)
-* [Cooking of own profile by guided template modifications](#Cooked)
-* [Listing-Of-Profiles-For-Supposed-Activity](#Activities)
+* [General purpose bicycle profiles](#allpurpose)  for either road, trekking or MTB bike
+* [Tuned/biased bicycle profiles](#tuned)
+* [Special purpose bicycle profiles](#special)
+* [Cooking of own profile by guided template modifications](#cooked)
+* [Listing-Of-Profiles-For-Supposed-Activity](#activities)
 
 ***
-### Allpurpose
+### allpurpose
 
 *  Road bikes  
    * [Fastbike][BRFB] [Fastbike low traffic][BRFBLT] 
@@ -54,6 +54,7 @@ MTB rides|MTB profile, or [@zossebart MTB profiles][2]
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
+
 [BRALLPR]: http://brouter.de/brouter/profiles2/
 [BRFB]: http://brouter.de/brouter/profiles2/fastbike.brf
 [BRFBLT]: http://brouter.de/brouter/profiles2/fastbike-lowtraffic.brf
@@ -66,3 +67,5 @@ Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [VLMB]: http://brouter.de/brouter/profiles2/vm-forum-velomobil-schnell.brf
 [ZOSS]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
 [ZOSSHRD]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
+
+
