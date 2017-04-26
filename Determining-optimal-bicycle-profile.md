@@ -2,14 +2,14 @@
 
 ### Top
 
-* [General purpose bicycle profiles](#allpurpose)  for either road, trekking or MTB bike
-* [Tuned/biased bicycle profiles](#tuned)
-* [Special purpose bicycle profiles](#special)
-* [Cooking of own profile by guided template modifications](#cooked)
-* [Listing-Of-Profiles-For-Supposed-Activity](#activities)
+* [General purpose bicycle profiles](#Allpurpose)  for either road, trekking or MTB bike
+* [Tuned/biased bicycle profiles](#Tuned)
+* [Special purpose bicycle profiles](#Special)
+* [Cooking of own profile by guided template modifications](#Cooked)
+* [Listing-Of-Profiles-For-Supposed-Activity](#Activities)
 
 ***
-### allpurpose
+### Allpurpose
 
 *  Road bikes  
    * [Fastbike][BRFB] [Fastbike low traffic][BRFBLT] 
@@ -24,24 +24,182 @@
 *  Special bikes ( 3rd parties)
    * [Recumbent/Liegerad][LGRD],  [Velomobil][VLMB], Tandem bike - (to be provided by the 3rd party) 
 
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
-***
-### tuned
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### special
+### Tuned
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### cooked
+### Special
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+
+Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+***
+### Cooked
 
 * Download my Trekking-Poutnik profile template:
-   * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](experimental)
+   * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](e* xperimental)
 
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+   
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
-### activities
+### Activities
 
 Purpose|Profile|Comments
 ---|---|---
@@ -52,6 +210,46 @@ Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
 MTB rides|MTB profile, or [@zossebart MTB profiles][2]
 
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x
+* x   
+
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
 
@@ -60,12 +258,12 @@ Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [BRFBLT]: http://brouter.de/brouter/profiles2/fastbike-lowtraffic.brf
 [BRTR]: http://brouter.de/brouter/profiles2/trekking.brf
 [BRTRICR]: http://brouter.de/brouter/profiles2/trekking-ignore-cr.brf
-[TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
-[TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
-[TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
 [LGRD]: http://brouter.de/brouter/profiles2/vm-forum-liegerad-schnell.brf
 [VLMB]: http://brouter.de/brouter/profiles2/vm-forum-velomobil-schnell.brf
 [ZOSS]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
 [ZOSSHRD]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
 
+[TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
+[TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
+[TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
 
