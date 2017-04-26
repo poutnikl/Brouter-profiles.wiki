@@ -2,11 +2,11 @@
 
 ### Top
 
-* [General purpose bicycle profiles](#Allpurpose)  for either road, trekking or MTB bike
-* [Tuned/biased bicycle profiles](#Tuned)
-* [Special purpose bicycle profiles](#Special)
-* [Cooking of own profile by guided template modifications](#Cooked)
-* [Listing-Of-Profiles-For-Supposed-Activity](#Activities)
+* [General purpose bicycle profiles](#allpurpose)  for either road, trekking or MTB bike
+* [Tuned/biased bicycle profiles](#tuned)
+* [Special purpose bicycle profiles](#special)
+* [Cooking of own profile by guided template modifications](#cooked)
+* [Listing-Of-Profiles-For-Supposed-Activity](#activities)
 
 ***
 ### Allpurpose
@@ -24,180 +24,23 @@
 *  Special bikes ( 3rd parties)
    * [Recumbent/Liegerad][LGRD],  [Velomobil][VLMB], Tandem bike - (to be provided by the 3rd party) 
 
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
 ### Tuned
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
 
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
 ### Special
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
 
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
 ### Cooked
 
 * Download my Trekking-Poutnik profile template:
    * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](e* xperimental)
 
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
    
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
 ### Activities
 
@@ -209,46 +52,6 @@ Non biased Trekking|Trekking-Dry or Trekking /1
 Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
 MTB rides|MTB profile, or [@zossebart MTB profiles][2]
-
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x
-* x   
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
@@ -266,4 +69,3 @@ Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
 [TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
 [TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
-
