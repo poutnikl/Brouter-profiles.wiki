@@ -6,6 +6,7 @@
 * [Tuned/biased bicycle profiles...](#Tuned)
 * [Special purpose bicycle profiles...](#Special)
 * [Cooking of own profile by guided template modifications...](#Cooked)
+* [Listing of profiles for supposed activity](#Activities)
 
 ***
 #### Allpurpose
@@ -19,28 +20,32 @@
    * [My standard Trekking profile of neutral bias -Trekking-Dry][TRD] -
 *  MTB
    * [Zossebart's profiles...](https://github.com/zossebart/brouter-mtb) - github repository
-      * [normal][[ZOSS], [hard][ZOSSHRD]
+      * [normal][ZOSS], [hard][ZOSSHRD]
 *  Special bikes 
    * [Liegerad][LGRD],  [Velomobil][VLMB], Tandem bike - (will be provided by the 3rd party) 
 
+Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
 #### Tuned
 
-Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked)
-
+Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
 #### Special
 
-Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked)
+Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
 #### Cooked
 
 * Download my Trekking-Poutnik profile template:
    * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](experimental)
 
-Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked)
-
+Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
+#### Activities
+
+Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
+***
+
 [TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
 [TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
 [TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
