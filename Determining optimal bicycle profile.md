@@ -11,12 +11,12 @@
 #### Allpurpose
 
 *  Road bikes  
-   * [Fastbike](#fb))
-   * [Fastbike low traffic](#fblt)) 
+   * [Fastbike](#fb)) [Fastbike low traffic](#fblt) 
 *  Trekking bikes
-   * [Trekking][BRTR]] - Standard Brouter trekking profile
-   * [Trekking-ignore-ci](http://brouter.de/brouter/profiles2/trekking-ignore-cr.brf)  - Standard Brouter trekking profile, ignoring cycleroute status
-   * [Trekking-Dry][TRD] - My standard Trekking profile of neutral bias.
+   * [Standard Brouter trekking profile][BRTR]]
+   * [The same, ignoring cycleroute status][BRTRICR]
+   * [See all standard Brouter profiles][BRALLPR]
+   * [My standard Trekking profile of neutral bias -Trekking-Dry][TRD] -
 *  MTB
    * [Zossebart's profiles...](https://github.com/zossebart/brouter-mtb) - github repository
       * [normal][[ZOSS], [hard][ZOSSHRD]
@@ -45,6 +45,8 @@ Go to [Allpurpose](Allpurpose#) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
 [TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
 [BRTR]: http://brouter.de/brouter/profiles2/trekking.brf
+[BRTRICR]: http://brouter.de/brouter/profiles2/trekking-ignore-cr.brf
+[BRALLPR]: http://brouter.de/brouter/profiles2/
 [ZOSS]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
 [ZOSSHRD]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
 [LGRD]: http://brouter.de/brouter/profiles2/vm-forum-liegerad-schnell.brf
