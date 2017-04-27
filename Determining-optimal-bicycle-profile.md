@@ -1,4 +1,4 @@
-( In a progress, not yet functional, to be continued.... )
+( In a progress, not finished yet... )
 
 ### Top
 
@@ -14,15 +14,15 @@
 *  Road bikes  
    * [Fastbike][BRFB] [Fastbike low traffic][BRFBLT] 
 *  Trekking bikes
-   * [Standard Brouter trekking profile][BRTR]]
-   * [The same, ignoring cycleroute status][BRTRICR]
-   * [See all standard Brouter profiles][BRALLPR]
-   * [My standard Trekking profile of neutral bias -Trekking-Dry][TRD] -
+   * Brouter [trekking.brf][BRTR] profile
+   * The same, ignoring cycleroute status - [Trekking-ignore-cr.brf][BRTRICR]
+   * All standard Brouter [profile list][BRALLPR]
+   * My standard Trekking profile with neutral bias [Trekking-Dry.brf][TRD] 
 *  MTB
-   * [Zossebart's profiles...](https://github.com/zossebart/brouter-mtb) - github repository
-      * [normal][ZOSS] and [hard][ZOSSHRD] MTB profile
-*  Special bikes ( 3rd parties)
-   * [Recumbent/Liegerad][LGRD],  [Velomobil][VLMB], Tandem bike - (to be provided by the 3rd party) 
+   * [Zossebart's profiles....][ZPR] ( Github repository )
+      * [normal][ZMTB] and [hard][ZMTBH] MTB profile
+*  Special bikes ( profiles by the 3rd parties)
+   * [Recumbent/Liegerad][LGRD],  [Velomobil][VLMB], Tandem bike - (to be provided) 
 
 Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
@@ -37,7 +37,7 @@ Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooke
 ### Cooked
 
 * Download my Trekking-Poutnik profile template:
-   * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD](e* xperimental)
+   * [Release version][TPL] ( recommended ) or [Development/Beta version][TPLD] (experimental)
 
    
 Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
@@ -46,12 +46,12 @@ Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooke
 
 Purpose|Profile|Comments
 ---|---|---
-Fast road bike|[FastBike] /1
-Fast trekking/travelling|Trekking-Fast 
-Non biased Trekking|Trekking-Dry or Trekking /1 
-Trekking with more unpaved roads|Trekking-MTB-Medium
-Trekking with lot ofunpaved roads/light MTB profile|MTB-light
-MTB rides|MTB profile, or [@zossebart MTB profiles][2]
+Fast road bike|[FastBike][BRFB]|Standard Brouter profile
+Fast trekking/travelling|[Trekking-Fast][TRF] 
+Non biased Trekking|[Trekking-Dry][TRD] or [Trekking][BRTR] /1| /1 Standard Brouter profile 
+Trekking with more unpaved roads|[Trekking-MTB-Medium][TRMTB]
+Trekking with lot ofunpaved roads/light MTB profile|[MTB-light][MTBL]
+MTB rides|[MTB][MTB] or [zossebart's MTB][ZMTB] or  [zossebart's MTB Hard][ZMTBH]
 
 Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
@@ -63,9 +63,16 @@ Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [BRTRICR]: http://brouter.de/brouter/profiles2/trekking-ignore-cr.brf
 [LGRD]: http://brouter.de/brouter/profiles2/vm-forum-liegerad-schnell.brf
 [VLMB]: http://brouter.de/brouter/profiles2/vm-forum-velomobil-schnell.brf
-[ZOSS]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
-[ZOSSHRD]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
+
+[ZPR]: https://github.com/zossebart/brouter-mtb
+[ZMTB]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
+[ZMTBH]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
 
 [TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
 [TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
-[TRD]: https://github.com/poutnikl/Brouter-profiles/raw/master/MainProfiles/Trekking-dry.brf
+
+[TRD]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-dry.brf
+[TRF]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-Fast.brf
+[TRMTB]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-MTB-medium.brf
+[MTBL]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/MTB-light.brf
+[MTB]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/MTB.brf
