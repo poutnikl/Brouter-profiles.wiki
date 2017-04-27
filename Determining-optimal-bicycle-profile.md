@@ -2,11 +2,11 @@
 
 ### Top
 
-* [General purpose bicycle profiles](#allpurpose)  for either road, trekking or MTB bike
-* [Tuned/biased bicycle profiles](#tuned)
-* [Special purpose bicycle profiles](#special)
-* [Cooking of own profile by guided template modifications](#cooked)
-* [Listing-Of-Profiles-For-Supposed-Activity](#activities)
+* General purpose bicycle profiles [Allpurpose](#allpurpose) 
+* Tuned/biased bicycle profiles [Tuned](#tuned)
+* Special purpose bicycle profiles [Special](#special)
+* Cooking of own profile by guided template modifications [Cooked](#cooked)
+* Listing-Of-Profiles-For-Supposed-Activity [Activities](#activities)
 
 ***
 ### Allpurpose
