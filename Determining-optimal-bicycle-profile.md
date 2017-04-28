@@ -16,17 +16,17 @@ Listing-Of-Profiles-For-Supposed-Activity|[Activities](#activities)
 Bike Class|Comment|Link
 ---|---|---
 Road bikes|BRouter profile for road bike| [Fastbike][BRFB]
-   | The variant of above, penalizing high traffic|[Fastbike low traffic][BRFBLT] 
+ -  | The variant of above, penalizing high traffic|[Fastbike low traffic][BRFBLT] 
 Trekking bikes|Brouter Trekking profile|[trekking.brf][BRTR] 
-   | The same, ignoring cycleroute status|[Trekking-ignore-cr.brf][BRTRICR]
-   | All standard Brouter|[profile list][BRALLPR]
-   | My standard Trekking profile with neutral bias|[Trekking-Dry.brf][TRDRY] 
+ -  | The same, ignoring cycleroute status|[Trekking-ignore-cr.brf][BRTRICR]
+ -  | All standard Brouter|[profile list][BRALLPR]
+ -  | My standard Trekking profile with neutral bias|[Trekking-Dry.brf][TRDRY] 
 MTB|Zossebart's profiles|[Github repository][ZPR]
-   | MTB profile Normal|[normal][ZMTB]
-   | MTB profile Hard  |[hard][ZMTBH]
+ -  | MTB profile Normal|[normal][ZMTB]
+ -  | MTB profile Hard  |[hard][ZMTBH]
 Special bikes| Recumbent bike (German comments) | [Recumbent][LGRD]
-   | Velomobile - focused on speed roads (German comments)| [Velomobil][VLMB]
-   | Tandem bike - addresses obstacles|to be provided
+ -  | Velomobile - focused on speed roads (German comments)| [Velomobil][VLMB]
+ -  | Tandem bike - addresses obstacles|to be provided
 
 Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
