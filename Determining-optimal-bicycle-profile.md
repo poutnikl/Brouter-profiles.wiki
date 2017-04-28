@@ -5,16 +5,16 @@
 Profile Grouping|Link
 ---|---
 General purpose bicycle profiles|[Allpurpose](#allpurpose) 
-Tuned/biased bicycle profiles|[Tuned](#tuned)
+Listing-Of-Profiles-For-Supposed-Activity|[Activities](#activities)
 Special purpose bicycle profiles|[Special](#special)
 Cooking of own profile by guided template modifications| [Cooked](#cooked)
-Listing-Of-Profiles-For-Supposed-Activity|[Activities](#activities)
 
 ***
+
 ### Allpurpose
 
 Bike Class|Comment|Link
----|---|---
+----|----|----
 Road bikes|BRouter profile for road bike| [Fastbike][BRFB]
  .  | The variant of above, penalizing high traffic|[Fastbike low traffic][BRFBLT] 
 Trekking bikes|Brouter Trekking profile|[trekking.brf][BRTR] 
@@ -28,16 +28,41 @@ Special bikes| Recumbent bike (German comments) | [Recumbent][LGRD]
  .  | Velomobile - focused on speed roads (German comments)| [Velomobil][VLMB]
  .  | Tandem bike - addresses obstacles|to be provided
 
-Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
-***
-### Tuned
+Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
 
-Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
 ***
+
+### Activities
+
+Purpose|Profile|Comments
+---|---|---
+Fast road bike|[FastBike][BRFB]|Standard Brouter profile
+Fast trekking/travelling|[Trekking-Fast][TRFST] 
+Non biased Trekking|[Trekking-Dry][TRDRY] or [Trekking][BRTR] /1| /1 Standard Brouter profile 
+Trekking with more unpaved roads|[Trekking-MTB-Medium][TRMTB]
+Trekking with stronger preference of small paved roads.|[Trekking-Smallroads][TRSMR]
+Trekking with lot of unpaved roads/light MTB profile|[MTB-light][MTBL]
+MTB rides|[My MTB][MTB] or zossebart's [MTB][ZMTB] or  [MTB Hard][ZMTBH]
+
+Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
+
+***
+
 ### Special
 
-Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
+These profiles are usually made on demand of a particular user, but may find wider usage. They may need deeper modification, so they may be one-time product, not being rebased on the later templates.
+
+Special purpose | Profile | Comment
+----|----|----
+Valley mode|[Trekking-valley][TRVAL]|Extra preference of flat roads of valleys, even if to be paid by steep valley escapes.
+No Flats|[Trekking-No-Flat][TRNOF]|Ways that Brouter considers as flat get extra penalty, effectively more preferring up/down ways.
+Mainly tracks|[Trekking-tracks][TRTRK]|Travel mainly on unpaved tracks, using MTB_factor 1.5, Smallpaved_factor -0.75, ignores bike friendly hints for main roads.
+Across the Paths|[Trekking-hilly-paths][TRHIP]|For up/down MTB riders, who do not like anything but paths. Expect crazy profile behaviour in urban areas.
+
+Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
+
 ***
+
 ### Cooked
 
 * Download my Trekking-Poutnik profile template
@@ -52,25 +77,9 @@ Purpose of the tweak|Action to be taken
 --------------------|------------------
 At wet conditions, penalize vulnerable surfaces|assign iswet 1  
 Prefer more flat routes|assign hills 2
-
-
-
    
-Go to [Allpurpose](#allpurpose) - [Tuned](#tuned) - [Special](#special) - [Cooked](#cooked) - [Activities](#activities)
-***
-### Activities
+Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
 
-Purpose|Profile|Comments
----|---|---
-Fast road bike|[FastBike][BRFB]|Standard Brouter profile
-Fast trekking/travelling|[Trekking-Fast][TRFST] 
-Non biased Trekking|[Trekking-Dry][TRDRY] or [Trekking][BRTR] /1| /1 Standard Brouter profile 
-Trekking with more unpaved roads|[Trekking-MTB-Medium][TRMTB]
-Trekking with stronger preference of small paved roads.|[Trekking-Smallroads][TRSMR]
-Trekking with lot of unpaved roads/light MTB profile|[MTB-light][MTBL]
-MTB rides|[My MTB][MTB] or zossebart's [MTB][ZMTB] or  [MTB Hard][ZMTBH]
-
-Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooked](#Cooked) - [Activities](#Activities)
 ***
 
 [BRALLPR]: http://brouter.de/brouter/profiles2/
@@ -94,4 +103,10 @@ Go to [Allpurpose](#Allpurpose) - [Tuned](#Tuned) - [Special](#Special) - [Cooke
 [MTBL]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/MTB-light.brf
 [MTB]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/MTB.brf
 [TRSMR]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-SmallRoads.brf
+
+[TRVAL]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-valley.brf
+[TRNOF]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-No-Flat.brf
+[TRTRK]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-tracks.brf
+[TRHIP]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-hilly-paths.brf
+
 
