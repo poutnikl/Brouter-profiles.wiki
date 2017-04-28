@@ -64,13 +64,13 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 ***
 
 ### Cooked
-
-* Download my Trekking-Poutnik profile template
-   * [Release version][TPL] - recommended or [Development/Beta version][TPLD] - experimental
-
-* According to the intended modification of profile behavior, perform the written action. 
-* If the action is like "assign hills 2", then
-   * Open the look at the above template for the "assign hills" ( beware of possible variable white spaces ). Replace then "assign hills value" with "assign hills 2"
+General instructions|Details
+----|----
+Download my Trekking-Poutnik profile template|[Release version][TPL] - recommended or [Development/Beta version][TPLD]
+Open it for editing in plain text editor|Like windows/Notepad or Notepad++, Linux/gedit, or Android/editor of your choice.
+Perform the described text editing for desired effect below|If the action is like "**assign hills 2**", then
+.|Find occurence of "**assign hills**" ( beware of possible variable white spaces ).
+.|Replace then the value at "assign hills **value**" with the new value "2"
 
 
 Purpose of the tweak|Action to be taken
