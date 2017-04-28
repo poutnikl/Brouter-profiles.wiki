@@ -66,17 +66,30 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 ### Cooked
 General instructions|Details
 ----|----
-Download my Trekking-Poutnik profile template|[Release version][TPL] - recommended or [Development/Beta version][TPLD]
+Download my Trekking-Poutnik profile template|[Release version][TPL] - recommended or [Development/Beta version][TPLD] - It may happen you will not find the feature in the release version yet
 Open it for editing in plain text editor|Like windows/Notepad or Notepad++, Linux/gedit, or Android/editor of your choice.
 Perform the described text editing for desired effect below|If the action is like "**assign hills 2**", then
 .|Find occurence of "**assign hills**" ( beware of possible variable white spaces ).
 .|Replace then the value at "assign hills **value**" with the new value "2"
+.|Consider it as Do-it-yourself modular set of trick how to make your own special profile for your special needs.
 
 
-Purpose of the tweak|Action to be taken
---------------------|------------------
-At wet conditions, penalize vulnerable surfaces|assign iswet 1  
-Prefer more flat routes|assign hills 2
+
+Purpose of the tweak|Action to be taken|Comments
+--------------------|------------------|----
+**Wet conditions**||
+At wet conditions, penalize vulnerable surfaces|assign iswet 1| No absolute avoidance, just less likely chosen
+**Hills**||
+Prefer more flat routes|assign hills 2|Higher slope penalties, low thresholds for slopes. Good for heavy load long distance travelling.
+Prefer hill cost policy as Trekking.brf|assign hills 2|I.e. stop additional penalizing of uphills >3%
+Enjoy flat roads as long as possible|assign hills 4| See the Special section - Valley profile
+**Cycleroute**|This time,prefer the development template version 2.6|(Major rework since release version 2.5.x)
+Ignore cycleroute status|assign cycleroute_pref 0.0|Good for evaluation of just physical status of ways., e.g. for regular commuting. Preferring cycleroutes may sacrify physical optimality for route prioritizing.
+Medium distance cycleroute trekking|assign cycleroute_pref 0.5|Good for medium length trekking routes 80-300 km. Preference of local/regional cycleroute is near in the middle of for long distance cycleroutes and non-cycleroutes.
+Long distance cycleroute trekking|assign cycleroute_pref 0.8|Good for long distance trekking routes > 200 km, focusing on international and national cycleroutes. Preference of local/regional cycleroute is close to non cycleroutes.
+**Terrain and road choices**||positive MTB_factor values decrease hill penalty and vice versa
+Suppressing mainroads, promoting unpaved ways|assign MTB_factor 0.0 - 2.0 | zero to very strong effect
+Promoting mainroads, suppressing unpaved ways|assign MTB_factor 0.0 - -2.0| zero to very strong effect
    
 Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
 
