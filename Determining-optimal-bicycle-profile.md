@@ -2,10 +2,15 @@
 
 ### Top
 
+This page is focused of the bicycle profile template Trekking-Poutnik.brf version 2.6 that is to be released yet,
+but majority of features is shared with profiles based on the release version 2.5.
+
+## The guide for different ways to determine and get desired profiles
+
 Profile Grouping|Link
 ---|---
-General purpose bicycle profiles|[Allpurpose](#allpurpose) 
-Listing-Of-Profiles-For-Supposed-Activity|[Activities](#activities)
+General purpose profiles for particlar bike types|[Allpurpose](#allpurpose) 
+Profiles for supposed activities|[Activities](#activities)
 Special purpose bicycle profiles|[Special](#special)
 Cooking of own profile by guided template modifications| [Cooked](#cooked)
 
@@ -21,9 +26,7 @@ Trekking bikes|Brouter Trekking profile|[trekking.brf][BRTR]
  .  | The same, ignoring cycleroute status|[Trekking-ignore-cr.brf][BRTRICR]
  .  | All standard Brouter|[profile list][BRALLPR]
  .  | My standard Trekking profile with neutral bias|[Trekking-Dry.brf][TRDRY] 
-MTB|Zossebart's profiles|[Github repository][ZPR]
- .  | MTB profile Normal|[normal][ZMTB]
- .  | MTB profile Hard  |[hard][ZMTBH]
+MTB|Zossebart's profiles on [Github][ZPR]| [normal][ZMTB] and [hard][ZMTBH] MTB profile
 Special bikes| Recumbent bike (German comments) | [Recumbent][LGRD]
  .  | Velomobile - focused on speed roads (German comments)| [Velomobil][VLMB]
  .  | Tandem bike - addresses obstacles|to be provided
@@ -50,14 +53,14 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 
 ### Special
 
-These profiles are usually made on demand of a particular user, but may find wider usage. They may need deeper modification, so they may be one-time product, not being rebased on the later templates.
+These profiles are usually made on demand of a particular user, but may find wider usage. Some of them may need deeper modifications, so they are not necessirily rebased on later template versions.
 
 Special purpose | Profile | Comment
 ----|----|----
 Valley mode|[Trekking-valley][TRVAL]|Extra preference of flat roads of valleys, even if to be paid by steep valley escapes.
 No Flats|[Trekking-No-Flat][TRNOF]|Ways that Brouter considers as flat get extra penalty, effectively more preferring up/down ways.
 Mainly tracks|[Trekking-tracks][TRTRK]|Travel mainly on unpaved tracks, using MTB_factor 1.5, Smallpaved_factor -0.75, ignores bike friendly hints for main roads.
-Across the Paths|[Trekking-hilly-paths][TRHIP]|For up/down MTB riders, who do not like anything but paths. Expect crazy profile behaviour in urban areas.
+Across the Paths|[Trekking-hilly-paths][TRHIP]|For up/down MTB riders, who do not like anything but paths. All the weirdness unleashed, expect crazy profile behaviour in urban areas. Be prepared **this profile can be more wild than Zossebart's MTB profiles**, even if it was not tuned specifically for MTB usage.
 
 Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special) - [Cooked](#cooked)
 
