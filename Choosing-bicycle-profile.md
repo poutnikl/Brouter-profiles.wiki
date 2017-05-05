@@ -7,7 +7,7 @@ Fast trekking/travelling|Trekking-Fast
 Non biased Trekking|Trekking-Dry or Trekking /1 
 Trekking with more unpaved roads|Trekking-MTB-Medium
 Trekking with lot ofunpaved roads/light MTB profile|MTB-light
-MTB rides|MTB profile, or [@zossebart MTB profiles][2]
+MTB rides|MTB profile, or [@zossebart MTB profiles][ZMTB]
 
 /1 - standard BRouter profiles  
 
@@ -17,7 +17,7 @@ MTB rides|MTB profile, or [@zossebart MTB profiles][2]
 `Trekking-ICR*)-Dry Trekking-Dry Trekking-FCR**)`
 
      \*)  `ICR `= Ignore CycleRoutes, analogy to   `ignore_cycleroutes` flag of Trekking profile  
-     **) `FCR `= Follow CycleRoutes, analogy to `stick_to_cycleroutes` flag of Trekking profile
+     \**) `FCR `= Follow CycleRoutes, analogy to `stick_to_cycleroutes` flag of Trekking profile
 
 * The marked cycle routes in context of OpenStreetMaps (OSM) are categorized to 4 classes.  For the purpose of my profiles, I divide them by default into 
     * Local group(LG)           Local routes(LCR) / Regional routes(RCR)
@@ -28,16 +28,18 @@ MTB rides|MTB profile, or [@zossebart MTB profiles][2]
 * If you want to put extra preference for small paved roads e.g. for a group bike travelling, 
 you may want to try profiles with `-SmallRoads` affix.
 
-* Complete set of generated profiles is stored in [Bicycle template repository](https://github.com/poutnikl/Trekking-Poutnik) only, but beware of eventually being overwhelmed.
+* Complete set of generated profiles is stored in [Bicycle template repository][TRP] only, but beware of eventually being overwhelmed.
 
 * If you are not satisfied with available of profiles, review this GitHub wiki and inside profile comments,
 as various flags can be set manually in the profile, similarly as various numeric parameters.
 See especially the pages about [[MTB and smallpaved factors|MTB_factor-and-smallpaved_factor]]
 
-* Only the major bicycle profiles variants are present in [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) repository to prevent profile flood/confusion.   
-All profiles are in the [Bicycle trekking template repository](https://github.com/poutnikl/Trekking-Poutnik).
+* Only the major bicycle profiles variants are present in [Brouter-profiles][BRPR] repository to prevent profile flood/confusion.   
+All profiles are in the [Bicycle trekking template repository][TRP].
 
 * See [[Getting profiles|Getting-profiles]] Procedure .
 
 [1]: https://groups.google.com/forum/#!searchin/osm-android-bikerouting/trekking-fast-wet|sort:relevance/osm-android-bikerouting/MNiQAFOK-Ts/6ACUFE0OAgAJ
-[2]: https://github.com/zossebart/brouter-mtb
+[ZMTB]: https://github.com/zossebart/brouter-mtb
+[TRP]: https://github.com/poutnikl/Trekking-Poutnik
+[BRPR]: https://github.com/poutnikl/Brouter-profiles
