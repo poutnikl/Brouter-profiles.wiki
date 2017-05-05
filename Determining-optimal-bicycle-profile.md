@@ -4,6 +4,7 @@
 
 This page is focused of the bicycle profile template Trekking-Poutnik.brf version 2.6 that is to be released yet,
 but majority of features is shared with profiles based on the release version 2.5.
+Is going to replace [[Choosing bicycle profile|Choosing bicycle profile]]
 
 ## The guide for different ways to determine and get desired profiles
 
