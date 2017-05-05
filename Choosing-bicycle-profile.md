@@ -11,7 +11,7 @@ MTB rides|MTB profile, or [@zossebart MTB profiles][ZMTB]
 
 /1 - standard BRouter profiles  
 
-* If you feel the ways are generally at [[wet conditions|Iswet_flag]], deserving a second thought about road priorities,  choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces.
+* If you feel the ways are generally at [[wet conditions|Iswet_flag]], deserving a second thought about road priorities,  choose the profile with affix `-wet` , that shifts preferences toward more pleasant surfaces. I got a very positive [feedback][FDBK] in SEP 2016 for the long distance trip from Perpignan to Lille in France ( near 1300 km ), using Trekking-fast-wet profile.
 
 * If you are (not) interested in marked cycleroutes, there is a serie  
 `Trekking-ICR*)-Dry Trekking-Dry Trekking-FCR**)`
@@ -39,7 +39,7 @@ All profiles are in the [Bicycle trekking template repository][TRP].
 
 * See [[Getting profiles|Getting-profiles]] Procedure .
 
-[1]: https://groups.google.com/forum/#!searchin/osm-android-bikerouting/trekking-fast-wet|sort:relevance/osm-android-bikerouting/MNiQAFOK-Ts/6ACUFE0OAgAJ
+[FDBK]: https://groups.google.com/forum/#!searchin/osm-android-bikerouting/trekking-fast-wet|sort:relevance/osm-android-bikerouting/MNiQAFOK-Ts/6ACUFE0OAgAJ
 [ZMTB]: https://github.com/zossebart/brouter-mtb
 [TRP]: https://github.com/poutnikl/Trekking-Poutnik
 [BRPR]: https://github.com/poutnikl/Brouter-profiles
