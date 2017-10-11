@@ -10,7 +10,7 @@
     * E.g. let suppose the average totalcost/airdistance ratio = 2.0 ( easy to achieve ), Start-destination air distance 400 km. Then at the worst circumstances ( straight flat road with CF=1.0), the route calculation can go up to 200 km in the opposite directions before it is concluded this is not the optimal route. Formally correct, otherwise insane.
     * Brouter uses for the 1st pass a modified version of the algorithm, using a heuristic coefficient Pass1coefficient > 1. It speeds up the first pass, but increases probability the optimal routes is missed.
     * For use of 1pass only routing, my experience says Pass1Coefficient = SafetyCoef * (cost/distance) , with SafetyCoef 0.5-0.7 is still good.
-    * My approach is, **"optimal routing"** and **"routing providing the optimal route"** are 2 different things. As the former takes into considerations other factors too, like calculation time ( 30 minute calculation or triggering timeout is not optimal routing ) and required resouces ( Calculation causing crashes/hangs/runtime errors is not optimal routing either ).
+    * My approach is, **"optimal routing"** and **"routing providing the optimal route"** are 2 different things. As the former takes into considerations other factors too, like calculation time ( fast enough ) and required resouces ( no crashes nor freezing ).
 
 
 [**TOP**](#top) 
