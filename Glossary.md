@@ -253,7 +253,7 @@ where StartToNodePartialCost is partial route evaluation from the start to the e
    * The values for the Pass2coefficient are used either -1 = disabled or 0 = enabled.  
    * Note the Optimal routing and Routing finding the optimal route may not be the same, especially for very long distances ....
 
-* **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller. It is used in both religious and outdoor contexts.
+* **Poutník** is a Czech word for ein Wanderer or a pilgrim/long range (foot) traveller, usually used in religious or outdoor contexts. It is closely related to the famous Russian word "Sputnik" with weaning of the co-travelling mate of the Earth. The terms share the Slavic word root "put", what means a journey or pilgrimage.
 
 * **Priorityclassifier** is a BRouter numerical parameter calculated for **ways** and used for generation of pictogram/voice navigation instructions. Higher values means the more significant(=noticeable) way, AFA it can be predicted from **OSM** data. To avoid navigation instruction flood, the BRouter author ( Arndt Brenschede ) decided the instructions are provided only if:
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
