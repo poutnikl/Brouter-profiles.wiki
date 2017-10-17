@@ -17,7 +17,7 @@ Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 * **WARNING**  For potentially challenging MTB or hiking routes, always check maps, if available also written guides or local/experienced people. A difficult terrain or weather conditions challenging your experience or health conditions can be health/life threatening.
 
 
-* In case you want to contribute to the content, you can raise a contribution issue. For editing a wiki page source code, it is very convenient to use [Online copy/paste realtime editor/viewer][OMDE].
+* In case you want to contribute to the content, you can raise a contribution issue. For editing a wiki page source code, it is very convenient to use [Online copy/paste realtime editor(left)+viewer(right)][OMDE].
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: http://brouter.de/brouter-web/
