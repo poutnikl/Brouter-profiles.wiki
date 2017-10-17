@@ -28,5 +28,5 @@ Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 [7]: https://github.com/poutnikl/Hiking-Poutnik
 [8]: https://github.com/poutnikl/Car-Profile
 
-[OMDE]: https://github.com/poutnikl/Brouter-Profiles.wiki.git
+[OMDE]: https://jbt.github.io/markdown-editor/
 [wikigit]: https://github.com/poutnikl/Brouter-Profiles.wiki.git
