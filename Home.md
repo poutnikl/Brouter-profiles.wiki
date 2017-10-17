@@ -10,7 +10,7 @@
 Transportation Mode|Bike|Foot|Car  
 ---|---|---|---  
 Wiki pages for the transportation mode |[[Bicycle-Trekking-profiles]]|[[Hiking-profiles]]|[[Car-profiles]]
-New profile versions or less used profiles|[Project page][6]|[Project page][7]|[Project page][8]
+Repositories for profile templates|[Bike template][6]|[Foot  template][7]|[Car template][8]
 Profile Development wikis|[Project wiki][3]|[Project wiki][4]|[Project wiki][5]
 
 ***
