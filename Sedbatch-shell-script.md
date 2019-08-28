@@ -39,26 +39,31 @@ In progress....
    https://github.com/termux
 
  2 Run termux, what open Linux terminal emulator
+
  3 Execute "termux-setup-storage"
    if you want to grant termux permissions to write profile files out of its sandbox
    to be able to copy profiles to Android storage.
    It is recommendec not to copy directly to live profiles2 folder.
    (run "apt update && apt upgrade" to make sure that this tool is available)
    See  more at https://wiki.termux.com/wiki/Termux-setup-storage
- 4 Check if sed and wget commands are available.
-   If not, install them by "pkg install sed" resp. "pkg install wget"
+
+ 4 Check if sed, wget and git commands are available.
+   If not, install them by "pkg install sed" resp. "pkg install wget" or "pkg install git"
+   ( sed in termux and sed + wget in lLinux will be probably installed by default ).
+
  5 Check and define withing the script code
    your desired target folder for copying profiles.
    
- 6 If run on Linux, or on termux without jailbreak
-   ( the script is testing both )
-   the optional (aside of zip with profiles)
-   is redirected to the folder the scriot resides.
+ 6 If run on termux with jailbreak ( having access to android storage )
+   the zipped profiles will be copied to the folder provided withing the script.
 
  7 Both Linux and termux expects placing the sedbatch script
     (subject of later renaming, remsins for historical reasons )
 
- 8  
+ 8 If git/pull modifiers are to be used, one must clone respective git repositories
+   into the single master repository folder.
+
+ 9  
  The sedbatch script expects particular command line parameters to do anything.
  "sedbatch" without parameters lists this legend.
  "sedbatch" can be provided by arbitrary sequence of keywords:
