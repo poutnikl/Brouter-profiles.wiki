@@ -259,6 +259,10 @@ where StartToNodePartialCost is partial route evaluation from the start to the e
     * You are supposed to turn at a crossroad/junction and the other alternatives have the same or higher priority.
     * You are supposed to go straight ahead and some of other alternatives have the higher priority.
 
+* **Profile** - also Brouter profile - is a [script-like text file](https://raw.githubusercontent.com/poutnikl
+
+* **processUnusedTags**  (BRouter system variable ) : When BRouter evaluates a route with the given profiles, it ignores by default the OSM tags that are not explicitly evaluated by the profile. It speeds up the routing process and saves the memory. But it has the sideeffect that you do not see these tags in the evaluation table ( the table icon on Browser-web), nor in the CSV export of the evaluation. If you do need these tags e.g. for the OSM data inspection purpose, you can used in the profile global context the code  "assign processUnusedTags = true".
+
 * **Profile** - also Brouter profile - is a [script-like text file](https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf), describing the procedure how a particular way or a map feature are evaluated during the searching for the optimal route generation. It is like a computer program computing the preferences for the evaluated way segment.  
     * All my profiles are derived from universal templates for hiking / biking / car driving respectively by switching logical flags a/o by changing numerical parameters. These changes tweak the profile behavior. The final profiles are given more or less self-explaining names, with short comments in the profile header comments. 
 
