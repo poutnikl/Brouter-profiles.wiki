@@ -5,5 +5,5 @@ This is the dedicated place for contribution tips even for those who are not act
 
 * Wiki content contribution.     
    If you perform a command line/console command `git clone https://github.com/poutnikl/Brouter-profiles.wiki.git`    
-   you get the wiki repository instead of related file the repository. If you previously forked the repository, you should be able to create a pull request. Otherwise, a new/modified wiki Markdown file can be provided.
+   you get the wiki repository instead of related file the repository. Wiki pull requests are reportedly more tricky, so it may be easier to provide an update via repository issues.
 
