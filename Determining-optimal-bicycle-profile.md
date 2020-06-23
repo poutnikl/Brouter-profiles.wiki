@@ -87,10 +87,15 @@ At wet conditions, penalize vulnerable surfaces|assign iswet 1| No absolute avoi
 Prefer more flat routes|assign hills 2|Higher slope penalties, low thresholds for slopes. Good for heavy load long distance travelling.
 Prefer hill cost policy as Trekking.brf|assign hills 2|I.e. stop additional penalizing of uphills >3%
 Enjoy flat roads as long as possible|assign hills 4| See the Special section - Valley profile
+On demand creaty no flats mode, riding the hills|assign hills 5| See the Special section - No Flats profile
+Not too steep|assign hills 6| Tries the tricks using uphillcostfactor| See [Not Too steep development template][NOSTP]
 **Cycleroute**|This time,prefer the development template version 2.6|(Major rework since release version 2.5.x)
-Ignore cycleroute status|assign cycleroute_pref 0.0|Good for evaluation of just physical status of ways., e.g. for regular commuting. Preferring cycleroutes may sacrify physical optimality for route prioritizing.
-Medium distance cycleroute trekking|assign cycleroute_pref 0.5|Good for medium length trekking routes 80-300 km. Preference of local/regional cycleroute is near in the middle of for long distance cycleroutes and non-cycleroutes.
-Long distance cycleroute trekking|assign cycleroute_pref 0.8|Good for long distance trekking routes > 200 km, focusing on international and national cycleroutes. Preference of local/regional cycleroute is close to non cycleroutes.
+Ignore cycleroute (ICR)|assign cycleroute_pref 0.0|Good for evaluation of just physical status of ways., e.g. for regular commuting. Preferring cycleroutes may sacrify physical optimality for route prioritizing.
+Follow cycleroutes (FCR)|assign cycleroute_pref 0.5|Good for medium length trekking routes 80-300 km. Preference of local/regional cycleroute is near in the middle of for long distance cycleroutes and non-cycleroutes.
+Long distance cycleroutes (LCR)|assign cycleroute_pref 0.8|Good for long distance trekking routes > 200 km, focusing on international and national cycleroutes. Preference of local/regional cycleroute is close to non cycleroutes.
+NEW National cycle networks (NCN)|assign cycleroute_pref 1.5|Put very high penalty for other than international/national cycle routes. Good if you want to stic to them for very long distance trips. Use it if following Eurovelo international routes in Poland as some have switched their OSM status from ICR to NCR ( Revenge to EU ? )
+NEW International cycle networks (ICN)|assign cycleroute_pref 5|Put very high penalty for other than international cycle routes. Good if you want to stic to them for very long distance trips.
+
 **Terrain and road choices**||positive MTB_factor values decrease hill penalty and vice versa
 Suppressing mainroads, promoting unpaved ways|assign MTB_factor 0.0 - 2.0 | zero to very strong effect
 Promoting mainroads, suppressing unpaved ways|assign MTB_factor 0.0 - -2.0| zero to very strong effect
@@ -108,7 +113,7 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 [VLMB]: http://brouter.de/brouter/profiles2/vm-forum-velomobil-schnell.brf
 [BRLD]: http://brouter.de/brouter/profiles2/lookups.dat
 
-[ZPR]: https://github.com/zossebart/brouter-mtb
+[ZPR]: https://github.com/zossebart/brouter-mtb                                  
 [ZMTB]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart.brf
 [ZMTBH]: https://github.com/zossebart/brouter-mtb/raw/master/mtb-zossebart-hard.brf
 
@@ -126,5 +131,7 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 [TRNOF]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-No-Flat.brf
 [TRTRK]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-tracks.brf
 [TRHIP]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-hilly-paths.brf
+
+[NOSTP]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/notsteep/Trekking-Poutnik.brf
 
 
