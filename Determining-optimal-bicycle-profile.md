@@ -88,7 +88,7 @@ Prefer more flat routes|assign hills 2|Higher slope penalties, low thresholds fo
 Prefer hill cost policy as Trekking.brf|assign hills 2|I.e. stop additional penalizing of uphills >3%
 Enjoy flat roads as long as possible|assign hills 4| See the Special section - Valley profile
 On demand creaty no flats mode, riding the hills|assign hills 5| See the Special section - No Flats profile
-Not too steep|assign hills 6| Tries the tricks using uphillcostfactor| See [Not Too steep development template][NOSTP]
+Not too steep|assign hills 6| Tries the tricks using uphillcostfactor - See [Not Too steep development template][NOSTP] and [Glossary][NOSTG]
 **Cycleroute**|This time,prefer the development template version 2.6|(Major rework since release version 2.5.x)
 Ignore cycleroute (ICR)|assign cycleroute_pref 0.0|Good for evaluation of just physical status of ways., e.g. for regular commuting. Preferring cycleroutes may sacrify physical optimality for route prioritizing.
 Follow cycleroutes (FCR)|assign cycleroute_pref 0.5|Good for medium length trekking routes 80-300 km. Preference of local/regional cycleroute is near in the middle of for long distance cycleroutes and non-cycleroutes.
@@ -133,5 +133,5 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 [TRHIP]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-hilly-paths.brf
 
 [NOSTP]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/notsteep/Trekking-Poutnik.brf
-
+[NOSTG]: https://github.com/poutnikl/Brouter-profiles/wiki/Glossary#n
 
