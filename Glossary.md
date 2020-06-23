@@ -229,6 +229,23 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 
 * **Nogo point** is a Brouter feature restricting the area allowed to be routed through. Brouter analyzes the waypoint database of the [target application](#t). If it finds a waypoint called "nogo[N][ name]", it defines a "nogo" zone of radius N meters ( by default 20m), optionally named for the user convenience. BRouter avoids routing via such nogo zones at any cost. I recommend to create in Locus a dedicated Nogos folder, similarly as a folder for from / to / viaN points for implicit route definition. Brouter-web allows to create one-time nogo points during interactive GPX route creation.
 
+* **NotTooSteep** is an exterimental hill mode (hills=6), trying to cutoff too steep hills by a trick with a very high uphillcostfactor
+
+  - slope below *TooSteepUphill* ( % ) has no penalization
+  - hilly penalization is done by uphillcostfactor and downhillcost, not by uphillcost. 
+  - *TooSteepUphillCost* can be used optionally, but is rather overrun by the uphillcostfactor. 
+  - BRouter variable *uphillcostfactor* is used for uphill slope > *TooSteepUphill* + *TooSteepbufferreduce*                                     
+    with the transient zone TooSteepUphill .. TooSteepUphill + TooSteepbufferreduce.
+    There is normal costfactor for  uphill scope <= TooSteepUphill
+    and  uphillcostfactor = TooSteepCostFactor for uphill scope >= TooSteepUphill + TooSteepbufferreduce
+  - *TooSteepbufferreduce* is the width of the uphill scope transient zone                                        
+  - Altitude buffer to catch steep SRTM artefacts has to be high enough, otherwise it may suggest an over the hill route
+    instead of a flat route along the river, with very steep SRTM artefacts, like thr route From Obrany to Bilovice
+    at NE border  of Brno, Czech Republic, if *TooSteepPenaltybuffer*  = only 10.0  ( BRouter default is 5.0 )
+    http://brouter.de/brouter-web/#map=14/49.2412/16.6745/standard&lonlats=16.649287,49.227407;16.674995,49.245971
+  - Altitude buffer *TooSteepMaxbuffer* is mainly for downhills for downhills, does not affect uphill penalization with zero   uphillcost.
+
+
 [**TOP**](#top) 
 ***
 ### O
