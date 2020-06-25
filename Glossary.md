@@ -256,6 +256,12 @@ The BRouter can be involved in Locus route creation procedures by several ways \
 ***
 ### P
 
+* **path_preference** is the Trekking-Poutnik template numerical parameter, 0.0 as default, Used 0.0..20.0. It progressively penalizes OSM ways better than unpaved paths.( for MTB-like only ). It means better roads are penalized more. Indirectly defines a type of a road within  univ_factor_coef_raw that is taken as neutral by MTB_factor and optimal by smallpaved_factor. 
+  - It shifts neutral univ_factor_coef=0 to value UnifactorAdjust so 
+  - if univ_factor_coef>0 then MTB like ways progressively become "MTB factor neutral" and "smallroad factor optimal".
+  - if univ_factor_coef<0 then major road like ways become "MTB factor neutral" and "smallroad factor optimal".
+
+
 * **Pass1coefficient, Pass2coefficient** are parameters for the [BRouter 2 pass routing](http://brouter.de/brouter/algorithm.html), affecting speed, resource demand and optimality of routing.
    * The 1st pass makes rather a quick and dirty shoot to find some route, that may not be the optimal one.
    * The 1st pass Pass1coefficient is the a priori estimation of the average route cost per the unit of airdistance. It is used in formula   
