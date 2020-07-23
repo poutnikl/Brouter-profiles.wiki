@@ -205,6 +205,7 @@ The BRouter can be involved in Locus route creation procedures by several ways \
     * Original intention was shifting preferences toward unpaved tracks/paths - see [[MTB_factor-and-smallpaved_factor]] and [[Trekking-MTB-Profiles---legend]]. 
     * Later was added weakening hesitance toward hills and surface pass ability ( [smoothness](#s), MTB scale ).
     * Recently was added weakening hesitance toward fords and decreasing [turncosts](#c) ( can become negative )
+    * See [Interactive tweaking tool][3] for the combined effect of MTB_factor + smallpaved_factor + unifactoradjust on the final value of univ_factor_coef, that is used for tweaking of profile behavious toward various road class/quality.
 
 * **[MTB:scale](https://wiki.openstreetmap.org/wiki/Key:mtb:scale#mtb:scale.3D0-6)** is **OSM** tag describing difficulties of MTB trails in similar 6 level scale as [**SAC scale**](#s).
 
@@ -327,6 +328,7 @@ The routing / or just route generation can be done by one of the 3 ways:
 * **[SAC scale](http://wiki.openstreetmap.org/wiki/Key:sac_scale)** is **OSM** map tag describing mountain trail difficulties according to alpine standards.
 
 * **[[smallpaved_factor|MTB_factor-and-smallpaved_factor]]** is numeric parameter decreasing priorities of ways far from being small paved road.
+    * See [Interactive tweaking tool][3] for the combined effect of MTB_factor + smallpaved_factor + unifactoradjust on the final value of univ_factor_coef, that is used for tweaking of profile behavious toward various road class/quality.
 
 * **[Smoothness][2]** is the OSM tag to evaluate physical usability for vehicles. combined with **MTB:scale**, it is used to evaluate driving conditions.
 
@@ -370,6 +372,9 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **Uphill(cost|cutoff), Uphillcostfactor, Uphill(cost|cutoff)value** - see respective [Downhill variants](#d)
 
+* **UnifactorAdjust** redefines the the position of the neutral point of **Univ_factor_coef**, that is not affected by changes of **MTB_factor** nor **Smallpaved_factor**
+        * See [Interactive tweaking tool][3] for the combined effect of MTB_factor + smallpaved_factor + unifactoradjust on the final value of univ_factor_coef, that is used for tweaking of profile behavious toward various road class/quality.
+
 [**TOP**](#top) 
 ***
 ### V
@@ -397,3 +402,4 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: https://wiki.openstreetmap.org/wiki/Key:smoothness
+[3]: https://1drv.ms/x/s!AmTXM3zwkMZNgTfeuNL3O_os_Yyx
