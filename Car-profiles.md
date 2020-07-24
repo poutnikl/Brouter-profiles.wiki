@@ -1,3 +1,4 @@
+* **I have frozen further development of my car profiles until further notice.** They are not bad, you may want to experiment with them, as they are more tunable than BRouter original car profiles. But it seems to me the latter have better production quality. 
 
 * **Fast** profile takes  motorways as the ideal ways, taking their real length. Length of the slower roads is considered effectively longer than the real one, and then there is evaluated shortest = fastest route.  
 * **Eco** profile is based on the least estimated fuel consumption.   
