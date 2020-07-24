@@ -351,6 +351,8 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 * **Trackpoint** is a point of a track, an oriented sequence of points marking the passed way as a recorded log. 
 
+* **Travel_mode** is an experimental numerical parameter under development, serving as an alternative way to tweak of existing tuneable parameters of my Trekking-Poutnik template. All the changes are presented as a single integer number, that is analyzed and parameters are then modified accordingly. It is implemented to override eventual direct parameter settings.
+
 * **Turncost** is the Brouter profile feature, addressing slowing down at way curves. Turncost value is the  equivalent length for the penalty for the right angle curve(including junctions/crossroads). the value is typically tens(bike) to hundreds of meters(fast roads). The penalty takes into account the curve angle. 
     * the turncost penalty is calculated as Turncost(angle) =Turncost * ( 1- cos(angle)), so it goes from 0 for angle=0deg to 2*turncost for angle=180deg.  
     * The turncost for the whole way is the sum of turncosts of its curves. 
