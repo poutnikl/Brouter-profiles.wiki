@@ -402,4 +402,4 @@ The routing / or just route generation can be done by one of the 3 ways:
 
 [1]: https://play.google.com/store/apps/details?id=btools.routingapp&hl=en_GB
 [2]: https://wiki.openstreetmap.org/wiki/Key:smoothness
-[3]: https://1drv.ms/x/s!AmTXM3zwkMZNgTfeuNL3O_os_Yyx
+[3]: https://1drv.ms/x/s!AmTXM3zwkMZNgTeqv7R0tmEnGCER?e=003LcZ
