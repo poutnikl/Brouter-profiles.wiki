@@ -72,6 +72,7 @@ degrees decimal|12.34, 56.78|[12.456,-78.90]
    * The value 0.6 is used for -FCR profiles ( follow cycleroutes ).
    * the effect is non-linear, see [[Marked-routes]]
    * **[NEW implementation in the incoming Trekking-Poutnik version](https://github.com/poutnikl/Trekking-Poutnik/wiki/Cycleroute-preference)** 
+   * [Online charts of CostFactor as function of cycleroute_pref and route class](https://1drv.ms/x/s!AmTXM3zwkMZNgTv2FBjZLWdkZflx?e=M3WF8z)
 
 
 [**TOP**](#top) 
