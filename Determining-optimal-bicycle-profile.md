@@ -88,8 +88,9 @@ Prefer more flat routes|assign hills 2|Higher slope penalties, low thresholds fo
 Prefer hill cost policy as Trekking.brf|assign hills 2|I.e. stop additional penalizing of uphills >3%
 Enjoy flat roads as long as possible|assign hills 4| See the Special section - Valley profile
 On demand creaty no flats mode, riding the hills|assign hills 5| See the Special section - No Flats profile
-Not too steep|assign hills 6| Tries the tricks using uphillcostfactor - See [bicycle profile development template][TPLD] and [Wiki Glossary][NOSTG]
-**Cycleroute**|This time,prefer the development template version 2.6|(Major rework since release version 2.5.x)
+Not too steep|assign hills 6| Tries the tricks using uphillcostfactor - See [bicycle profile development template][TPLD]and [Wiki Glossary][NOSTG]
+**Cycleroute_pref**|This time,prefer the development template version 2.6|(Major rework since release version 2.5.x)
+|Chart||[Calculation of costfactor from cycleroute_pref and type of cycle route(lcn,rcn,ncn,icn)][TPCRP]
 Ignore cycleroute (ICR)|assign cycleroute_pref 0.0|Good for evaluation of just physical status of ways., e.g. for regular commuting. Preferring cycleroutes may sacrify physical optimality for route prioritizing.
 Follow cycleroutes (FCR)|assign cycleroute_pref 0.5|Good for medium length trekking routes 80-300 km. Preference of local/regional cycleroute is near in the middle of for long distance cycleroutes and non-cycleroutes.
 Long distance cycleroutes (LCR)|assign cycleroute_pref 0.8|Good for long distance trekking routes > 200 km, focusing on international and national cycleroutes. Preference of local/regional cycleroute is close to non cycleroutes.
@@ -118,6 +119,7 @@ Go to [Allpurpose](#allpurpose) - [Activities](#activities) - [Special](#special
 
 [TPL]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/master/Trekking-Poutnik.brf
 [TPLD]: https://raw.githubusercontent.com/poutnikl/Trekking-Poutnik/develop/Trekking-Poutnik.brf
+[TPCRP]: https://1drv.ms/x/s!AmTXM3zwkMZNgTv2FBjZLWdkZflx?e=M3WF8z
 
 [TRDRY]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-dry.brf
 [TRFST]: https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/MainProfiles/Trekking-Fast.brf
